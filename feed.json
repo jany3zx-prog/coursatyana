@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "7194045",
+   "title": "Ethics, Bias & Trust in AI",
+   "description": "Build ethical AI product judgment to reduce bias, protect trust, and lead responsible AI decisions.",
+   "coupon": "DECFREE02",
+   "link": "https://www.udemy.com/course/ethics-bias-trust-in-ai/?couponCode=DECFREE02",
+   "rating": 4.742647,
+   "students": 2331,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-23T23:57:47.320222+00:00"
+  },
+  {
    "id": "6259555",
    "title": "Budgeting: Building company budget.",
    "description": "Financial planning:  Budgeting,  forecast and  budget.",
@@ -97,5 +109,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-23T20:48:26.932937+00:00"
+ "updated": "2026-12-23T23:57:58.932005+00:00"
 }
