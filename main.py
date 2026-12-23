@@ -49,8 +49,10 @@ SLEEP_BETWEEN = float(os.getenv("SLEEP_BETWEEN", "3"))
 
 AFFILIATE_PREFIX = os.getenv("AFFILIATE_PREFIX", "").strip()
 PROXY_URL = os.getenv("PROXY_URL", "").strip()
-TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 TELEGRAM_GROUP_ID = os.getenv("TELEGRAM_GROUP_ID", "").strip()
+FEED_FILE = Path(os.getenv("FEED_FILE", "feed.json"))
+FEED_MAX_ITEMS = int(os.getenv("FEED_MAX_ITEMS", "300"))
+FEED_MAX_AGE_DAYS = float(os.getenv("FEED_MAX_AGE_DAYS", "14"))
 HEALTHCHECK_URL = os.getenv("HEALTHCHECK_URL", "").strip()
 
 LANG_ALIASES = {
@@ -632,23 +634,58 @@ def classify(course: dict) -> str:
     return "other"
 
 
-def destinations_for(course: dict) -> list[str]:
-    """
-    Civil courses go to the friends group only.
-    Everything else goes to the owner.
-    """
-    bucket = classify(course)
+def load_feed() -> dict:
+    try:
+        with FEED_FILE.open(encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (FileNotFoundError, ValueError):
+        data = {}
+    if not isinstance(data, dict):
+        data = {}
+    items = data.get("items")
+    data["items"] = items if isinstance(items, list) else []
+    return data
 
-    if bucket == "civil":
-        if TELEGRAM_GROUP_ID:
-            return [TELEGRAM_GROUP_ID]
-        log.warning("civil course but TELEGRAM_GROUP_ID is unset - falling back to owner")
-        return [TELEGRAM_CHAT_ID] if TELEGRAM_CHAT_ID else []
 
-    if bucket == "ai":
-        return [TELEGRAM_CHAT_ID] if TELEGRAM_CHAT_ID else []
+def record_to_feed(feed: dict, course: dict, bucket: str) -> bool:
+    """Queue one non-civil course for the agent. False if it is already there."""
+    for item in feed["items"]:
+        if isinstance(item, dict) and item.get("id") == course["id"]:
+            return False
 
-    return [TELEGRAM_CHAT_ID] if TELEGRAM_CHAT_ID else []
+    feed["items"].insert(
+        0,
+        {
+            "id": course["id"],
+            "title": course["title"],
+            "description": course["description"],
+            "coupon": course["coupon"],
+            "link": course["link"],
+            "rating": course["rating"],
+            "students": course["students"],
+            "hours": course["duration_hours"],
+            "category": bucket,
+            "added": now().isoformat(),
+        },
+    )
+    return True
+
+
+def save_feed(feed: dict) -> None:
+    cutoff = now() - timedelta(days=FEED_MAX_AGE_DAYS)
+    kept = []
+    for item in feed["items"]:
+        if not isinstance(item, dict):
+            continue
+        added = parse_date(item.get("added"))
+        if added and added < cutoff:
+            continue
+        kept.append(item)
+    feed["items"] = kept[:FEED_MAX_ITEMS]
+    feed["updated"] = now().isoformat()
+    FEED_FILE.parent.mkdir(parents=True, exist_ok=True)
+    with FEED_FILE.open("w", encoding="utf-8") as handle:
+        json.dump(feed, handle, ensure_ascii=False, indent=1)
 
 
 # ----------------------------------------------------------------- telegram
@@ -756,6 +793,10 @@ def run() -> int:
     known = state.seen_urls(store)
     log.info("state: %d entries, %d known URLs", len(store), len(known))
 
+    feed = load_feed()
+    feed_changed = False
+    log.info("feed: %d queued items", len(feed["items"]))
+
     posted = skipped = rejected = failed = 0
 
     for item in discover_all():
@@ -833,39 +874,42 @@ def run() -> int:
             skipped += 1
             continue
 
-        targets = destinations_for(course)
-        if not targets:
-            log.warning("no destination configured - skipping %s", course["title"])
-            failed += 1
-            continue
+        bucket = classify(course)
 
         if DRY_RUN:
             log.info(
                 "[dry-run] [%s] %s | ★=%s | ⏱=%sh | %s -> %s | to %s",
-                classify(course),
+                bucket,
                 course["title"],
                 course["rating"],
                 course["duration_hours"],
                 course["coupon"],
                 course["link"],
-                ",".join(targets),
+                "group" if bucket == "civil" else "feed",
             )
             posted += 1
             time.sleep(SLEEP_BETWEEN)
             continue
 
-        delivered = 0
-        for chat_id in targets:
+        if bucket == "civil":
+            if not TELEGRAM_GROUP_ID:
+                log.error("TELEGRAM_GROUP_ID missing - cannot post %s", course["title"])
+                failed += 1
+                continue
             try:
-                publish(course, chat_id)
-                delivered += 1
+                publish(course, TELEGRAM_GROUP_ID)
             except TelegramError as error:
-                log.error("publish failed %s -> %s: %s", course["title"], chat_id, error)
+                log.error("publish failed %s: %s", course["title"], error)
+                failed += 1
+                continue
+            log.info("posted to group: %s", course["title"])
             time.sleep(1)
-
-        if not delivered:
-            failed += 1
-            continue
+        else:
+            if record_to_feed(feed, course, bucket):
+                feed_changed = True
+                log.info("queued for the agent [%s]: %s", bucket, course["title"])
+            else:
+                log.info("already in feed: %s", course["title"])
 
         state.remember(store, f"id:{course['id']}", post_url, "posted")
         state.remember(store, slug_key, post_url, "posted")
@@ -877,6 +921,9 @@ def run() -> int:
 
     if not DRY_RUN:
         state.save(store)
+        if feed_changed:
+            save_feed(feed)
+            log.info("feed written: %d items", len(feed["items"]))
 
     if COUNTER["udemy_403"] >= 3 and COUNTER["udemy_valid"] == 0:
         raise UdemyBlockedError(
@@ -897,13 +944,12 @@ def run() -> int:
 
 def main() -> int:
     setup_logging()
-    if not DRY_RUN and (
-        not os.getenv("TELEGRAM_BOT_TOKEN") or not TELEGRAM_CHAT_ID
-    ):
-        log.error("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID missing")
+    if not DRY_RUN and not os.getenv("TELEGRAM_BOT_TOKEN"):
+        log.error("TELEGRAM_BOT_TOKEN missing")
         return 2
     if not DRY_RUN and not TELEGRAM_GROUP_ID:
-        log.warning("TELEGRAM_GROUP_ID unset - civil courses will go to the owner")
+        log.error("TELEGRAM_GROUP_ID missing")
+        return 2
 
     log.info("=== start (dry_run=%s) ===", DRY_RUN)
     try:
