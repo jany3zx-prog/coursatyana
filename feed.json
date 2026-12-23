@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6259555",
+   "title": "Budgeting: Building company budget.",
+   "description": "Financial planning:  Budgeting,  forecast and  budget.",
+   "coupon": "984A5FA5122018BE9CA8",
+   "link": "https://www.udemy.com/course/building-company-budget-a-comprehensive-guide-for-financial/?couponCode=984A5FA5122018BE9CA8",
+   "rating": 4.435593,
+   "students": 9211,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-23T20:48:19.871420+00:00"
+  },
+  {
+   "id": "6437023",
+   "title": "Revenue Recognition under IFRS 15 & ASC 606",
+   "description": "Revenue recognition - asc topic 606, learn ifrs and IFRS 15.",
+   "coupon": "373BAA62498B83D513E4",
+   "link": "https://www.udemy.com/course/revenue-recognition-under-ifrs-15-asc-606/?couponCode=373BAA62498B83D513E4",
+   "rating": 4.0908556,
+   "students": 4207,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-23T20:48:15.952803+00:00"
+  },
+  {
    "id": "6560763",
    "title": "Financial Services - Funds Flow Optimization Concepts",
    "description": "Introductions to the Considerations/Theories for an Efficient (cost-effective) and Effective Funds Flow",
@@ -73,5 +97,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-23T19:29:49.921774+00:00"
+ "updated": "2026-12-23T20:48:26.932937+00:00"
 }
