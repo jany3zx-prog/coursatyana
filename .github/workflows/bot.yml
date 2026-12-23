@@ -19,6 +19,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -52,7 +54,6 @@ jobs:
       - name: Run bot
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_GROUP_ID: ${{ secrets.TELEGRAM_GROUP_ID }}
           PROXY_URL: ${{ secrets.PROXY_URL }}
           SOURCES: "https://couponscorpion.com,https://www.tutorialbar.com,https://www.discudemy.com,https://uponcourse.website,https://freebiesglobal.com"
@@ -67,6 +68,25 @@ jobs:
 
           DRY_RUN: "${{ vars.DRY_RUN == '0' && '0' || '1' }}"
         run: python main.py
+
+      - name: Commit feed
+        if: always()
+        run: |
+          [ -f feed.json ] || exit 0
+
+          git config user.name  "coursebot"
+          git config user.email "coursebot@users.noreply.github.com"
+
+          git add feed.json
+          if git diff --cached --quiet; then
+            echo "feed unchanged"
+            exit 0
+          fi
+
+          git commit -m "feed $(date -u +%FT%TZ) [skip ci]"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
 
       - name: Save state
         if: always() && steps.restore.outcome == 'success'
