@@ -1,0 +1,89 @@
+name: course-bot
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: course-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Restore state
+        id: restore
+        run: |
+          mkdir -p state
+
+          set +e
+          git ls-remote --exit-code --heads origin state >/dev/null 2>&1
+          rc=$?
+          set -e
+
+          if [ "$rc" -eq 0 ]; then
+            git fetch origin state --depth=1
+            git show origin/state:state/seen.json > state/seen.json
+          elif [ "$rc" -eq 2 ]; then
+            echo '{}' > state/seen.json
+          else
+            echo "::error::git ls-remote failed with exit code $rc"
+            exit "$rc"
+          fi
+
+          echo "known entries: $(python -c 'import json;print(len(json.load(open("state/seen.json"))))')"
+
+      - name: Run bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_GROUP_ID: ${{ secrets.TELEGRAM_GROUP_ID }}
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+          SOURCES: "https://couponscorpion.com,https://www.tutorialbar.com,https://www.discudemy.com,https://uponcourse.website,https://freebiesglobal.com"
+          ALLOW_PRACTICE_TESTS: "0"
+          ALLOWED_LANGS: "en,ar"
+          MIN_RATING: "4"
+          MIN_DURATION_HOURS: "2"
+          MIN_ESTABLISHED_STUDENTS: "300"
+          MAX_POSTS_PER_RUN: "8"
+          MAX_PAGES_PER_RUN: "100"
+          MAX_CANDIDATES_PER_SOURCE: "6"
+
+          DRY_RUN: "${{ vars.DRY_RUN == '0' && '0' || '1' }}"
+        run: python main.py
+
+      - name: Save state
+        if: always() && steps.restore.outcome == 'success'
+        run: |
+          [ -s state/seen.json ] || echo '{}' > state/seen.json
+
+          git config user.name  "coursebot"
+          git config user.email "coursebot@users.noreply.github.com"
+          git checkout --orphan state-snapshot
+          git rm -r --cached . -q
+          git add -f state/seen.json
+          git commit -m "state $(date -u +%FT%TZ) [skip ci]"
+          git push -f origin HEAD:state
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: log-${{ github.run_id }}
+          path: state/bot.log
+          retention-days: 5
