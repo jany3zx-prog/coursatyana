@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "6560763",
+   "title": "Financial Services - Funds Flow Optimization Concepts",
+   "description": "Introductions to the Considerations/Theories for an Efficient (cost-effective) and Effective Funds Flow",
+   "coupon": "08THDEC",
+   "link": "https://www.udemy.com/course/financial-services-funds-flow-optimization-concepts/?couponCode=08THDEC",
+   "rating": 4.725157,
+   "students": 22101,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-23T19:29:46.131011+00:00"
+  },
+  {
+   "id": "7290851",
+   "title": "AI -Ethics, Governance & Other Considerations for Businesses",
+   "description": "Ethics, Governance, Policies, Roles & Responsibilities, Organisational Culture, Compliance and Frameworks",
+   "coupon": "22NDDEC26",
+   "link": "https://www.udemy.com/course/ai-ethics-governance-other-considerations-for-businesses/?couponCode=22NDDEC26",
+   "rating": 4.798509,
+   "students": 1181,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-23T19:29:42.398850+00:00"
+  },
+  {
+   "id": "7213225",
+   "title": "Financial Services: Private Banking & Wealth Management",
+   "description": "An introductory course to two sectors of Financial Services not often understood.",
+   "coupon": "22NDDEC26",
+   "link": "https://www.udemy.com/course/financial-services-private-banking-wealth-management/?couponCode=22NDDEC26",
+   "rating": 4.239019,
+   "students": 1862,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-23T19:29:38.669122+00:00"
+  },
+  {
    "id": "6221037",
    "title": "C, C++, C#, Java: The Ultimate Coding Course for Developers",
    "description": "Master C, C++, C#, Java Programming | Complete C, C++, C#, Java Coding Course for Beginners | Practical C, C++, C#, Java",
@@ -37,5 +73,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-23T18:32:34.100022+00:00"
+ "updated": "2026-12-23T19:29:49.921774+00:00"
 }
