@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "6749677",
+   "title": "The Professional’s Guide to Credit Portfolio Management",
+   "description": "Learn credit analysis, bond pricing, CDS, Basel III compliance, and credit portfolio strategies with real-world insights",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/credit-portfolio-strategy-and-regulatory-compliance/?couponCode=FREE_COURSES",
+   "rating": 4.82607,
+   "students": 3290,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T15:13:19.762057+00:00"
+  },
+  {
+   "id": "180384",
+   "title": "The Complete Yield Curve & Bond Markets Course 2026",
+   "description": "Learn fixed income valuation, duration, spot/forward rates, and total return modeling used in global financial markets.",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/yield-curve-dynamics/?couponCode=FREE_COURSES",
+   "rating": 4.6927643,
+   "students": 6996,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T15:13:16.127851+00:00"
+  },
+  {
+   "id": "178776",
+   "title": "Bond Markets & Fixed Income Securities Mastery 2026",
+   "description": "Master bond valuation, convertibles, MBS, ABS & CDOs : Learn to trade, and analyze fixed income markets like a pro.",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/fixed-income-securities/?couponCode=FREE_COURSES",
+   "rating": 4.578694,
+   "students": 16755,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T15:13:12.572397+00:00"
+  },
+  {
    "id": "7404549",
    "title": "FCCM Exam Traps: 50 FIDIC Questions Explained on Video",
    "description": "Video walkthroughs of 50 FCCM-style FIDIC scenarios: spot the trap, apply IRAC, check the quoted Red Book 2017 clause",
@@ -589,5 +625,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T14:20:59.344447+00:00"
+ "updated": "2026-12-24T15:13:24.666471+00:00"
 }
