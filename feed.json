@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6815115",
+   "title": "AI for Business Analysts",
+   "description": "Craft your Business Analysis deliverables using AI-Driven Strategies with ChatGPT",
+   "coupon": "DECFREE",
+   "link": "https://www.udemy.com/course/ai-for-business-analysts/?couponCode=DECFREE",
+   "rating": 4.279196,
+   "students": 11696,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-24T10:59:45.565319+00:00"
+  },
+  {
+   "id": "178650",
+   "title": "Customer Service Training: Create Loyal Customers for Life",
+   "description": "Customer Care | Listening | Great Customer Service | Concern for Others | Company Culture | Engaging People | Responding",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/customer-service-fundamentals/?couponCode=FREE_COURSES",
+   "rating": 4.2562447,
+   "students": 28224,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T10:59:39.897738+00:00"
+  },
+  {
    "id": "6742531",
    "title": "Interview & CV Mastery: From CV to Job Offer",
    "description": "Interview preparation & CV writing—ATS-ready resume, STAR answers, elevator pitch, smart questions",
@@ -493,5 +517,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T10:14:37.548675+00:00"
+ "updated": "2026-12-24T10:59:53.112490+00:00"
 }
