@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "7273113",
+   "title": "Directing the Machines: The Agentic-Era Skill Stack",
+   "description": "Learn to direct, verify, and decide with AI agents - and build a rare, defensible skill stack for the agentic era.",
+   "coupon": "A5ECA8C047E7C4B2EAFD",
+   "link": "https://www.udemy.com/course/directing-the-machines-the-agentic-era-skill-stack/?couponCode=A5ECA8C047E7C4B2EAFD",
+   "rating": null,
+   "students": 112,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T07:15:47.847315+00:00"
+  },
+  {
+   "id": "7347409",
+   "title": "SOC 2 Type 2 — Trust Services Audit & Compliance",
+   "description": "Implement CI/CD guardrails, Okta SCIM, and Terraform to automate SOC 2 Type 2 compliance and pass audits cleanly.",
+   "coupon": "FREE-DEC26-2",
+   "link": "https://www.udemy.com/course/soc-2-type-2-trust-services-audit-compliance/?couponCode=FREE-DEC26-2",
+   "rating": 5.0,
+   "students": 327,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-24T07:15:43.883850+00:00"
+  },
+  {
+   "id": "7436525",
+   "title": "Strategic Thinking & AI Fluency",
+   "description": "Execute enterprise AI strategy using TCO models, governance councils, and shadow pilots to scale operational workflows.",
+   "coupon": "FREE-DEC26-2",
+   "link": "https://www.udemy.com/course/strategic-thinking-ai-fluency/?couponCode=FREE-DEC26-2",
+   "rating": null,
+   "students": 300,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T07:15:39.588760+00:00"
+  },
+  {
    "id": "7220407",
    "title": "Reinforcement Learning Foundations for Business",
    "description": "Master reinforcement learning core concepts, Markov Decision Processes, Q-learning, DQN, and PPO with Python application",
@@ -253,5 +289,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T06:13:12.705088+00:00"
+ "updated": "2026-12-24T07:15:58.284483+00:00"
 }
