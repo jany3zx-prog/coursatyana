@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "7220407",
+   "title": "Reinforcement Learning Foundations for Business",
+   "description": "Master reinforcement learning core concepts, Markov Decision Processes, Q-learning, DQN, and PPO with Python application",
+   "coupon": "FREE-DEC26-2",
+   "link": "https://www.udemy.com/course/reinforcement-learning-foundations-for-business/?couponCode=FREE-DEC26-2",
+   "rating": 4.6290402,
+   "students": 454,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-24T06:13:04.456877+00:00"
+  },
+  {
+   "id": "7360603",
+   "title": "LLM Evaluation, Testing & Monitoring",
+   "description": "Build LLM-as-a-judge pipelines, test AI outputs with metrics, add CI/CD quality gates and monitor GenAI in production",
+   "coupon": "FREE-DEC26-2",
+   "link": "https://www.udemy.com/course/llm-evaluation-testing-monitoring/?couponCode=FREE-DEC26-2",
+   "rating": 5.0,
+   "students": 315,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-24T06:13:00.963564+00:00"
+  },
+  {
+   "id": "7412689",
+   "title": "Shadow AI Governance: Practical Implementation Guide",
+   "description": "Discover unsanctioned tools, build an AI inventory, triage data risks, and deploy workflows to enable safe adoption.",
+   "coupon": "FREE-DEC26-2",
+   "link": "https://www.udemy.com/course/shadow-ai-governance-practical-implementation-guide/?couponCode=FREE-DEC26-2",
+   "rating": null,
+   "students": 399,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T06:12:52.051122+00:00"
+  },
+  {
+   "id": "7436483",
+   "title": "AI Project Lifecycle: Practical Implementation Guide",
+   "description": "Define measurable metrics, audit data readiness, establish baselines, track experiments, and deploy monitored models.",
+   "coupon": "FREE-DEC26-2",
+   "link": "https://www.udemy.com/course/ai-project-lifecycle-practical-implementation-guide/?couponCode=FREE-DEC26-2",
+   "rating": null,
+   "students": 399,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T06:12:48.269194+00:00"
+  },
+  {
    "id": "7351047",
    "title": "DORA Operational Resilience & ICT Risk Architecture",
    "description": "Master EU DORA compliance, Article 30 vendor remediation, and TIBER-EU TLPT frameworks through enterprise-grade playbook",
@@ -205,5 +253,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T05:18:36.826177+00:00"
+ "updated": "2026-12-24T06:13:12.705088+00:00"
 }
