@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "6847069",
+   "title": "Flutter Masterclass: Build Android and iOS Apps from Scratch",
+   "description": "Learn Flutter in 2025: Master Widgets, UI Design, Navigation & Create Professional Mobile Applications",
+   "coupon": "0788869D8D10963FFA77",
+   "link": "https://www.udemy.com/course/flutter-masterclass-build-android-and-ios-apps-from-scratch/?couponCode=0788869D8D10963FFA77",
+   "rating": 4.670353,
+   "students": 2416,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T12:23:41.417183+00:00"
+  },
+  {
+   "id": "6705915",
+   "title": "Complete Dart Guide: Basics to Advanced Programming 2026",
+   "description": "Master Dart from basics to advanced in 2026. Learn coding fundamentals, OOP, and build robust applications in this Dart",
+   "coupon": "1EED4F441FA0F69E208F",
+   "link": "https://www.udemy.com/course/complete-dart-guide-basics-to-advanced-programming-2025/?couponCode=1EED4F441FA0F69E208F",
+   "rating": 4.219681,
+   "students": 5051,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T12:23:37.964406+00:00"
+  },
+  {
+   "id": "6452121",
+   "title": "Mastering Flutter Admob: Monetize Your Apps Like a Pro[2026]",
+   "description": "Learn complete AdMob integration for Flutter apps on iOS & Android with banner, interstitial, App Open & rewarded ads.",
+   "coupon": "73A39DF29EA950FB95A7",
+   "link": "https://www.udemy.com/course/mastering-flutter-admob-monetize-your-apps-like-a-pro-2025/?couponCode=73A39DF29EA950FB95A7",
+   "rating": 4.735393,
+   "students": 11046,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T12:23:34.544811+00:00"
+  },
+  {
+   "id": "6672613",
+   "title": "Salesforce Admin & Developer Skills from Scratch",
+   "description": "Master Salesforce Admin & Developer skills with Apex, automation, security, integrations and a wide range of core topics",
+   "coupon": "SALESFORCEADMINDEV",
+   "link": "https://www.udemy.com/course/salesforce-admin-training-from-basics-to-advanced-skills/?couponCode=SALESFORCEADMINDEV",
+   "rating": 4.513786,
+   "students": 9180,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-24T12:23:29.724605+00:00"
+  },
+  {
    "id": "6815115",
    "title": "AI for Business Analysts",
    "description": "Craft your Business Analysis deliverables using AI-Driven Strategies with ChatGPT",
@@ -517,5 +565,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T10:59:53.112490+00:00"
+ "updated": "2026-12-24T12:23:45.448064+00:00"
 }
