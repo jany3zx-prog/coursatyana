@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "180362",
+   "title": "The Securities Trade Lifecycle: Front, Middle & Back-Office",
+   "description": "Definitive Trade Lifecycle Guide | Trade Execution | Capture | Enrichment | Confirmation | Settlement | Reconciliation",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/the-securities-trade-lifecycle/?couponCode=FREE_COURSES",
+   "rating": 4.5008283,
+   "students": 29612,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T02:38:53.779792+00:00"
+  },
+  {
    "id": "6315693",
    "title": "Accounting & Financial Statement Analysis: Practical Example",
    "description": "Accounting Bookkeeping, financial statements analysis, accountant, ratio analysis in Excel.",
@@ -145,5 +157,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T01:45:50.464590+00:00"
+ "updated": "2026-12-24T02:38:57.569981+00:00"
 }
