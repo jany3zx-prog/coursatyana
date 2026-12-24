@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "6794847",
+   "title": "Facilitation Skills: Lead Groups to Decisions, 360 Tools",
+   "description": "Everyone agreed, and three weeks later nothing changed? Facilitation skills, workshops, group decisions, team alignment",
+   "coupon": "PAPAHR_DEC_651323",
+   "link": "https://www.udemy.com/course/people-management-ua/?couponCode=PAPAHR_DEC_651323",
+   "rating": 4.939025,
+   "students": 883,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T09:16:25.268401+00:00"
+  },
+  {
+   "id": "5401192",
+   "title": "PHP Laravel: Build Complete Job Portal",
+   "description": "Build Amazing Job Board with PHP Laravel MySQL and Bootstrap and Level up your Web Development Skills",
+   "coupon": "LARAVELJOBPORTAL91",
+   "link": "https://www.udemy.com/course/php-laravel-10-for-2023-build-complete-job-portal/?couponCode=LARAVELJOBPORTAL91",
+   "rating": 4.62352,
+   "students": 6942,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T09:16:17.626736+00:00"
+  },
+  {
+   "id": "7518899",
+   "title": "The EU AI Act: A Practical 1-Hour Guide",
+   "description": "Understand EU AI Act compliance in plain English: risk levels, prohibited AI, GPAI, provider and deployer duties, fines",
+   "coupon": "C35497B65C05D202E1C6",
+   "link": "https://www.udemy.com/course/the-eu-ai-act/?couponCode=C35497B65C05D202E1C6",
+   "rating": null,
+   "students": 0,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T09:16:12.409032+00:00"
+  },
+  {
    "id": "7437069",
    "title": "AI Governance & Ethics for HR Professionals",
    "description": "Audit recruitment tools, manage third-party software liability, and establish internal oversight for workforce systems.",
@@ -361,5 +397,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T08:28:59.618670+00:00"
+ "updated": "2026-12-24T09:16:33.539511+00:00"
 }
