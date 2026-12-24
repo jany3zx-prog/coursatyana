@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "id": "7437069",
+   "title": "AI Governance & Ethics for HR Professionals",
+   "description": "Audit recruitment tools, manage third-party software liability, and establish internal oversight for workforce systems.",
+   "coupon": "FREE-DEC26-2",
+   "link": "https://www.udemy.com/course/ai-governance-ethics-for-hr-professionals/?couponCode=FREE-DEC26-2",
+   "rating": null,
+   "students": 300,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T08:28:53.524691+00:00"
+  },
+  {
+   "id": "7198191",
+   "title": "Strategic Thinking & Critical Analysis",
+   "description": "Develop strategic foresight, root cause analysis, and dual-lens management to drive organizational alignment",
+   "coupon": "FREE-DEC26-2",
+   "link": "https://www.udemy.com/course/strategic-thinking-critical-analysis/?couponCode=FREE-DEC26-2",
+   "rating": null,
+   "students": 423,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T08:28:49.794413+00:00"
+  },
+  {
+   "id": "6626133",
+   "title": "Strategic Leadership: Direction and Execution, 360+ Tools",
+   "description": "Strategy approved at the offsite, forgotten by March? Strategic leadership, strategic planning, OKR, change management",
+   "coupon": "PAPAHR_DEC_242175",
+   "link": "https://www.udemy.com/course/hr-strategy-ru/?couponCode=PAPAHR_DEC_242175",
+   "rating": 5.0,
+   "students": 3108,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T08:28:43.944216+00:00"
+  },
+  {
+   "id": "7252241",
+   "title": "Managing Gen Z Employees with AI: HR Course, 460+ Tools",
+   "description": "Hiring and leading Gen Z the old way? EVP, AI recruiting, onboarding, feedback, rewards, retention, leadership",
+   "coupon": "PAPAHR_DEC_379390",
+   "link": "https://www.udemy.com/course/managing-gen-z-employees-with-ai-hr-course-en/?couponCode=PAPAHR_DEC_379390",
+   "rating": null,
+   "students": 486,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T08:28:39.861960+00:00"
+  },
+  {
+   "id": "7160575",
+   "title": "Payroll Manager: Run Monthly HR Payroll with 50+ Tools",
+   "description": "Close your Payroll Process with Payroll Management, Payroll Compliance and Gross-to-Net checks using 50+ practical tools",
+   "coupon": "PAPAHR_DEC_540103",
+   "link": "https://www.udemy.com/course/people-management-for-hr-ua/?couponCode=PAPAHR_DEC_540103",
+   "rating": 4.4999995,
+   "students": 591,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T08:28:35.803490+00:00"
+  },
+  {
+   "id": "6650411",
+   "title": "Notion AI for Business: Project Management, Wiki, Databases",
+   "description": "Run your team in one workspace: relations, rollups, formulas, CRM, OKR tracker, automations and 10 interactive tools",
+   "coupon": "PAPAHR_DEC_236406",
+   "link": "https://www.udemy.com/course/ai-rekrytointi-hr-prosessien-automaatio-ja-optimointi-fi/?couponCode=PAPAHR_DEC_236406",
+   "rating": null,
+   "students": 534,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T08:28:31.636540+00:00"
+  },
+  {
    "id": "7273113",
    "title": "Directing the Machines: The Agentic-Era Skill Stack",
    "description": "Learn to direct, verify, and decide with AI agents - and build a rare, defensible skill stack for the agentic era.",
@@ -289,5 +361,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T07:15:58.284483+00:00"
+ "updated": "2026-12-24T08:28:59.618670+00:00"
 }
