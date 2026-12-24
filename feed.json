@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "7351047",
+   "title": "DORA Operational Resilience & ICT Risk Architecture",
+   "description": "Master EU DORA compliance, Article 30 vendor remediation, and TIBER-EU TLPT frameworks through enterprise-grade playbook",
+   "coupon": "FREE-DEC26-2",
+   "link": "https://www.udemy.com/course/dora-operational-resilience-ict-risk-architecture/?couponCode=FREE-DEC26-2",
+   "rating": null,
+   "students": 318,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T05:18:29.275381+00:00"
+  },
+  {
+   "id": "7351613",
+   "title": "APEC Cross-Border Privacy Rules (CBPR)",
+   "description": "Master APEC CBPR and PRP transfer rails, audit intake questionnaires, and operationalize global cross-border compliance.",
+   "coupon": "FREE-DEC26-2",
+   "link": "https://www.udemy.com/course/apec-cross-border-privacy-rules-cbpr/?couponCode=FREE-DEC26-2",
+   "rating": null,
+   "students": 314,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T05:18:25.514593+00:00"
+  },
+  {
+   "id": "7353185",
+   "title": "Singapore Personal Data Protection Act (PDPA) Enterprise Com",
+   "description": "Audit DPO controls, automate 72-hour breach response workflows, and eliminate turnover penalties under Singapore PDPA.",
+   "coupon": "FREE-DEC26-2",
+   "link": "https://www.udemy.com/course/singapore-personal-data-protection-act-pdpa-enterprise-com/?couponCode=FREE-DEC26-2",
+   "rating": null,
+   "students": 314,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-24T05:18:21.770877+00:00"
+  },
+  {
    "id": "6748183",
    "title": "Credit Risk Modeling & Cash Flow Analysis Mastery",
    "description": "Understand credit modeling, PD estimation, ratio analysis, and financial diagnostics used in real‑world credit analysis",
@@ -169,5 +205,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T03:29:36.624765+00:00"
+ "updated": "2026-12-24T05:18:36.826177+00:00"
 }
