@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "6647621",
+   "title": "Postgraduate Diploma in Capital Market (PGDCM)",
+   "description": "Master Capital Markets: Stock Trading, Investment Strategies, Derivatives, Portfolio Management & SEBI Regulations",
+   "coupon": "00799FE478FECA3E0305",
+   "link": "https://www.udemy.com/course/pgdincapitalmarket/?couponCode=00799FE478FECA3E0305",
+   "rating": 4.674593,
+   "students": 3629,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T18:53:15.261326+00:00"
+  },
+  {
    "id": "2549887",
    "title": "QGIS Level 1: Fundamentals of QGIS For Smart GIS Work",
    "description": "Do You Want to Play with GIS in the Field of QGIS?! Then Enroll in This Course to Start Playing and Enjoying QGIS!",
@@ -673,5 +685,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T17:23:16.827836+00:00"
+ "updated": "2026-12-24T18:53:19.008878+00:00"
 }
