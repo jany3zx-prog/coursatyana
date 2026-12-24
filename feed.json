@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "180360",
+   "title": "Equity Swaps: A Complete Guide for Finance Professionals",
+   "description": "Understand equity swap contracts, pricing, clearinghouse mechanics, and variance swap structures from basics to advanced",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/equity-swaps/?couponCode=FREE_COURSES",
+   "rating": 4.462059,
+   "students": 6133,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T15:56:20.541323+00:00"
+  },
+  {
+   "id": "6291287",
+   "title": "Emotional Intelligence in Leadership",
+   "description": "Master the Art of Leading and Adapting to various situations",
+   "coupon": "08THDEC",
+   "link": "https://www.udemy.com/course/emotional-intelligence-in-leadership-y/?couponCode=08THDEC",
+   "rating": 4.4628196,
+   "students": 27638,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T15:56:16.879879+00:00"
+  },
+  {
    "id": "6749677",
    "title": "The Professional’s Guide to Credit Portfolio Management",
    "description": "Learn credit analysis, bond pricing, CDS, Basel III compliance, and credit portfolio strategies with real-world insights",
@@ -625,5 +649,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T15:13:24.666471+00:00"
+ "updated": "2026-12-24T15:56:33.046515+00:00"
 }
