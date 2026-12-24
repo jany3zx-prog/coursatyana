@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "id": "6742531",
+   "title": "Interview & CV Mastery: From CV to Job Offer",
+   "description": "Interview preparation & CV writing—ATS-ready resume, STAR answers, elevator pitch, smart questions",
+   "coupon": "DECFREE",
+   "link": "https://www.udemy.com/course/interview-cv-mastery-from-cv-to-job-offer/?couponCode=DECFREE",
+   "rating": 4.557414,
+   "students": 11454,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T10:14:34.545840+00:00"
+  },
+  {
+   "id": "6742525",
+   "title": "Interview Mastery: Land the Offer",
+   "description": "Interview preparation with STAR method, CV review, elevator pitch & smart questions",
+   "coupon": "DECFREE",
+   "link": "https://www.udemy.com/course/interview-mastery-land-the-offer/?couponCode=DECFREE",
+   "rating": 4.332063,
+   "students": 8818,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T10:14:30.518788+00:00"
+  },
+  {
+   "id": "6629477",
+   "title": "AI for Product Management & Innovation",
+   "description": "AI for Product Management: Master GENAI tools for Dynamic Product Management and  Innovation",
+   "coupon": "DECFREE",
+   "link": "https://www.udemy.com/course/ai-for-product-management-innovation/?couponCode=DECFREE",
+   "rating": 4.2534323,
+   "students": 17618,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T10:14:25.858264+00:00"
+  },
+  {
+   "id": "6477577",
+   "title": "ChatGPT for Product Owners",
+   "description": "Deliver Backlogs, Product Strategy, and Agile Outcomes Faster Using AI and ChatGPT",
+   "coupon": "DECFREE",
+   "link": "https://www.udemy.com/course/chatgpt-for-product-managers/?couponCode=DECFREE",
+   "rating": 4.6247187,
+   "students": 9572,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-24T10:14:21.903110+00:00"
+  },
+  {
+   "id": "6739873",
+   "title": "The Complete CV Writing & Tailoring Masterclass",
+   "description": "Write a Job-Winning Resume That Gets Noticed, Passes ATS, and Lands Interviews",
+   "coupon": "DECFREE",
+   "link": "https://www.udemy.com/course/the-complete-cv-writing-tailoring-masterclass/?couponCode=DECFREE",
+   "rating": 4.6256027,
+   "students": 14175,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T10:14:17.717778+00:00"
+  },
+  {
+   "id": "6271431",
+   "title": "Effective Cold Email Outreach: From Strategy to Execution",
+   "description": "GenAI, Email Marketing, Cold Emails, Salesforge, Mailforge, Infraforge",
+   "coupon": "649AF09FB498405F2411",
+   "link": "https://www.udemy.com/course/effective-cold-email-outreach-from-strategy-to-execution/?couponCode=649AF09FB498405F2411",
+   "rating": 4.2935038,
+   "students": 15697,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T10:14:12.618172+00:00"
+  },
+  {
+   "id": "6770165",
+   "title": "Brand Management with Generative AI",
+   "description": "Harness GenAI to craft brand stories, scale content, and engage with precision",
+   "coupon": "42394CE0340B9B639FAD",
+   "link": "https://www.udemy.com/course/brand-management-with-generative-ai-q/?couponCode=42394CE0340B9B639FAD",
+   "rating": 4.346079,
+   "students": 8482,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-24T10:14:09.201226+00:00"
+  },
+  {
+   "id": "6791329",
+   "title": "FigJam Mastery: From Visual Brainstorms to Product Launches",
+   "description": "Learn how to plan, think, and collaborate visually using FigJam’s full toolkit!",
+   "coupon": "380976869E17EEC04440",
+   "link": "https://www.udemy.com/course/figjam-mastery-from-visual-brainstorms-to-product-launches/?couponCode=380976869E17EEC04440",
+   "rating": 4.3446937,
+   "students": 7950,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T10:14:05.777732+00:00"
+  },
+  {
    "id": "6794847",
    "title": "Facilitation Skills: Lead Groups to Decisions, 360 Tools",
    "description": "Everyone agreed, and three weeks later nothing changed? Facilitation skills, workshops, group decisions, team alignment",
@@ -397,5 +493,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T09:16:33.539511+00:00"
+ "updated": "2026-12-24T10:14:37.548675+00:00"
 }
