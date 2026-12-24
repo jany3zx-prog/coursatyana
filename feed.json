@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "6748183",
+   "title": "Credit Risk Modeling & Cash Flow Analysis Mastery",
+   "description": "Understand credit modeling, PD estimation, ratio analysis, and financial diagnostics used in real‑world credit analysis",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/strategic-credit-modeling-and-advanced-financial-diagnostics/?couponCode=FREE_COURSES",
+   "rating": 4.689509,
+   "students": 2886,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T03:29:33.621343+00:00"
+  },
+  {
    "id": "180362",
    "title": "The Securities Trade Lifecycle: Front, Middle & Back-Office",
    "description": "Definitive Trade Lifecycle Guide | Trade Execution | Capture | Enrichment | Confirmation | Settlement | Reconciliation",
@@ -157,5 +169,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T02:38:57.569981+00:00"
+ "updated": "2026-12-24T03:29:36.624765+00:00"
 }
