@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "7509067",
+   "title": "Python Business Reporting and Dashboard Automation",
+   "description": "Build Automated Business Reports, Sales Dashboards, KPI Analytics & Data Visualizations with Pandas, NumPy & Matplotlib",
+   "coupon": "DECFREE03",
+   "link": "https://www.udemy.com/course/python-business-reporting-and-dashboard-automation/?couponCode=DECFREE03",
+   "rating": null,
+   "students": 240,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-24T00:39:15.577935+00:00"
+  },
+  {
+   "id": "7510971",
+   "title": "Build an Inventory Management API with Python & Flask",
+   "description": "Master Python Backend Development, Flask REST APIs, Authentication, Role-Based Access, Inventory and Order Management",
+   "coupon": "DECFREE03",
+   "link": "https://www.udemy.com/course/build-an-inventory-management-api-with-python-flask/?couponCode=DECFREE03",
+   "rating": 5.0,
+   "students": 234,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-24T00:39:09.652826+00:00"
+  },
+  {
    "id": "7194045",
    "title": "Ethics, Bias & Trust in AI",
    "description": "Build ethical AI product judgment to reduce bias, protect trust, and lead responsible AI decisions.",
@@ -109,5 +133,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-23T23:57:58.932005+00:00"
+ "updated": "2026-12-24T00:39:20.921826+00:00"
 }
