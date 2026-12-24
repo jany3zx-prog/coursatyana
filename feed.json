@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "6315693",
+   "title": "Accounting & Financial Statement Analysis: Practical Example",
+   "description": "Accounting Bookkeeping, financial statements analysis, accountant, ratio analysis in Excel.",
+   "coupon": "1BE0FFFADB907282BD19",
+   "link": "https://www.udemy.com/course/accounting-financial-statement-analysis-practical-example/?couponCode=1BE0FFFADB907282BD19",
+   "rating": 4.521658,
+   "students": 8891,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T01:45:45.762142+00:00"
+  },
+  {
    "id": "7509067",
    "title": "Python Business Reporting and Dashboard Automation",
    "description": "Build Automated Business Reports, Sales Dashboards, KPI Analytics & Data Visualizations with Pandas, NumPy & Matplotlib",
@@ -133,5 +145,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T00:39:20.921826+00:00"
+ "updated": "2026-12-24T01:45:50.464590+00:00"
 }
