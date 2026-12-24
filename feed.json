@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "7404549",
+   "title": "FCCM Exam Traps: 50 FIDIC Questions Explained on Video",
+   "description": "Video walkthroughs of 50 FCCM-style FIDIC scenarios: spot the trap, apply IRAC, check the quoted Red Book 2017 clause",
+   "coupon": "PMCFREE-FCCMTR-DEC26",
+   "link": "https://www.udemy.com/course/fccm-exam-traps-50-fidic-questions-explained-on-video/?couponCode=PMCFREE-FCCMTR-DEC26",
+   "rating": 4.7689147,
+   "students": 247,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T14:20:54.910562+00:00"
+  },
+  {
+   "id": "7318427",
+   "title": "FCCM Exam Prep: FIDIC Certified Contract Manager Strategy",
+   "description": "90-minute FCCM strategy: pick the right FIDIC Book and edition, beat close distractors and plan your final study",
+   "coupon": "PMCFREE-FCCMST-DEC26",
+   "link": "https://www.udemy.com/course/fccm-exam-strategy-masterclass-fidic-contract-management/?couponCode=PMCFREE-FCCMST-DEC26",
+   "rating": 4.3277,
+   "students": 356,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-24T14:20:51.259168+00:00"
+  },
+  {
    "id": "6847069",
    "title": "Flutter Masterclass: Build Android and iOS Apps from Scratch",
    "description": "Learn Flutter in 2025: Master Widgets, UI Design, Navigation & Create Professional Mobile Applications",
@@ -565,5 +589,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T12:23:45.448064+00:00"
+ "updated": "2026-12-24T14:20:59.344447+00:00"
 }
