@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "6616381",
+   "title": "Quantum Computing for Decision Makers: Executive Essentials",
+   "description": "What Every Business Leader Needs to Know About Quantum Computing",
+   "coupon": "DECFREE01",
+   "link": "https://www.udemy.com/course/quantum-computing-for-decision-makers-executive-essentials/?couponCode=DECFREE01",
+   "rating": 4.5237575,
+   "students": 14583,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T12:03:33.872127+00:00"
+  },
+  {
    "id": "6839495",
    "title": "School of AI Certified Solutions Architect (Associate)",
    "description": "Master AWS cloud design, high availability, and secure architectures to become a certified Solutions Architect",
@@ -1045,5 +1057,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T11:28:55.747603+00:00"
+ "updated": "2026-12-25T12:03:36.880606+00:00"
 }
