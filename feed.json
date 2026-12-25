@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "7318659",
+   "title": "Claude for Project Management: Cowork, Excel & Reporting",
+   "description": "Get a day a week back: evidence-first status reports, Cowork automation, Claude for Excel and Outlook.",
+   "coupon": "EC35FCC2098A3F61F794",
+   "link": "https://www.udemy.com/course/claude-for-project-management-cowork-excel-reporting/?couponCode=EC35FCC2098A3F61F794",
+   "rating": 3.0,
+   "students": 106,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-25T07:38:50.387529+00:00"
+  },
+  {
    "id": "4715406",
    "title": "Jumpstart your Project Management career",
    "description": "FROM Accidental Project Manager TO Excellent Project Manager",
@@ -781,5 +793,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T06:16:06.786594+00:00"
+ "updated": "2026-12-25T07:38:59.910134+00:00"
 }
