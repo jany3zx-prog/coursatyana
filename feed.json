@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "6870005",
+   "title": "Fundamentals of Marketing and Brand Management Masterclass",
+   "description": "Brand Management, Brand Strategy, Digital Marketing, Ethical and Sustainable Marketing",
+   "coupon": "7C7F2015A657F59D2C05",
+   "link": "https://www.udemy.com/course/fundamentals1/?couponCode=7C7F2015A657F59D2C05",
+   "rating": 4.2126803,
+   "students": 5721,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T22:17:23.860715+00:00"
+  },
+  {
+   "id": "6971017",
+   "title": "Digital Marketing: Crisis & Reputation Management",
+   "description": "Digital Marketing, Crisis Management, social media marketing",
+   "coupon": "B09FE0274BDA336407B4",
+   "link": "https://www.udemy.com/course/digrepman/?couponCode=B09FE0274BDA336407B4",
+   "rating": 4.531684,
+   "students": 5125,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T22:17:19.946894+00:00"
+  },
+  {
+   "id": "6977579",
+   "title": "Marketing Strategy Masterclass: Build a Winning Growth Plan",
+   "description": "Market research & Customer Insights to Execution; Budgeting, ROI & Analytics, Marketing crisis",
+   "coupon": "37255E0B32B51E8772B1",
+   "link": "https://www.udemy.com/course/markstategy/?couponCode=37255E0B32B51E8772B1",
+   "rating": 4.1540327,
+   "students": 5595,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T22:17:16.061473+00:00"
+  },
+  {
+   "id": "7055333",
+   "title": "B2B Strategy: The Ultimate Guide to Business Negotiation",
+   "description": "Master B2B Sales, Procurement & Corporate Negotiation. Learn BATNA, Psychology, and Strategies to Close High-Value Deals",
+   "coupon": "2B7BA57F8382FC1424CD",
+   "link": "https://www.udemy.com/course/b2bnegotiation/?couponCode=2B7BA57F8382FC1424CD",
+   "rating": 4.107575,
+   "students": 2528,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T22:17:12.071938+00:00"
+  },
+  {
+   "id": "7066233",
+   "title": "Marketing Psychology Mastery: Digital Persuasion & Behavior",
+   "description": "Master Consumer Psychology: Ethical Persuasion, Visual Design, Copy & Pricing for Higher Conversions",
+   "coupon": "CFF35957EE3BFEF8E335",
+   "link": "https://www.udemy.com/course/digmarkpsy/?couponCode=CFF35957EE3BFEF8E335",
+   "rating": 4.3106003,
+   "students": 2073,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T22:17:08.161309+00:00"
+  },
+  {
    "id": "4001272",
    "title": "ArcGIS Level 2: Advanced Analysis, Editing and Mapping",
    "description": "If you want to Learn Advanced Analysis, Advanced Editing and Mapping of ArcMap, Then This Course is For You.",
@@ -1213,5 +1273,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T20:25:42.509897+00:00"
+ "updated": "2026-12-25T22:17:26.870708+00:00"
 }
