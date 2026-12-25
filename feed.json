@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "6971405",
+   "title": "AI for HR: Transforming HR Management with GenAI",
+   "description": "Learn how to use AI in HR, explore generative AI tools for HR professionals, and optimize HR operations and compliance.",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/ai-for-strategic-hr-operations-and-compliance-z/?couponCode=FREE_COURSES",
+   "rating": 4.474987,
+   "students": 3010,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-25T02:28:12.010696+00:00"
+  },
+  {
    "id": "6647621",
    "title": "Postgraduate Diploma in Capital Market (PGDCM)",
    "description": "Master Capital Markets: Stock Trading, Investment Strategies, Derivatives, Portfolio Management & SEBI Regulations",
@@ -685,5 +697,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-24T18:53:19.008878+00:00"
+ "updated": "2026-12-25T02:28:18.851286+00:00"
 }
