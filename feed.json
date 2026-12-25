@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6647373",
+   "title": "Coaching Course: ICF Core Competencies, GROW, 260+ Tools",
+   "description": "Coach employees and clients: GROW model, powerful questions, feedback, 1:1 meetings, emotional intelligence, mentoring",
+   "coupon": "PAPAHR_DEC_799187",
+   "link": "https://www.udemy.com/course/coaching-skills-for-hr-google-approach-icf-ecf-model/?couponCode=PAPAHR_DEC_799187",
+   "rating": 4.062952,
+   "students": 5320,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T14:30:08.151774+00:00"
+  },
+  {
+   "id": "6633889",
+   "title": "Multigenerational Management: Gen Z to Boomers, 340+ Tools",
+   "description": "Thirty-five years between the oldest and youngest? Gen Z, Alpha, Millennials and Boomers in one team, one system",
+   "coupon": "PAPAHR_DEC_094219",
+   "link": "https://www.udemy.com/course/zoomers-ru/?couponCode=PAPAHR_DEC_094219",
+   "rating": 4.155581,
+   "students": 3026,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T14:30:03.917349+00:00"
+  },
+  {
    "id": "5415040",
    "title": "PHP Laravel: Build Real Estate Management System",
    "description": "Build Real Estate Property Listing Project with Laravel 10 MySQL and Bootstrap and Build up your Web Development Skills",
@@ -1093,5 +1117,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T13:43:58.732996+00:00"
+ "updated": "2026-12-25T14:30:11.841368+00:00"
 }
