@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "7243101",
+   "title": "Business Continuity: Risk, Succession, Recovery, 390+ Tools",
+   "description": "Build a business continuity plan with ready tools: risk register, ISO 31000, succession planning, crisis management",
+   "coupon": "PAPAHR_DEC_064549",
+   "link": "https://www.udemy.com/course/coo-ua-s/?couponCode=PAPAHR_DEC_064549",
+   "rating": null,
+   "students": 397,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T12:56:05.885925+00:00"
+  },
+  {
+   "id": "6729957",
+   "title": "Practical AI for Finance: Reports That Reconcile, 100+ Tools",
+   "description": "AI explains the numbers confidently, but do they add up? AI for finance teams: reporting, variance, forecasts",
+   "coupon": "PAPAHR_DEC_994819",
+   "link": "https://www.udemy.com/course/financial-literacy-for-business-efficiency-driven-strategy/?couponCode=PAPAHR_DEC_994819",
+   "rating": 4.9396744,
+   "students": 3334,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T12:56:01.608405+00:00"
+  },
+  {
    "id": "6616381",
    "title": "Quantum Computing for Decision Makers: Executive Essentials",
    "description": "What Every Business Leader Needs to Know About Quantum Computing",
@@ -1057,5 +1081,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T12:03:36.880606+00:00"
+ "updated": "2026-12-25T12:56:11.631500+00:00"
 }
