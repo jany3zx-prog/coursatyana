@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "id": "4715406",
+   "title": "Jumpstart your Project Management career",
+   "description": "FROM Accidental Project Manager TO Excellent Project Manager",
+   "coupon": "CHRISTMASDAY",
+   "link": "https://www.udemy.com/course/jumpstart-your-project-management-career/?couponCode=CHRISTMASDAY",
+   "rating": 4.347075,
+   "students": 28963,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T06:16:03.032764+00:00"
+  },
+  {
+   "id": "5194730",
+   "title": "How to Add Value in the Project Management Role",
+   "description": "Unfollow some \"Roles\" and Follow some \"Rules\"",
+   "coupon": "CHRISTMASDAY",
+   "link": "https://www.udemy.com/course/how-to-add-value-in-the-project-management-role/?couponCode=CHRISTMASDAY",
+   "rating": 4.166921,
+   "students": 17173,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T06:15:59.132023+00:00"
+  },
+  {
+   "id": "6132275",
+   "title": "The 3C’s to Become an AI-Ready Project Manager",
+   "description": "Get more Clarity, Confidence, and Conviction to be AI-Ready PM",
+   "coupon": "CHRISTMASDAY",
+   "link": "https://www.udemy.com/course/the-3cs-to-become-an-ai-ready-project-manager/?couponCode=CHRISTMASDAY",
+   "rating": 4.0096917,
+   "students": 6651,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T06:15:54.203247+00:00"
+  },
+  {
+   "id": "7159419",
+   "title": "AI Literacy for Project Managers",
+   "description": "Plan, Lead, and Deliver AI Projects with Confidence",
+   "coupon": "CHRISTMASDAY",
+   "link": "https://www.udemy.com/course/ai-literacy-for-project-managers/?couponCode=CHRISTMASDAY",
+   "rating": 4.4177213,
+   "students": 645,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T06:15:50.421779+00:00"
+  },
+  {
+   "id": "6523389",
+   "title": "GPHR Exam Prep: HRCI Global HR + PHRi, SHRM, 870+ Tools",
+   "description": "Prepare for GPHR: human resources certification, global strategy, expat payroll, HR analytics, quizzes and checklists",
+   "coupon": "PAPAHR_DEC_681373",
+   "link": "https://www.udemy.com/course/gphr-the-global-professional-in-human-resources-by-hrci/?couponCode=PAPAHR_DEC_681373",
+   "rating": 4.637405,
+   "students": 8571,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T06:15:46.417126+00:00"
+  },
+  {
+   "id": "7416563",
+   "title": "AI Model Risk Management: Validate, Monitor and Govern AI",
+   "description": "Validate AI, challenge LLM evidence and brief your committee, using the rules as they stand after SR 26-2.",
+   "coupon": "2BE465E15FB6A2E2CCE9",
+   "link": "https://www.udemy.com/course/ai-model-risk-management-validate-monitor-and-govern-ai/?couponCode=2BE465E15FB6A2E2CCE9",
+   "rating": null,
+   "students": 106,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-25T06:15:35.761286+00:00"
+  },
+  {
+   "id": "6606501",
+   "title": "Leading Asynchronous Organizations: Fewer Calls, 70+ Tools",
+   "description": "A meeting for every decision, across five time zones? Leading asynchronous and remote teams: written decisions, handoffs",
+   "coupon": "PAPAHR_DEC_727076",
+   "link": "https://www.udemy.com/course/building-resilient-teams-overcome-challenges-together/?couponCode=PAPAHR_DEC_727076",
+   "rating": 4.3786554,
+   "students": 7378,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T06:15:31.217593+00:00"
+  },
+  {
    "id": "6971405",
    "title": "AI for HR: Transforming HR Management with GenAI",
    "description": "Learn how to use AI in HR, explore generative AI tools for HR professionals, and optimize HR operations and compliance.",
@@ -697,5 +781,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T02:28:18.851286+00:00"
+ "updated": "2026-12-25T06:16:06.786594+00:00"
 }
