@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "5812670",
+   "title": "Practical IoT Security and Penetration testing for Beginners",
+   "description": "Learn the Basics of IoT security and penetration testing of IoT devices with hands on course",
+   "coupon": "A648890443731C4C35D6",
+   "link": "https://www.udemy.com/course/iot-security-beginners/?couponCode=A648890443731C4C35D6",
+   "rating": 4.315342,
+   "students": 20880,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T15:49:00.658158+00:00"
+  },
+  {
    "id": "7028709",
    "title": "AI Literacy for All Employees: ChatGPT, Claude, 7 Tools",
    "description": "Write clearer drafts: prompt engineering, generative AI, Gemini and Copilot, with an answer checklist and practice plan",
@@ -1129,5 +1141,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T15:10:56.001501+00:00"
+ "updated": "2026-12-25T15:49:03.665563+00:00"
 }
