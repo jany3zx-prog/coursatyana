@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "id": "6839495",
+   "title": "School of AI Certified Solutions Architect (Associate)",
+   "description": "Master AWS cloud design, high availability, and secure architectures to become a certified Solutions Architect",
+   "coupon": "DECFREE02",
+   "link": "https://www.udemy.com/course/school-of-ai-certified-solutions-architect-associate/?couponCode=DECFREE02",
+   "rating": 4.605795,
+   "students": 10049,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T11:28:52.741743+00:00"
+  },
+  {
+   "id": "6896605",
+   "title": "Senior Executive Program: AI, Robotics, and Systems",
+   "description": "Lead the future of intelligent enterprises through mastery of AI, robotics, and complex system innovation",
+   "coupon": "DECFREE01",
+   "link": "https://www.udemy.com/course/senior-executive-program-ai-robotics-and-systems/?couponCode=DECFREE01",
+   "rating": 4.284828,
+   "students": 8503,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T11:28:49.031605+00:00"
+  },
+  {
+   "id": "6751609",
+   "title": "Creativity Masterclass: Create Great Ideas for Anything",
+   "description": "Learn powerful techniques to generate ideas for Apps, Business, Stories & more + AI Idea eBook for life-changing ideas",
+   "coupon": "IDEAS100-DEC2026",
+   "link": "https://www.udemy.com/course/creativity-masterclass-generate-great-ideas-for-anything/?couponCode=IDEAS100-DEC2026",
+   "rating": 4.7888293,
+   "students": 2500,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T11:28:41.265978+00:00"
+  },
+  {
+   "id": "2970530",
+   "title": "Home Workout Habits in 10 Min - Fitness for Busy-Lazy People",
+   "description": "You Can Improve Fitness, Muscle Building, Fat Loss and Weight Loss by Doing a Simple and Short  Home Workout Daily",
+   "coupon": "7834311607ABC8F5482B",
+   "link": "https://www.udemy.com/course/home-workout-habits-10-minutes-or-less-for-busy-lazy-people/?couponCode=7834311607ABC8F5482B",
+   "rating": 4.362837,
+   "students": 40628,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T11:28:37.432326+00:00"
+  },
+  {
+   "id": "2966802",
+   "title": "Public Speaking for Parents - Teach Your Kids to Present 1Hr",
+   "description": "You can help your child become an excellent speaker and build confidence for Every communications opportunity in Life!",
+   "coupon": "DD264028BE8D97B857A1",
+   "link": "https://www.udemy.com/course/public-speaking-for-parents-teach-your-kids-to-present-1hr/?couponCode=DD264028BE8D97B857A1",
+   "rating": 4.2004395,
+   "students": 39328,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T11:28:33.813612+00:00"
+  },
+  {
+   "id": "2835516",
+   "title": "Complete TikTok Marketing Course for Business TikTok Habits",
+   "description": "Learn Daily TikTok Marketing Habits to Promote Your Business or Passion - You Can Master TikTok Marketing",
+   "coupon": "23EFA13D08E56BFBCFEA",
+   "link": "https://www.udemy.com/course/complete-tiktok-marketing-course-for-business-tiktok-habits/?couponCode=23EFA13D08E56BFBCFEA",
+   "rating": 4.1346416,
+   "students": 39406,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T11:28:29.802931+00:00"
+  },
+  {
+   "id": "363942",
+   "title": "Public Speaking for College Students: Become a Great Speaker",
+   "description": "Public speaking may be the single most important skill for long-term success and you are unlikely to learn it in college",
+   "coupon": "E6DC79D854E3A11E1212",
+   "link": "https://www.udemy.com/course/public-speaking-for-college-students/?couponCode=E6DC79D854E3A11E1212",
+   "rating": 4.3770413,
+   "students": 54580,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T11:28:26.136158+00:00"
+  },
+  {
    "id": "7313609",
    "title": "Claude Certified Developer Foundations: Build & Pass CCDV-F",
    "description": "Build Claude applications that hold up in production — and prepare for the CCDV-F exam. Independent, unofficial.",
@@ -961,5 +1045,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T10:52:30.444905+00:00"
+ "updated": "2026-12-25T11:28:55.747603+00:00"
 }
