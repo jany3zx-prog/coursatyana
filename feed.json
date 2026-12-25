@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6870529",
+   "title": "Business Communication for Leaders 2026",
+   "description": "Master active listening, business writing, and GenAI to lead with clarity and influence",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/the-executive-communicator-leading-with-clarity/?couponCode=FREE_COURSES",
+   "rating": 4.4940944,
+   "students": 2036,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T17:10:24.143491+00:00"
+  },
+  {
+   "id": "6726791",
+   "title": "Credit Risk Analysis & Fixed Income Essentials",
+   "description": "Master credit evaluation, bond analysis, and risk assessment techniques used in banking and investing",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/principles-of-credit-evaluation-and-fixed-income-instruments/?couponCode=FREE_COURSES",
+   "rating": 4.8122725,
+   "students": 2923,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T17:10:20.699401+00:00"
+  },
+  {
    "id": "6758145",
    "title": "Innovative AI Practices in Telemedicine & Virtual Care",
    "description": "Deliver Smarter Virtual Care: AI for Diagnostics, RPM, Virtual Assistants & Personalized Treatment Planning",
@@ -1177,5 +1201,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T16:30:30.797079+00:00"
+ "updated": "2026-12-25T17:10:27.864456+00:00"
 }
