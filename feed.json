@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "id": "6630021",
+   "title": "AI-Ready Manager: Decide How Your Team Uses AI, 450+ Tools",
+   "description": "Your team already uses AI, each in their own way? AI for managers: prompts, context, agents, Claude, rollout",
+   "coupon": "PAPAHR_DEC_886557",
+   "link": "https://www.udemy.com/course/chatgpt-for-hr/?couponCode=PAPAHR_DEC_886557",
+   "rating": 4.106383,
+   "students": 3124,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T10:12:31.231173+00:00"
+  },
+  {
+   "id": "6582669",
+   "title": "Workshop Facilitation: Run Productive Meetings, 290+ Tools",
+   "description": "Lead any group to a decision: facilitator training, agenda design, brainstorming, consensus, conflict, team building",
+   "coupon": "PAPAHR_DEC_150792",
+   "link": "https://www.udemy.com/course/facilitation-skills-lead-productive-engaging-meetings/?couponCode=PAPAHR_DEC_150792",
+   "rating": 4.5000834,
+   "students": 8921,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T10:12:27.409784+00:00"
+  },
+  {
+   "id": "6612417",
+   "title": "Prioritization: Three Priorities, Not Nine, 260+ Tools",
+   "description": "Nine priorities, none of them done? Prioritization with OKR, KPI design, decision making, time audit and delegation",
+   "coupon": "PAPAHR_DEC_636766",
+   "link": "https://www.udemy.com/course/okr-for-managers-and-employees/?couponCode=PAPAHR_DEC_636766",
+   "rating": 4.7806625,
+   "students": 3206,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T10:12:23.577236+00:00"
+  },
+  {
+   "id": "6593255",
+   "title": "Cross-Cultural Communication: When Yes Means No, 400 Tools",
+   "description": "Intercultural skills for global teams: feedback, negotiation and decisions across cultures, plus English for HR lessons",
+   "coupon": "PAPAHR_DEC_655329",
+   "link": "https://www.udemy.com/course/mastering-cross-cultural-communication-in-global-teams/?couponCode=PAPAHR_DEC_655329",
+   "rating": 4.685795,
+   "students": 7499,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T10:12:19.786331+00:00"
+  },
+  {
+   "id": "6599125",
+   "title": "Gen Z at Work Course: Digital HR, HRIS, 3900+ Tools",
+   "description": "Manage young employees: Generation Z engagement, Gen Alpha talent, digital workforce, survey kits and feedback scripts",
+   "coupon": "PAPAHR_DEC_457313",
+   "link": "https://www.udemy.com/course/gen-z-hr-mastery-hire-engage-retain-zoomers-generation/?couponCode=PAPAHR_DEC_457313",
+   "rating": 4.6677537,
+   "students": 7984,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T10:12:16.238142+00:00"
+  },
+  {
+   "id": "6620589",
+   "title": "Facilitation for Trainers: Let the Group Work, 310 Tools",
+   "description": "Adults do not learn from being told? Facilitation for trainers: session design, group dynamics, coaching, conflict",
+   "coupon": "PAPAHR_DEC_812486",
+   "link": "https://www.udemy.com/course/hr-bots-ru/?couponCode=PAPAHR_DEC_812486",
+   "rating": 5.0,
+   "students": 3039,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T10:12:12.418465+00:00"
+  },
+  {
    "id": "7518067",
    "title": "WordPress with AI: No-Code Business Website, 30+ Tools",
    "description": "Plan, design and launch your own site: web design basics, AI copywriting, contact forms, plugins, blog SEO, 6 HTML tools",
@@ -853,5 +925,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T09:26:33.238616+00:00"
+ "updated": "2026-12-25T10:12:35.347717+00:00"
 }
