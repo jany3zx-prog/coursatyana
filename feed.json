@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "6758145",
+   "title": "Innovative AI Practices in Telemedicine & Virtual Care",
+   "description": "Deliver Smarter Virtual Care: AI for Diagnostics, RPM, Virtual Assistants & Personalized Treatment Planning",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/innovative-ai-practices-in-telemedicine-virtual-care/?couponCode=FREE_COURSES",
+   "rating": 4.5546436,
+   "students": 4107,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T16:30:27.788863+00:00"
+  },
+  {
+   "id": "6917843",
+   "title": "Advanced Digital Health: Data, Privacy & Governance",
+   "description": "Master digital health data, interoperability, privacy, and ethical governance in modern healthcare environments",
+   "coupon": "STARFREE_COURSES",
+   "link": "https://www.udemy.com/course/advanced-digital-health-data-governance-essentials/?couponCode=STARFREE_COURSES",
+   "rating": 4.3807845,
+   "students": 1951,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T16:30:23.089414+00:00"
+  },
+  {
+   "id": "6664459",
+   "title": "Credit Risk Analysis & AI-Powered Underwriting 2026",
+   "description": "Master AI-Powered Credit Risk Analytics, Corporate Credit Assessment, Underwriting and Financial Risk Decision-Making",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/credit-risk-essentials-analytics-ai-underwriting/?couponCode=FREE_COURSES",
+   "rating": 4.465147,
+   "students": 12744,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T16:30:19.045983+00:00"
+  },
+  {
    "id": "5812670",
    "title": "Practical IoT Security and Penetration testing for Beginners",
    "description": "Learn the Basics of IoT security and penetration testing of IoT devices with hands on course",
@@ -1141,5 +1177,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T15:49:03.665563+00:00"
+ "updated": "2026-12-25T16:30:30.797079+00:00"
 }
