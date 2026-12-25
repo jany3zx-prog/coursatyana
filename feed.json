@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "4001272",
+   "title": "ArcGIS Level 2: Advanced Analysis, Editing and Mapping",
+   "description": "If you want to Learn Advanced Analysis, Advanced Editing and Mapping of ArcMap, Then This Course is For You.",
+   "coupon": "BD202612",
+   "link": "https://www.udemy.com/course/arcgislevel2/?couponCode=BD202612",
+   "rating": 4.3150992,
+   "students": 1068,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T20:25:39.498870+00:00"
+  },
+  {
    "id": "6870529",
    "title": "Business Communication for Leaders 2026",
    "description": "Master active listening, business writing, and GenAI to lead with clarity and influence",
@@ -1201,5 +1213,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T17:10:27.864456+00:00"
+ "updated": "2026-12-25T20:25:42.509897+00:00"
 }
