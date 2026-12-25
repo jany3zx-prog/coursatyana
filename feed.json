@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "5415040",
+   "title": "PHP Laravel: Build Real Estate Management System",
+   "description": "Build Real Estate Property Listing Project with Laravel 10 MySQL and Bootstrap and Build up your Web Development Skills",
+   "coupon": "LARAREALESTATE76",
+   "link": "https://www.udemy.com/course/php-laravel-2023-build-real-estate-management-system/?couponCode=LARAREALESTATE76",
+   "rating": 4.2049036,
+   "students": 27034,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T13:43:53.285819+00:00"
+  },
+  {
    "id": "7243101",
    "title": "Business Continuity: Risk, Succession, Recovery, 390+ Tools",
    "description": "Build a business continuity plan with ready tools: risk register, ISO 31000, succession planning, crisis management",
@@ -1081,5 +1093,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T12:56:11.631500+00:00"
+ "updated": "2026-12-25T13:43:58.732996+00:00"
 }
