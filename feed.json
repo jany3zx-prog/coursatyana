@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "7407683",
+   "title": "Compliance in Financial Services: A Guide for Management",
+   "description": "Regulatory compliance in financial services: compliance risk assessment, monitoring, board reporting and inspections",
+   "coupon": "COMP-DEC-A",
+   "link": "https://www.udemy.com/course/compliance-in-financial-services-a-guide-for-management/?couponCode=COMP-DEC-A",
+   "rating": 5.0,
+   "students": 118,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T08:32:11.442395+00:00"
+  },
+  {
+   "id": "7515365",
+   "title": "Practical Cathodic Protection for Pipelines and Tanks",
+   "description": "Take pipe-to-soil readings you can trust, judge each test post, and trace rectifier faults, with worked numbers",
+   "coupon": "CP-OPEN-10",
+   "link": "https://www.udemy.com/course/practical-cathodic-protection-for-pipelines-and-tanks/?couponCode=CP-OPEN-10",
+   "rating": null,
+   "students": 0,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T08:32:05.962998+00:00"
+  },
+  {
    "id": "7318659",
    "title": "Claude for Project Management: Cowork, Excel & Reporting",
    "description": "Get a day a week back: evidence-first status reports, Cowork automation, Claude for Excel and Outlook.",
@@ -793,5 +817,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T07:38:59.910134+00:00"
+ "updated": "2026-12-25T08:32:14.552337+00:00"
 }
