@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "7518067",
+   "title": "WordPress with AI: No-Code Business Website, 30+ Tools",
+   "description": "Plan, design and launch your own site: web design basics, AI copywriting, contact forms, plugins, blog SEO, 6 HTML tools",
+   "coupon": "PAPAHR_DEC_012758",
+   "link": "https://www.udemy.com/course/wordpress-with-ai-no-code-business-website-30-tools/?couponCode=PAPAHR_DEC_012758",
+   "rating": null,
+   "students": 0,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-25T09:26:30.231231+00:00"
+  },
+  {
+   "id": "7352341",
+   "title": "Sales Operations Director: Forecast, Quotas, CRM, 200+ Tools",
+   "description": "Run sales ops as one system: capacity planning, territory design, pipeline health, KPI scorecard, QBR, 90-day plan",
+   "coupon": "PAPAHR_DEC_969356",
+   "link": "https://www.udemy.com/course/sales-operations-director-forecast-pipeline-quotas-crm/?couponCode=PAPAHR_DEC_969356",
+   "rating": 4.0,
+   "students": 313,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T09:26:18.846635+00:00"
+  },
+  {
+   "id": "7367733",
+   "title": "Product Owner Course: Backlog, Roadmap, 230+ Tools",
+   "description": "Use 230+ tools for Scrum and Agile delivery with user stories, acceptance criteria and practical prioritization",
+   "coupon": "PAPAHR_DEC_942729",
+   "link": "https://www.udemy.com/course/product-owner-course-backlog-roadmap-230-tools/?couponCode=PAPAHR_DEC_942729",
+   "rating": null,
+   "students": 200,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T09:26:15.074328+00:00"
+  },
+  {
    "id": "7407683",
    "title": "Compliance in Financial Services: A Guide for Management",
    "description": "Regulatory compliance in financial services: compliance risk assessment, monitoring, board reporting and inspections",
@@ -817,5 +853,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T08:32:14.552337+00:00"
+ "updated": "2026-12-25T09:26:33.238616+00:00"
 }
