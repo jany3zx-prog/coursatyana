@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "7028709",
+   "title": "AI Literacy for All Employees: ChatGPT, Claude, 7 Tools",
+   "description": "Write clearer drafts: prompt engineering, generative AI, Gemini and Copilot, with an answer checklist and practice plan",
+   "coupon": "PAPAHR_DEC_493445",
+   "link": "https://www.udemy.com/course/critical-thinking-ru/?couponCode=PAPAHR_DEC_493445",
+   "rating": null,
+   "students": 773,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-25T15:10:51.421438+00:00"
+  },
+  {
    "id": "6647373",
    "title": "Coaching Course: ICF Core Competencies, GROW, 260+ Tools",
    "description": "Coach employees and clients: GROW model, powerful questions, feedback, 1:1 meetings, emotional intelligence, mentoring",
@@ -1117,5 +1129,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T14:30:11.841368+00:00"
+ "updated": "2026-12-25T15:10:56.001501+00:00"
 }
