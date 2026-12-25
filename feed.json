@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "7313609",
+   "title": "Claude Certified Developer Foundations: Build & Pass CCDV-F",
+   "description": "Build Claude applications that hold up in production — and prepare for the CCDV-F exam. Independent, unofficial.",
+   "coupon": "02F4837419A0C181BBB7",
+   "link": "https://www.udemy.com/course/claude-certified-developer-foundations-build-pass-ccdv-f/?couponCode=02F4837419A0C181BBB7",
+   "rating": 3.86166,
+   "students": 112,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T10:52:27.421931+00:00"
+  },
+  {
+   "id": "7419357",
+   "title": "Non-Human Identity Security: Secrets, Tokens and AI Agents",
+   "description": "Find, scope, rotate and revoke the keys, tokens and service accounts behind AI agents, with free labs on your laptop",
+   "coupon": "0925AF8A8E369345E675",
+   "link": "https://www.udemy.com/course/non-human-identity-security-secrets-tokens-and-ai-agents/?couponCode=0925AF8A8E369345E675",
+   "rating": 5.0,
+   "students": 113,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T10:52:23.757299+00:00"
+  },
+  {
+   "id": "7112639",
+   "title": "CGEIT Crash Course: Enterprise IT Governance with AI Tools",
+   "description": "Fast-track CGEIT exam prep: governance frameworks, IT resources, benefits realization & risk optimization with AI",
+   "coupon": "E9611A9F77A17EE1AF03",
+   "link": "https://www.udemy.com/course/cgeit-crash-course-enterprise-it-governance-with-ai-tools-j/?couponCode=E9611A9F77A17EE1AF03",
+   "rating": null,
+   "students": 114,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-25T10:52:20.104025+00:00"
+  },
+  {
    "id": "6630021",
    "title": "AI-Ready Manager: Decide How Your Team Uses AI, 450+ Tools",
    "description": "Your team already uses AI, each in their own way? AI for managers: prompts, context, agents, Claude, rollout",
@@ -925,5 +961,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T10:12:35.347717+00:00"
+ "updated": "2026-12-25T10:52:30.444905+00:00"
 }
