@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "4822268",
+   "title": "Investing in Africa - Key factors for Investors to consider",
+   "description": "Your essential guide to investing in Africa",
+   "coupon": "08THDEC",
+   "link": "https://www.udemy.com/course/investing-in-africa-key-factors-for-investors-to-consider/?couponCode=08THDEC",
+   "rating": 4.5830393,
+   "students": 23382,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T14:59:37.961888+00:00"
+  },
+  {
+   "id": "4762718",
+   "title": "Self Discipline will Change Your life for GOOD",
+   "description": "Find freedom, Equip Yourself, Develop Habits with downloadable materials for your use - It is a packed course",
+   "coupon": "22NDDEC26",
+   "link": "https://www.udemy.com/course/self-discipline-will-change-your-life-for-good/?couponCode=22NDDEC26",
+   "rating": 4.3137293,
+   "students": 54582,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T14:59:34.112338+00:00"
+  },
+  {
+   "id": "5039256",
+   "title": "Fundamentals of Financial Services",
+   "description": "Understanding key elements and basic workings of the Financial Services Industry (useful for exams as well)",
+   "coupon": "22NDDEC26",
+   "link": "https://www.udemy.com/course/fundamentals-of-financial-services/?couponCode=22NDDEC26",
+   "rating": 4.419013,
+   "students": 55908,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T14:59:30.150113+00:00"
+  },
+  {
    "id": "7354037",
    "title": "Construction Commercial Risk Management: Practical Framework",
    "description": "Control Commercial Risk Across Contracts, Cost, Time, Cash, Entitlement, Evidence and Recovery",
@@ -1417,5 +1453,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-26T14:29:03.662186+00:00"
+ "updated": "2026-12-26T14:59:49.267383+00:00"
 }
