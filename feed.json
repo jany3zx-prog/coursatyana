@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "6821521",
+   "title": "Bacteriophage Therapy Unleashed: From Theory to Lab Practice",
+   "description": "Microbiology,Phage,Virology,Antibiotic resistance,Superbug,Lab techniques,Quality control,molecular biology,Medical",
+   "coupon": "C76F21D054C0B5736CB9",
+   "link": "https://www.udemy.com/course/phage-therapy-unleashed-from-theory-to-lab-practice/?couponCode=C76F21D054C0B5736CB9",
+   "rating": 3.361499,
+   "students": 114,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T10:58:33.468141+00:00"
+  },
+  {
    "id": "7052803",
    "title": "Graphics Design and Video Editing: All in One Course",
    "description": "All-in-One Creative Course for Designers, Content Creators & Freelancers",
@@ -1369,5 +1381,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-26T09:59:32.420689+00:00"
+ "updated": "2026-12-26T10:58:36.497860+00:00"
 }
