@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "1712214",
+   "title": "The HTML5 Course: From Basic to Advanced",
+   "description": "Learn HTML5: Interactive way, step by step and easy to follow. Great for Absolute Beginners!!",
+   "coupon": "HTML5DEC26",
+   "link": "https://www.udemy.com/course/interactive-html-course/?couponCode=HTML5DEC26",
+   "rating": 4.243177,
+   "students": 217206,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T17:55:17.997052+00:00"
+  },
+  {
    "id": "4822268",
    "title": "Investing in Africa - Key factors for Investors to consider",
    "description": "Your essential guide to investing in Africa",
@@ -1453,5 +1465,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-26T14:59:49.267383+00:00"
+ "updated": "2026-12-26T17:55:21.003595+00:00"
 }
