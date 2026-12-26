@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6660247",
+   "title": "AI for Enterprise Transformation: A Roadmap for Leaders",
+   "description": "Design a scalable AI roadmap for enterprise transformation. Align strategy, governance, and automation to drive ROI.",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/ai-at-scale-roadmap-for-enterprise-transformation/?couponCode=FREE_COURSES",
+   "rating": 4.561677,
+   "students": 2183,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-26T03:09:53.085762+00:00"
+  },
+  {
+   "id": "7241667",
+   "title": "Machine Learning with Python: Hands-On Real-World Projects",
+   "description": "Learn Machine Learning with Python, NumPy, Pandas, Scikit-Learn, TensorFlow, Deep Learning, and real-world projects.",
+   "coupon": "4BFB184277DCB48CE5BE",
+   "link": "https://www.udemy.com/course/machine-learning-with-python-hands-on-real-world-projects/?couponCode=4BFB184277DCB48CE5BE",
+   "rating": null,
+   "students": 2,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-26T03:09:45.197263+00:00"
+  },
+  {
    "id": "6188591",
    "title": "Financial Services - Overview of Central Banks",
    "description": "Get an understanding of How Central Banks work, services they provide, products they offer and ample examples",
@@ -1309,5 +1333,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-26T02:23:11.099408+00:00"
+ "updated": "2026-12-26T03:09:56.104826+00:00"
 }
