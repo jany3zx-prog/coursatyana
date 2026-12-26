@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "7052803",
+   "title": "Graphics Design and Video Editing: All in One Course",
+   "description": "All-in-One Creative Course for Designers, Content Creators & Freelancers",
+   "coupon": "0569885911A35D1B30D7",
+   "link": "https://www.udemy.com/course/graphics-design-and-video-editing-all-in-one-course/?couponCode=0569885911A35D1B30D7",
+   "rating": 4.078132,
+   "students": 2085,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T09:59:28.770891+00:00"
+  },
+  {
+   "id": "5636472",
+   "title": "PHP Master Class - The Complete PHP Developer Course",
+   "description": "Learn Everything You Need to Become a Professional PHP Developer . A true PHP for Beginners Course",
+   "coupon": "36751BBDBD28A48E7AD0",
+   "link": "https://www.udemy.com/course/php-master-class-the-complete-php-developer-course/?couponCode=36751BBDBD28A48E7AD0",
+   "rating": 4.16979,
+   "students": 37072,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T09:59:24.375857+00:00"
+  },
+  {
    "id": "6731263",
    "title": "PHP CodeIgniter 4: Build Coffee Shop Management System 2026",
    "description": "Learn to Build a Complete Coffee Shop Management System Using PHP CodeIgniter 4, MySQL, Bootstrap and PayPal",
@@ -1345,5 +1369,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-26T09:15:54.349197+00:00"
+ "updated": "2026-12-26T09:59:32.420689+00:00"
 }
