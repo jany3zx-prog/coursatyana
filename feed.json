@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "7354037",
+   "title": "Construction Commercial Risk Management: Practical Framework",
+   "description": "Control Commercial Risk Across Contracts, Cost, Time, Cash, Entitlement, Evidence and Recovery",
+   "coupon": "PMCEDGE-RISK-T100",
+   "link": "https://www.udemy.com/course/construction-commercial-risk-management-practical-framework/?couponCode=PMCEDGE-RISK-T100",
+   "rating": null,
+   "students": 311,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T14:28:55.723290+00:00"
+  },
+  {
+   "id": "5618180",
+   "title": "AI for Career Development: Resume, CV & Interview Skills",
+   "description": "Build your career plan, improve your resume and prepare for job interviews with AI. Practical examples using Gemini.",
+   "coupon": "PMCEDGE-AICAR-FREE26",
+   "link": "https://www.udemy.com/course/mastering-your-career-with-google-bard-your-ai-career-coach/?couponCode=PMCEDGE-AICAR-FREE26",
+   "rating": 4.5695744,
+   "students": 3958,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T14:28:48.890634+00:00"
+  },
+  {
+   "id": "5510932",
+   "title": "Construction Commercial Management: Practical Foundations",
+   "description": "What a commercial manager does on a construction project: budgets, cost reports, contracts, risk and quality",
+   "coupon": "PMCEDGE-CMF-FREE26",
+   "link": "https://www.udemy.com/course/introduction-to-commercial-management-in-construction-field/?couponCode=PMCEDGE-CMF-FREE26",
+   "rating": 4.1148696,
+   "students": 3749,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T14:28:45.068897+00:00"
+  },
+  {
    "id": "6821521",
    "title": "Bacteriophage Therapy Unleashed: From Theory to Lab Practice",
    "description": "Microbiology,Phage,Virology,Antibiotic resistance,Superbug,Lab techniques,Quality control,molecular biology,Medical",
@@ -1381,5 +1417,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-26T10:58:36.497860+00:00"
+ "updated": "2026-12-26T14:29:03.662186+00:00"
 }
