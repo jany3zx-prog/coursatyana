@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "7510897",
+   "title": "OpenSpec: Spec-Driven Development for AI Coding Assistants",
+   "description": "Plan, review and ship AI-written code with OpenSpec 2.3.0: specs, deltas and real Claude Code and local-model labs",
+   "coupon": "C4CFAB25146C76610B94",
+   "link": "https://www.udemy.com/course/openspec-spec-driven-development-for-ai-coding-assistants/?couponCode=C4CFAB25146C76610B94",
+   "rating": null,
+   "students": 0,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T19:42:04.582794+00:00"
+  },
+  {
    "id": "1837892",
    "title": "American English Vowels for Chinese Professionals",
    "description": "American Vowels for Advanced Students with a Chinese Language Background",
@@ -1477,5 +1489,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-26T19:11:11.794612+00:00"
+ "updated": "2026-12-26T19:42:10.072054+00:00"
 }
