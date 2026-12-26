@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "1837892",
+   "title": "American English Vowels for Chinese Professionals",
+   "description": "American Vowels for Advanced Students with a Chinese Language Background",
+   "coupon": "REALDISCDEC26",
+   "link": "https://www.udemy.com/course/vowels-for-advanced-chinese-learners-of-american-english/?couponCode=REALDISCDEC26",
+   "rating": 4.701499,
+   "students": 10907,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T19:11:08.011189+00:00"
+  },
+  {
    "id": "1712214",
    "title": "The HTML5 Course: From Basic to Advanced",
    "description": "Learn HTML5: Interactive way, step by step and easy to follow. Great for Absolute Beginners!!",
@@ -1465,5 +1477,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-26T17:55:21.003595+00:00"
+ "updated": "2026-12-26T19:11:11.794612+00:00"
 }
