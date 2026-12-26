@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6188591",
+   "title": "Financial Services - Overview of Central Banks",
+   "description": "Get an understanding of How Central Banks work, services they provide, products they offer and ample examples",
+   "coupon": "08THDEC",
+   "link": "https://www.udemy.com/course/financial-services-overview-of-central-banks/?couponCode=08THDEC",
+   "rating": 4.4468455,
+   "students": 21998,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T02:23:02.241970+00:00"
+  },
+  {
+   "id": "5878864",
+   "title": "Introduction to Financial Products & Services",
+   "description": "Learn about various Financial Services segments, products, services, definition, examples, risks and benefits",
+   "coupon": "13THDEC",
+   "link": "https://www.udemy.com/course/introduction-to-financial-products-services-i/?couponCode=13THDEC",
+   "rating": 4.457317,
+   "students": 29839,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-26T02:22:58.533968+00:00"
+  },
+  {
    "id": "5734102",
    "title": "Cryptography and System Security",
    "description": "Cryptography Examples",
@@ -1285,5 +1309,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-25T23:56:03.119591+00:00"
+ "updated": "2026-12-26T02:23:11.099408+00:00"
 }
