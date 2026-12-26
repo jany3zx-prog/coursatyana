@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "6584537",
+   "title": "[AR] دورة ماجستير في هندسة الذكاء الاصطناعي (AI)",
+   "description": "إتْقِن هندسة الذكاء الاصطناعي: ابني، درّب، وانشر حلول ذكاء اصطناعي قابلة للتوسيع من خلال مشروعات واقعية وتعلُّم عملي.",
+   "coupon": "DECFREE02",
+   "link": "https://www.udemy.com/course/artificial-intelligence-bootcamp-arabic/?couponCode=DECFREE02",
+   "rating": 4.1947656,
+   "students": 17358,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-26T23:09:15.115128+00:00"
+  },
+  {
    "id": "7510897",
    "title": "OpenSpec: Spec-Driven Development for AI Coding Assistants",
    "description": "Plan, review and ship AI-written code with OpenSpec 2.3.0: specs, deltas and real Claude Code and local-model labs",
@@ -1489,5 +1501,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-26T19:42:10.072054+00:00"
+ "updated": "2026-12-26T23:09:18.122405+00:00"
 }
