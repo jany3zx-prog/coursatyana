@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "7510529",
+   "title": "Palliative Care Essentials",
+   "description": "Practical palliative care for families and care teams: communication, comfort, and knowing when to ask for help",
+   "coupon": "5540507F79B110CE2986",
+   "link": "https://www.udemy.com/course/palliative-care-essentials/?couponCode=5540507F79B110CE2986",
+   "rating": null,
+   "students": 8,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T21:26:10.961418+00:00"
+  },
+  {
    "id": "7330459",
    "title": "Instructional Design with ADDIE and AI",
    "description": "Use ADDIE and responsible AI to diagnose needs, design aligned learning, improve transfer, and prove results.",
@@ -1741,5 +1753,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-27T19:46:28.071625+00:00"
+ "updated": "2026-12-27T21:26:13.973099+00:00"
 }
