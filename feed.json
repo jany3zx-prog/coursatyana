@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "6766135",
+   "title": "Certificate Course in Product Management with AI",
+   "description": "Become a Product Manager: Master Product Management, Product Strategy, Market Research, RICE, MVP, Roadmaps & Agile.",
+   "coupon": "047C48DD670A33164AA8",
+   "link": "https://www.udemy.com/course/product-management-aakaro-consulting-training/?couponCode=047C48DD670A33164AA8",
+   "rating": 4.2728653,
+   "students": 1369,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T12:01:00.512448+00:00"
+  },
+  {
+   "id": "7523933",
+   "title": "CompTIA SecAI+ CY0-001 AI Security: Exam Skills Explained",
+   "description": "Understand the four SecAI+ domains through one insurer, tell securing AI from using AI, and try the key tasks yourself",
+   "coupon": "STEPPE100",
+   "link": "https://www.udemy.com/course/comptia-secai-cy0-001-ai-security-exam-skills-explained/?couponCode=STEPPE100",
+   "rating": null,
+   "students": 0,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T12:00:52.014074+00:00"
+  },
+  {
+   "id": "7523923",
+   "title": "CPMAI Managing AI Projects: Exam Skills Explained",
+   "description": "Learn the five CPMAI exam domains and six project phases in plain words on one caterer example, with exercises",
+   "coupon": "STEPPE100",
+   "link": "https://www.udemy.com/course/cpmai-managing-ai-projects-exam-skills-explained/?couponCode=STEPPE100",
+   "rating": null,
+   "students": 0,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T12:00:43.247499+00:00"
+  },
+  {
+   "id": "7523913",
+   "title": "CCSP Cloud Security Professional: Exam Skills Explained",
+   "description": "Understand the six CCSP exam domains in plain words on one veterinary-group example, with short scenario exercises",
+   "coupon": "STEPPE100",
+   "link": "https://www.udemy.com/course/ccsp-cloud-security-professional-exam-skills-explained/?couponCode=STEPPE100",
+   "rating": null,
+   "students": 0,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T12:00:39.612750+00:00"
+  },
+  {
    "id": "5778316",
    "title": "Agile Overview",
    "description": "Unlock the Path to Agile Excellence",
@@ -1537,5 +1585,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-27T10:17:11.315060+00:00"
+ "updated": "2026-12-27T12:01:03.526241+00:00"
 }
