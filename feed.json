@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "5778316",
+   "title": "Agile Overview",
+   "description": "Unlock the Path to Agile Excellence",
+   "coupon": "DECFREE",
+   "link": "https://www.udemy.com/course/overview-agile-framework/?couponCode=DECFREE",
+   "rating": 4.5589237,
+   "students": 23737,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T10:17:08.020787+00:00"
+  },
+  {
+   "id": "5754968",
+   "title": "Professional Diploma in Agile and Scrum",
+   "description": "Unlock the Path to Agile and Scrum Excellence",
+   "coupon": "DECFREE",
+   "link": "https://www.udemy.com/course/professional-diploma-in-agile-and-scrum/?couponCode=DECFREE",
+   "rating": 4.3369184,
+   "students": 28400,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T10:17:03.268459+00:00"
+  },
+  {
    "id": "1035788",
    "title": "Mind Power - Change Your Thought Process To Change Your Life",
    "description": "Change Your Thoughts, Change Everything — A Practical System to Upgrade the Way You Think, Feel, and Live",
@@ -1513,5 +1537,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-27T02:42:57.381352+00:00"
+ "updated": "2026-12-27T10:17:11.315060+00:00"
 }
