@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "1035788",
+   "title": "Mind Power - Change Your Thought Process To Change Your Life",
+   "description": "Change Your Thoughts, Change Everything — A Practical System to Upgrade the Way You Think, Feel, and Live",
+   "coupon": "DEC2026FREE01",
+   "link": "https://www.udemy.com/course/master-the-power-of-your-mind-to-be-more-successful/?couponCode=DEC2026FREE01",
+   "rating": 4.2007465,
+   "students": 107907,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T02:42:54.368658+00:00"
+  },
+  {
    "id": "6584537",
    "title": "[AR] دورة ماجستير في هندسة الذكاء الاصطناعي (AI)",
    "description": "إتْقِن هندسة الذكاء الاصطناعي: ابني، درّب، وانشر حلول ذكاء اصطناعي قابلة للتوسيع من خلال مشروعات واقعية وتعلُّم عملي.",
@@ -1501,5 +1513,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-26T23:09:18.122405+00:00"
+ "updated": "2026-12-27T02:42:57.381352+00:00"
 }
