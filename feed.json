@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "6988471",
+   "title": "Certificate Course in Decision Psychology & Cognitive Bias",
+   "description": "Complete Behavioral Science & Leadership Guide: Overcome Bias, Sharpen Judgment, Negotiate & Use AI Prompts for Leaders",
+   "coupon": "062BC7B738998942AE9E",
+   "link": "https://www.udemy.com/course/overcoming-cognitive-biases-for-better-decision-making-aakaro/?couponCode=062BC7B738998942AE9E",
+   "rating": 4.5234175,
+   "students": 1242,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T17:00:03.366760+00:00"
+  },
+  {
    "id": "7441071",
    "title": "Clinical Psychiatry 101 DSM-5-TR Disorders & Diagnostics",
    "description": "Master psychiatric interviewing, MSE, ICD-10-CM coding, differential diagnosis, and clinical case formulation",
@@ -1705,5 +1717,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-27T15:58:03.470805+00:00"
+ "updated": "2026-12-27T17:00:06.694873+00:00"
 }
