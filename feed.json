@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "5495274",
+   "title": "PHP Laravel: Build Hotel Booking Management System",
+   "description": "Build Amazing Hotel Booking Management System with PHP Laravel MySQL and Bootstrap and up your Web Development Skills",
+   "coupon": "LARAVELHOTEL109",
+   "link": "https://www.udemy.com/course/php-laravel-2023-build-hotel-booking-management-system/?couponCode=LARAVELHOTEL109",
+   "rating": 4.489776,
+   "students": 25458,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T12:55:20.307196+00:00"
+  },
+  {
+   "id": "7505783",
+   "title": "Claude Certified Architect Foundations (CCA-F) Exam Prep 26",
+   "description": "Claude AI Architecture, Agentic Workflows, Claude Code, MCP Integration, Tool Design, Context Engineering & Exam Prep",
+   "coupon": "DECFREE01",
+   "link": "https://www.udemy.com/course/claude-certified-architect-cca-f-zero-to-certification/?couponCode=DECFREE01",
+   "rating": 4.229649,
+   "students": 1303,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T12:55:16.797630+00:00"
+  },
+  {
    "id": "6766135",
    "title": "Certificate Course in Product Management with AI",
    "description": "Become a Product Manager: Master Product Management, Product Strategy, Market Research, RICE, MVP, Roadmaps & Agile.",
@@ -1585,5 +1609,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-27T12:01:03.526241+00:00"
+ "updated": "2026-12-27T12:55:23.317565+00:00"
 }
