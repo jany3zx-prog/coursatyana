@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "id": "7441071",
+   "title": "Clinical Psychiatry 101 DSM-5-TR Disorders & Diagnostics",
+   "description": "Master psychiatric interviewing, MSE, ICD-10-CM coding, differential diagnosis, and clinical case formulation",
+   "coupon": "2AB16EA9DA4116EBEB04",
+   "link": "https://www.udemy.com/course/clinical-psychiatry-101-dsm-5-tr-disorders-diagnostics/?couponCode=2AB16EA9DA4116EBEB04",
+   "rating": 5.0,
+   "students": 7,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T15:58:00.456697+00:00"
+  },
+  {
+   "id": "7440855",
+   "title": "Schema Therapy: Healing Deep-Rooted Core Wounds",
+   "description": "Master the 18 Early Maladaptive Schemas, Mode Work, Imagery Rescripting, Chair Work & Limited Reparenting",
+   "coupon": "73224D5EB6777FCD74A4",
+   "link": "https://www.udemy.com/course/schema-therapy-healing-deep-rooted-core-wounds/?couponCode=73224D5EB6777FCD74A4",
+   "rating": 5.0,
+   "students": 6,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T15:57:56.781708+00:00"
+  },
+  {
+   "id": "7421393",
+   "title": "Quantum-Touch Mastery: Certified Energy Healing Course",
+   "description": "Quantum-Touch Mastery: The Complete Certified Guide to Resonance, Biofield & Energy Healing",
+   "coupon": "B48E40507A764E73B667",
+   "link": "https://www.udemy.com/course/quantum-touch-mastery-certified-energy-healing-course/?couponCode=B48E40507A764E73B667",
+   "rating": 3.0143933,
+   "students": 10,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T15:57:53.107314+00:00"
+  },
+  {
+   "id": "7432649",
+   "title": "Mastering Grief Healing Therapy:  The Complete Guide",
+   "description": "Master evidence-based clinical protocols, neurobiology, somatic regulation, and holistic healing frameworks.",
+   "coupon": "CF9B88234941C28A36DE",
+   "link": "https://www.udemy.com/course/mastering-grief-healing-therapy-the-complete-guide/?couponCode=CF9B88234941C28A36DE",
+   "rating": 5.0,
+   "students": 4,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T15:57:49.374459+00:00"
+  },
+  {
+   "id": "7437029",
+   "title": "Bipolar Spectrum Disorders: Mania, Depression & Treatment",
+   "description": "Master DSM-5-TR Diagnosis, Mood Stabilizers, CBT, IPSRT, Family-Focused Therapy & Crisis Stabilization Across 15 Module",
+   "coupon": "3BCA4BE260BCEBA249DB",
+   "link": "https://www.udemy.com/course/bipolar-spectrum-disorders-mania-depression-treatment/?couponCode=3BCA4BE260BCEBA249DB",
+   "rating": 5.0,
+   "students": 3,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T15:57:45.740392+00:00"
+  },
+  {
+   "id": "7437193",
+   "title": "Acceptance and Commitment Therapy (ACT) Certification",
+   "description": "Master Psychological Flexibility, the ACT Hexaflex, Cognitive Defusion, Mindfulness, Values & Clinical Protocols",
+   "coupon": "A99AE7C92CE46935D0ED",
+   "link": "https://www.udemy.com/course/acceptance-and-commitment-therapy-act-certification/?couponCode=A99AE7C92CE46935D0ED",
+   "rating": 5.0,
+   "students": 3,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T15:57:42.018076+00:00"
+  },
+  {
    "id": "6844181",
    "title": "Complete Guide to RPA Solution Architecture",
    "description": "Become RPA Solution Architect in 30 Days",
@@ -1633,5 +1705,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-27T14:57:32.681757+00:00"
+ "updated": "2026-12-27T15:58:03.470805+00:00"
 }
