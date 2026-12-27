@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6844181",
+   "title": "Complete Guide to RPA Solution Architecture",
+   "description": "Become RPA Solution Architect in 30 Days",
+   "coupon": "DECFREE02",
+   "link": "https://www.udemy.com/course/become-rpa-solution-architect-in-30-days/?couponCode=DECFREE02",
+   "rating": 4.5116787,
+   "students": 7024,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-27T14:57:29.669951+00:00"
+  },
+  {
+   "id": "5554680",
+   "title": "PHP CodeIgniter 4: Build Complete Job Portal",
+   "description": "Build Complete Job Portal with Admin Panel in PHP CodeIgniter 4 MySQL and Bootstrap and Up your Web Development Skills",
+   "coupon": "CIJOBPORTAL108",
+   "link": "https://www.udemy.com/course/php-codeigniter-4-for-2023-build-complete-job-portal/?couponCode=CIJOBPORTAL108",
+   "rating": 4.3142033,
+   "students": 18189,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-27T14:57:26.109878+00:00"
+  },
+  {
    "id": "5495274",
    "title": "PHP Laravel: Build Hotel Booking Management System",
    "description": "Build Amazing Hotel Booking Management System with PHP Laravel MySQL and Bootstrap and up your Web Development Skills",
@@ -1609,5 +1633,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-27T12:55:23.317565+00:00"
+ "updated": "2026-12-27T14:57:32.681757+00:00"
 }
