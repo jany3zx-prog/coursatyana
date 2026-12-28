@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "5459868",
+   "title": "PHP Laravel: Build Food Ordering Ecommerce Store",
+   "description": "Build Amazing Food Ordering Ecommerce Store with PHP Laravel MySQL and Bootstrap",
+   "coupon": "LARAVELFOOD120",
+   "link": "https://www.udemy.com/course/php-laravel-2023-build-food-ordering-ecommerce-store/?couponCode=LARAVELFOOD120",
+   "rating": 4.379318,
+   "students": 14914,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T13:03:48.383945+00:00"
+  },
+  {
    "id": "6949313",
    "title": "Language Learning with AI: Practical Skills Guide",
    "description": "Use ChatGPT and custom AI tools for vocabulary building, grammar practice, conversations, and personalized learning",
@@ -2173,5 +2185,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-28T12:10:23.705799+00:00"
+ "updated": "2026-12-28T13:03:53.157569+00:00"
 }
