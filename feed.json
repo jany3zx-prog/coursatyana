@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "6757241",
+   "title": "AI Cybersecurity Solutions: Overview of Applied AI Security",
+   "description": "Learn to identify, analyze, and mitigate GenAI threats using modern security playbooks",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/ai-cybersecurity-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.388574,
+   "students": 12146,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T10:29:44.508080+00:00"
+  },
+  {
+   "id": "3837246",
+   "title": "Diploma in Business Management and Entrepreneurship with AI",
+   "description": "Master Business Management, Entrepreneurship, MBA, AI, Leadership, Marketing, and Strategy for Startups and Corporates",
+   "coupon": "512E7EF3F6E1258DAEB6",
+   "link": "https://www.udemy.com/course/diploma-in-management-and-entrepreneurship/?couponCode=512E7EF3F6E1258DAEB6",
+   "rating": 4.6032643,
+   "students": 3916,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T10:29:41.018907+00:00"
+  },
+  {
+   "id": "6522469",
+   "title": "TDD, CI/CD, Pair Programming & Other XP Practices for Devs",
+   "description": "Master Extreme Programming techniques to write cleaner, faster, and more reliable code in Agile teams",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/xp-techniques-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.3085637,
+   "students": 13991,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T10:29:37.544834+00:00"
+  },
+  {
+   "id": "6522467",
+   "title": "Agile Mindset & Adaptability: The Complete Guide to XP",
+   "description": "Efficient Software Development: Speed Up Work, Reduce Bugs & Improve Code Quality wtih Extreme Programming",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/agile-mindset-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.682728,
+   "students": 13585,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T10:29:34.037760+00:00"
+  },
+  {
+   "id": "6643217",
+   "title": "Data-Driven Quality Assurance & Quality Control: Metrics/KPI",
+   "description": "Explore QA & QC Metrics & KPIs, defect trends, automation & manual testing KPIs, and quality measurement strategies",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/qa-qc-metrics-kpis-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.4586377,
+   "students": 12241,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-28T10:29:30.554429+00:00"
+  },
+  {
    "id": "3905344",
    "title": "Selenium in C# - Setup Simple Test Automation Framework",
    "description": "Learn Selenium from scratch and build Test Automation framework with minimum set of tools: C#, NuGet, NUnit, Selenium",
@@ -1969,5 +2029,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-28T09:32:07.067088+00:00"
+ "updated": "2026-12-28T10:29:49.406620+00:00"
 }
