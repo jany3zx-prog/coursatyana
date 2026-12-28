@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "7357601",
+   "title": "SPHR Exam Prep: 115-Question Mock, Trainers, 140+ Tools",
+   "description": "Every option sounds like a good HR leader? HR strategy, US employment law, talent, total rewards and a timed mock exam",
+   "coupon": "PAPAHR_DEC_337314",
+   "link": "https://www.udemy.com/course/sphr-exam-prep-115-question-mock-exam-trainers-games/?couponCode=PAPAHR_DEC_337314",
+   "rating": null,
+   "students": 292,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T14:14:33.087934+00:00"
+  },
+  {
+   "id": "4912620",
+   "title": "How to Transform Your Life - practical ways",
+   "description": "Ways to help you towards Your desired outcome",
+   "coupon": "22NDDEC26",
+   "link": "https://www.udemy.com/course/how-to-transform-your-life-practical-ways/?couponCode=22NDDEC26",
+   "rating": 4.4430957,
+   "students": 34297,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T14:14:29.516940+00:00"
+  },
+  {
+   "id": "4917622",
+   "title": "Personal Growth - Affirmations and Taking Action",
+   "description": "How to speak words that help you take action into your desired life",
+   "coupon": "22NDDEC26",
+   "link": "https://www.udemy.com/course/personal-growth-affirmations-and-taking-action/?couponCode=22NDDEC26",
+   "rating": 4.7759814,
+   "students": 34490,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T14:14:25.552892+00:00"
+  },
+  {
+   "id": "4925880",
+   "title": "Fundamentals of  Successful Leadership - Leading with Impact",
+   "description": "Examining Leadership from various current approaches",
+   "coupon": "22NDDEC26",
+   "link": "https://www.udemy.com/course/fundamentals-of-successful-leadership-leading-with-impact/?couponCode=22NDDEC26",
+   "rating": 4.423601,
+   "students": 58186,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T14:14:21.497003+00:00"
+  },
+  {
+   "id": "4997402",
+   "title": "Leadership - Leading a Community",
+   "description": "How to be a leader of a successful, thriving community or group",
+   "coupon": "22NDDEC26",
+   "link": "https://www.udemy.com/course/leadership-leading-a-community/?couponCode=22NDDEC26",
+   "rating": 4.0396347,
+   "students": 51961,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T14:14:17.642631+00:00"
+  },
+  {
    "id": "5459868",
    "title": "PHP Laravel: Build Food Ordering Ecommerce Store",
    "description": "Build Amazing Food Ordering Ecommerce Store with PHP Laravel MySQL and Bootstrap",
@@ -2185,5 +2245,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-28T13:03:53.157569+00:00"
+ "updated": "2026-12-28T14:14:39.517686+00:00"
 }
