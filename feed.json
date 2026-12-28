@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "id": "3905344",
+   "title": "Selenium in C# - Setup Simple Test Automation Framework",
+   "description": "Learn Selenium from scratch and build Test Automation framework with minimum set of tools: C#, NuGet, NUnit, Selenium",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/selenium-in-c-sharp-taf-for-beginners-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.3717504,
+   "students": 92506,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-28T09:32:04.054450+00:00"
+  },
+  {
+   "id": "4327046",
+   "title": "Software architecture",
+   "description": "Architecture is an important engineering step in the design and creation of software",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/software-architecture-it-bulls/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.141905,
+   "students": 97064,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T09:32:00.414879+00:00"
+  },
+  {
+   "id": "6967413",
+   "title": "AI for Customer Success: Transforming Customer Relationships",
+   "description": "Use AI to automate engagement, personalize communication, and drive retention and growth",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/ai-for-customer-success-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.22474,
+   "students": 4835,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-28T09:31:56.120392+00:00"
+  },
+  {
+   "id": "6756235",
+   "title": "OWASP Top 10 LLM 2025: AI Security Essentials",
+   "description": "Master the latest OWASP list for AI, protect Large Language Models apps, and build secure, resilient systems",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/owasp-llm-security-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.4165325,
+   "students": 11962,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-28T09:31:50.333499+00:00"
+  },
+  {
+   "id": "7516535",
+   "title": "Strategic HR Management & People Analytics with AI",
+   "description": "From HR operations to data-driven decisions with Excel, Power BI, ChatGPT, Claude, Gemini and Copilot. No coding.",
+   "coupon": "82F5526ED1222AFA2074",
+   "link": "https://www.udemy.com/course/strategic-hr-management-people-analytics-with-ai/?couponCode=82F5526ED1222AFA2074",
+   "rating": null,
+   "students": 2,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-28T09:31:46.291500+00:00"
+  },
+  {
+   "id": "5460526",
+   "title": "OpenAI API (ChatGPT, Whisper, DALL-E) - Complete Course",
+   "description": "Learn OpenAI API, including ChatGPT, DALL-E, Whisper, and create powerful Web apps with Slack, Jira, Gmail",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/openai-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.6373463,
+   "students": 13203,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-28T09:31:39.387646+00:00"
+  },
+  {
+   "id": "6949689",
+   "title": "AI for Business Analysts: Practical Workflow Automation",
+   "description": "Use GPT tools to create user stories, WBS, requirements, and estimates faster and with higher accuracy",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/ai-for-business-analysts-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.273647,
+   "students": 7136,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-28T09:31:33.763777+00:00"
+  },
+  {
    "id": "4668728",
    "title": "Certification in Human Resource Management (HRM) with AI",
    "description": "HRM, Talent Acquisition/Recruitment, Workforce Planning, Job Analysis, Performance Management, HR Analytics, L&D, AI",
@@ -1885,5 +1969,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-28T08:19:58.450779+00:00"
+ "updated": "2026-12-28T09:32:07.067088+00:00"
 }
