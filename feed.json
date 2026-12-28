@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "6609829",
+   "title": "Postgraduate Diploma in Supply Chain & Operations Management",
+   "description": "Master Global Supply Chain & Operations Management: Inventory, Logistics, Procurement, Lean, Six Sigma & SCM Strategies",
+   "coupon": "54F71A7DCF2D6BC9D621",
+   "link": "https://www.udemy.com/course/pgd-in-scom/?couponCode=54F71A7DCF2D6BC9D621",
+   "rating": 4.468608,
+   "students": 3268,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T20:17:10.948274+00:00"
+  },
+  {
    "id": "4485052",
    "title": "Project Management 101: Project Management DUAL Certificate",
    "description": "Project Management Essentials/Project Management DUAL Certification/Project Management Tactics/Project Managers Guide",
@@ -2365,5 +2377,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-28T18:55:14.712673+00:00"
+ "updated": "2026-12-28T20:17:16.414892+00:00"
 }
