@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "id": "6946213",
+   "title": "AI for Program Managers: Practical Skills and Automation",
+   "description": "Master AI driven planning, reporting, automation and integrations to manage complex programs with higher speed and accur",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/ai-for-program-managers-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.241876,
+   "students": 7680,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-28T11:17:10.909312+00:00"
+  },
+  {
+   "id": "6927317",
+   "title": "AI Security Fundamentals: Risks, Frameworks & Tools",
+   "description": "Master AI threat modeling, SDLC integration, and compliance for enterprise-grade systems",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/ai-security-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.437249,
+   "students": 7501,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T11:17:07.255137+00:00"
+  },
+  {
+   "id": "4612058",
+   "title": "Java EE, Web Development: HTTP, Server,Servlet,HTML/CSS,JSP",
+   "description": "Learn Client-Server Architecture, TCP/IP, HTTP, Web Servers, Tomcat, HTML/CSS, Servlets, Web Filters, JSP, JSTL, Maven",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/web-development-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.529638,
+   "students": 32279,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T11:17:03.614286+00:00"
+  },
+  {
+   "id": "4309902",
+   "title": "Relational Databases & SQL: Complete Guide for Developers",
+   "description": "Learn Database Architecture, Data Modelling, MySQL, PostgreSQL with examples",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/databases-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.4225492,
+   "students": 54863,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T11:16:59.934162+00:00"
+  },
+  {
+   "id": "6522461",
+   "title": "Extreme Programming (XP): Techniques for Agile Development",
+   "description": "The Complete Guide to XP. Master XP techniques to write cleaner, faster, and more reliable code. From Theory to Practice",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/xp-programming-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.581766,
+   "students": 12739,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T11:16:56.143152+00:00"
+  },
+  {
+   "id": "7477789",
+   "title": "OpenCode Crash Course: Automate Workflow with Free AI Models",
+   "description": "Build autonomous coding agents with OpenCode — MCP, Skills, Sub-agents & AGENTS md. No paid AI subscription.",
+   "coupon": "AI_DEC28",
+   "link": "https://www.udemy.com/course/opencode-crash-course-/?couponCode=AI_DEC28",
+   "rating": 4.921307,
+   "students": 30,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-28T11:16:50.569005+00:00"
+  },
+  {
    "id": "6757241",
    "title": "AI Cybersecurity Solutions: Overview of Applied AI Security",
    "description": "Learn to identify, analyze, and mitigate GenAI threats using modern security playbooks",
@@ -2029,5 +2101,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-28T10:29:49.406620+00:00"
+ "updated": "2026-12-28T11:17:14.489173+00:00"
 }
