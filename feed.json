@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "id": "4668728",
+   "title": "Certification in Human Resource Management (HRM) with AI",
+   "description": "HRM, Talent Acquisition/Recruitment, Workforce Planning, Job Analysis, Performance Management, HR Analytics, L&D, AI",
+   "coupon": "D558BF9659252192318A",
+   "link": "https://www.udemy.com/course/certification-course-in-human-resource-management-hrm/?couponCode=D558BF9659252192318A",
+   "rating": 4.369246,
+   "students": 14827,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T08:19:55.438548+00:00"
+  },
+  {
+   "id": "6967415",
+   "title": "Customer Service with AI: Practical Skills and Automation",
+   "description": "Learn how to apply AI to handle inquiries, automate support, and improve customer satisfaction",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/customer-service-with-ai-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.328262,
+   "students": 6232,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-28T08:19:51.720310+00:00"
+  },
+  {
+   "id": "4107958",
+   "title": "GoF Design Patterns - Complete Course with Java Examples",
+   "description": "Software Design Patterns in OOP with Java examples. Architecture principles and clean code design in OOP applications",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/gof-design-patterns-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.529622,
+   "students": 96667,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T08:19:47.991175+00:00"
+  },
+  {
+   "id": "4487308",
+   "title": "Personality Development Course : Learn Practical tips",
+   "description": "For personal and professional growth. Covers communication skills, leadership quotient, email writing and soft skills",
+   "coupon": "93C2E245153A8ED5B4E2",
+   "link": "https://www.udemy.com/course/personality-development-course-new/?couponCode=93C2E245153A8ED5B4E2",
+   "rating": 4.216442,
+   "students": 5298,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T08:19:44.345665+00:00"
+  },
+  {
+   "id": "4122552",
+   "title": "Diploma in Digital Marketing & Marketing Management",
+   "description": "Digital Marketing, Consumer Behaviour, Sales & Business Strategy, AI Prompts | Real Brand Case Studies, MBA Frameworks",
+   "coupon": "69897863732FF10A3FE5",
+   "link": "https://www.udemy.com/course/diploma-course-in-sales-and-marketing/?couponCode=69897863732FF10A3FE5",
+   "rating": 4.472454,
+   "students": 1244,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T08:19:40.731225+00:00"
+  },
+  {
+   "id": "3853880",
+   "title": "Diploma Course in Information Technology (IT)",
+   "description": "Upskill in Information Technology - Prompt Engineering, Web Development, Digital Marketing, MS Excel, and many more",
+   "coupon": "8C74AA9077DC8E0A2FF9",
+   "link": "https://www.udemy.com/course/certification-course-in-computer-science/?couponCode=8C74AA9077DC8E0A2FF9",
+   "rating": 4.415895,
+   "students": 2864,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-28T08:19:37.076053+00:00"
+  },
+  {
    "id": "6931211",
    "title": "Leadership & Management Training: Become an Effective Leader",
    "description": "Leadership Training | Human Resources | Negotiation Skills | Project Management | Motivation & Team Leadership",
@@ -1813,5 +1885,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-28T05:49:05.500884+00:00"
+ "updated": "2026-12-28T08:19:58.450779+00:00"
 }
