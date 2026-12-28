@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "id": "6949313",
+   "title": "Language Learning with AI: Practical Skills Guide",
+   "description": "Use ChatGPT and custom AI tools for vocabulary building, grammar practice, conversations, and personalized learning",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/language-learning-with-ai-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.2314405,
+   "students": 6755,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-28T12:10:20.688664+00:00"
+  },
+  {
+   "id": "6748711",
+   "title": "Secure Coding in Spring Boot: Real-World Coding Guide",
+   "description": "Secure endpoints, handle failure gracefully, and scale your system like a pro. Build systems that survive load & failure",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/secure-coding-spring-boot-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.6398406,
+   "students": 12615,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T12:10:17.072019+00:00"
+  },
+  {
+   "id": "6748695",
+   "title": "Resilience4j with Spring Boot: Build Fault-Tolerant Systems",
+   "description": "Use real-world resilience patterns to build robust, scalable, and failure-resistant backend systems",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/resilience4j-spring-boot-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.130573,
+   "students": 9582,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T12:10:13.315368+00:00"
+  },
+  {
+   "id": "6748697",
+   "title": "Resilience Patterns in Microservice Architecture: Hands-On",
+   "description": "Master circuit breakers, bulkheads, retries, and load balancing for stable distributed systems",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/resilience-patterns-microservice-architecture-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.5279083,
+   "students": 9867,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T12:10:09.388018+00:00"
+  },
+  {
+   "id": "6705809",
+   "title": "Secure Code in Java and Spring Boot: Build Resilient Apps",
+   "description": "Learn to write secure, robust Java and Spring Boot code by applying real-world security best practices and patterns",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/secure-code-java-spring-boot-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.0641007,
+   "students": 12667,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T12:10:05.575946+00:00"
+  },
+  {
+   "id": "6643209",
+   "title": "Defect Management & QA Reporting: Metrics & KPIs",
+   "description": "Learn defect lifecycle, bug tracking, Quality Assurance (QA) & Quality Control (QC) KPIs, metrics analysis, & reporting",
+   "coupon": "NOVEMBERFREE22026",
+   "link": "https://www.udemy.com/course/test-metrics-kpis-learnit/?couponCode=NOVEMBERFREE22026",
+   "rating": 4.2832837,
+   "students": 10630,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T12:10:01.846434+00:00"
+  },
+  {
    "id": "6946213",
    "title": "AI for Program Managers: Practical Skills and Automation",
    "description": "Master AI driven planning, reporting, automation and integrations to manage complex programs with higher speed and accur",
@@ -2101,5 +2173,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-28T11:17:14.489173+00:00"
+ "updated": "2026-12-28T12:10:23.705799+00:00"
 }
