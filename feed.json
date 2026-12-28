@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "4485052",
+   "title": "Project Management 101: Project Management DUAL Certificate",
+   "description": "Project Management Essentials/Project Management DUAL Certification/Project Management Tactics/Project Managers Guide",
+   "coupon": "18AFFB4405D938CEE260",
+   "link": "https://www.udemy.com/course/project-management-concepts/?couponCode=18AFFB4405D938CEE260",
+   "rating": 4.0809283,
+   "students": 26318,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T18:55:04.808031+00:00"
+  },
+  {
    "id": "4755744",
    "title": "Classroom Management For Effective Teaching & Education K-12",
    "description": "Classroom Management For Teaching Success/Effective Classroom Management/Classroom Behaviour Management For New Teachers",
@@ -2353,5 +2365,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-28T17:27:45.007320+00:00"
+ "updated": "2026-12-28T18:55:14.712673+00:00"
 }
