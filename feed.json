@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "6931211",
+   "title": "Leadership & Management Training: Become an Effective Leader",
+   "description": "Leadership Training | Human Resources | Negotiation Skills | Project Management | Motivation & Team Leadership",
+   "coupon": "22082F7E5E0C4D93F368",
+   "link": "https://www.udemy.com/course/leadership-management-training-become-an-effective-leader/?couponCode=22082F7E5E0C4D93F368",
+   "rating": 4.473212,
+   "students": 2441,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T05:49:01.251217+00:00"
+  },
+  {
+   "id": "6897451",
+   "title": "Certificate in Criminal Psychology - Fully Accredited",
+   "description": "Explore Criminology, Forensic Science & Criminal Psychology to Understand Crime, Criminal Profiling & Justice.",
+   "coupon": "790238757B35684A604F",
+   "link": "https://www.udemy.com/course/certificate-in-criminal-psychology-fully-accredited/?couponCode=790238757B35684A604F",
+   "rating": 4.402031,
+   "students": 2560,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T05:48:57.337672+00:00"
+  },
+  {
+   "id": "6946703",
+   "title": "Revenue Operations & Intelligence (RevOps & RO&I) Blueprint",
+   "description": "RevOps Business Strategies for Sales, Marketing, and Customer Success to Achieve Operational Excellence and Drive Growth",
+   "coupon": "E7291600354B63D7BDB3",
+   "link": "https://www.udemy.com/course/revenue-operations-intelligence-revops-roi-blueprint/?couponCode=E7291600354B63D7BDB3",
+   "rating": 4.027205,
+   "students": 2499,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T05:48:50.939433+00:00"
+  },
+  {
+   "id": "6990293",
+   "title": "Business English Mastery for Managers & Leaders",
+   "description": "Speak confidently in meetings, presentations, networking & emails for real workplace success",
+   "coupon": "A565321E1E9C3ACAC95B",
+   "link": "https://www.udemy.com/course/business-english-for-management-and-leadership/?couponCode=A565321E1E9C3ACAC95B",
+   "rating": 4.9187903,
+   "students": 2437,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T05:48:47.071697+00:00"
+  },
+  {
+   "id": "7275425",
+   "title": "Governance, Risk & Compliance: Risk Registers",
+   "description": "Learn GRC, risk assessment, risk registers, dashboards, COSO, ISO 31000, heat maps and compliance",
+   "coupon": "2E7EF32C1655579600B2",
+   "link": "https://www.udemy.com/course/governance-risk-compliance-risk-registers/?couponCode=2E7EF32C1655579600B2",
+   "rating": 4.1763663,
+   "students": 463,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T05:48:43.135115+00:00"
+  },
+  {
    "id": "7510529",
    "title": "Palliative Care Essentials",
    "description": "Practical palliative care for families and care teams: communication, comfort, and knowing when to ask for help",
@@ -1753,5 +1813,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-27T21:26:13.973099+00:00"
+ "updated": "2026-12-28T05:49:05.500884+00:00"
 }
