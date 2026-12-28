@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "4866882",
+   "title": "Vigilant Leadership",
+   "description": "Enrich Your Leadership skills and understand what that entails",
+   "coupon": "22NDDEC26",
+   "link": "https://www.udemy.com/course/vigilant-leadership/?couponCode=22NDDEC26",
+   "rating": 4.3307757,
+   "students": 39949,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T14:59:58.096470+00:00"
+  },
+  {
+   "id": "4866888",
+   "title": "Leadership Through Tough Times",
+   "description": "How to cope as a Leader in uncertain times",
+   "coupon": "22NDDEC26",
+   "link": "https://www.udemy.com/course/leadership-through-tough-times/?couponCode=22NDDEC26",
+   "rating": 4.3910193,
+   "students": 28673,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T14:59:53.902688+00:00"
+  },
+  {
+   "id": "4866896",
+   "title": "Purpose Driven Leadership",
+   "description": "Leading with Purpose helps accentuate aspects that are bigger than just the immediate, building something longer lasting",
+   "coupon": "22NDDEC26",
+   "link": "https://www.udemy.com/course/purpose-driven-leadership-t/?couponCode=22NDDEC26",
+   "rating": 4.4417753,
+   "students": 29078,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T14:59:49.956038+00:00"
+  },
+  {
+   "id": "7065667",
+   "title": "CISM Exam Prep with AI-Powered Tools",
+   "description": "Master all 4 CISM domains with real-world case studies from NovaTech Financial Services",
+   "coupon": "50FB534665B2E608B4C5",
+   "link": "https://www.udemy.com/course/cism-exam-prep-with-ai-powered-tools/?couponCode=50FB534665B2E608B4C5",
+   "rating": 5.0,
+   "students": 119,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-28T14:59:44.765787+00:00"
+  },
+  {
    "id": "7357601",
    "title": "SPHR Exam Prep: 115-Question Mock, Trainers, 140+ Tools",
    "description": "Every option sounds like a good HR leader? HR strategy, US employment law, talent, total rewards and a timed mock exam",
@@ -2245,5 +2293,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-28T14:14:39.517686+00:00"
+ "updated": "2026-12-28T15:00:01.113974+00:00"
 }
