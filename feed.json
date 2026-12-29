@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "5000842",
+   "title": "Learn Salesforce (Admin + Developer) with LWC Live Project",
+   "description": "Salesforce (Admin + Developer) with Lightning Web Components (LWC) Real Time Project",
+   "coupon": "5C2AF6F8CD75E4F89D65",
+   "link": "https://www.udemy.com/course/learn-salesforce-admin-developer-with-lwc-live-project/?couponCode=5C2AF6F8CD75E4F89D65",
+   "rating": 4.6676316,
+   "students": 27361,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T07:55:46.741838+00:00"
+  },
+  {
+   "id": "6014740",
+   "title": "Microsoft Office Training : Master Excel, PowerPoint & Word",
+   "description": "The All-in-One Microsoft Office Course for All Users: Excel, PowerPoint and Word",
+   "coupon": "8A913E710A9CAAD32E88",
+   "link": "https://www.udemy.com/course/microsoft-office-training-master-excel-powerpoint-word/?couponCode=8A913E710A9CAAD32E88",
+   "rating": 4.299238,
+   "students": 14913,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T07:55:42.465164+00:00"
+  },
+  {
+   "id": "5104122",
+   "title": "LinkedIn Ads MasterClass 2026 - All Campaigns & Features",
+   "description": "LinkedIn Ads 2026: Learn How To Create All Campaigns & Features And Use It To Reach Your Customers & Grow Your Revenue!!",
+   "coupon": "6C3DC1F649CD29024D52",
+   "link": "https://www.udemy.com/course/linkedin-ads-masterclass-2023-all-campaigns-features/?couponCode=6C3DC1F649CD29024D52",
+   "rating": 4.7421613,
+   "students": 27199,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T07:55:38.887669+00:00"
+  },
+  {
    "id": "5668040",
    "title": "Facebook Ads MasterClass 2026- All Latest Campaign Creations",
    "description": "Learn To Create New Campaigns, Pixel Setup, Facebook Retargeting, Custom Audience Targeting, A/B Testing, All Tools",
@@ -2545,5 +2581,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-29T06:32:38.281808+00:00"
+ "updated": "2026-12-29T07:55:53.636129+00:00"
 }
