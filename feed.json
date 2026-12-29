@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "7467111",
+   "title": "Anti-Money Laundering (AML): Compliance & Investigations",
+   "description": "Master Anti-Money Laundering (AML) & CFT: Global Standards, High-Risk Sectors, Compliance Programs & Investigations",
+   "coupon": "562428AE900F4311EF6F",
+   "link": "https://www.udemy.com/course/anti-money-laundering-aml-compliance-investigations/?couponCode=562428AE900F4311EF6F",
+   "rating": null,
+   "students": 0,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T12:05:33.039620+00:00"
+  },
+  {
    "id": "6866891",
    "title": "Git Version Control for Developers",
    "description": "Learn how to use Git, the most widely used version control software.",
@@ -2749,5 +2761,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-29T11:19:52.753013+00:00"
+ "updated": "2026-12-29T12:05:38.374333+00:00"
 }
