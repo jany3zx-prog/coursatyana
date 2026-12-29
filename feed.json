@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "id": "7052725",
+   "title": "Adobe Premiere Pro for Content Creators and YouTubers",
+   "description": "Adobe Premiere Pro for Content Creators & YouTubers - Edit Faster, Smarter and More Creatively Using Industry Techniques",
+   "coupon": "BAD989C5A98F0A2734AA",
+   "link": "https://www.udemy.com/course/adobe-premiere-pro-for-content-creators-and-youtubers/?couponCode=BAD989C5A98F0A2734AA",
+   "rating": 4.0397534,
+   "students": 2550,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T05:04:04.387004+00:00"
+  },
+  {
+   "id": "7056365",
+   "title": "Java Programming Masterclass: From Beginner to Expert",
+   "description": "Master Java Fundamentals, Object Oriented Programming & Advanced Concepts Step by Step.",
+   "coupon": "ECB80C48A9576ED092CB",
+   "link": "https://www.udemy.com/course/java-programming-masterclass-from-beginner-to-expert-i/?couponCode=ECB80C48A9576ED092CB",
+   "rating": 4.855815,
+   "students": 1744,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T05:03:58.035902+00:00"
+  },
+  {
+   "id": "5153726",
+   "title": "ChatGPT: Make Money with ChatGPT as a New Freelancer",
+   "description": "Maximize Your Freelance Income With ChatGPT. A One-Stop Solution For All Your Freelance Needs. Zero to Hero",
+   "coupon": "4036E78ABE5D61F01C79",
+   "link": "https://www.udemy.com/course/chatgpt-make-money-with-chatgpt-as-a-new-freelancer/?couponCode=4036E78ABE5D61F01C79",
+   "rating": 4.040466,
+   "students": 55193,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-29T05:03:54.111920+00:00"
+  },
+  {
+   "id": "4797002",
+   "title": "Excel - Formulas & Functions Beginner to Expert Course",
+   "description": "Microsoft Excel Formulas and Functions, VLookup, HLookup, XLookup, Index, Match, Dynamic Array Formulas and more.",
+   "coupon": "CEC756F9DD412616A0CC",
+   "link": "https://www.udemy.com/course/excel-formulas-functions-beginner-to-expert-course/?couponCode=CEC756F9DD412616A0CC",
+   "rating": 4.3088207,
+   "students": 75518,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T05:03:50.221010+00:00"
+  },
+  {
+   "id": "5663772",
+   "title": "The Complete Python Bootcamp from Zero to Expert",
+   "description": "Become a Python Expert. Learn Python Programming From Scratch with Hands on Exercises. Learn Data Science, Games & Apps",
+   "coupon": "2D07D00DB5E73EB71B67",
+   "link": "https://www.udemy.com/course/the-complete-python-bootcamp-from-zero-to-expert/?couponCode=2D07D00DB5E73EB71B67",
+   "rating": 4.241132,
+   "students": 60222,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-29T05:03:44.253606+00:00"
+  },
+  {
+   "id": "5623458",
+   "title": "Mastering C++ Language - C++ Programming For Beginners",
+   "description": "Learn Mastering C++ Programming Language Only for Beginners. Join the Comprehensive C++ Masterclass!",
+   "coupon": "9E7F69853CE724690DD2",
+   "link": "https://www.udemy.com/course/mastering-c-plus-language-c-programming-for-beginners/?couponCode=9E7F69853CE724690DD2",
+   "rating": 4.0740685,
+   "students": 32545,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T05:03:40.362656+00:00"
+  },
+  {
    "id": "6853875",
    "title": "PHR Exam Prep: Professional in Human Resources, 440+ Tools",
    "description": "Scenario questions that feel like traps? HRCI PHR exam prep: 221 practice questions, US HR law, total rewards",
@@ -2413,5 +2485,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-29T03:02:35.647924+00:00"
+ "updated": "2026-12-29T05:04:10.928064+00:00"
 }
