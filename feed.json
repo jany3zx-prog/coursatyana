@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "6866891",
+   "title": "Git Version Control for Developers",
+   "description": "Learn how to use Git, the most widely used version control software.",
+   "coupon": "CA58A2B993355D21C34D",
+   "link": "https://www.udemy.com/course/git-vsc-essentials/?couponCode=CA58A2B993355D21C34D",
+   "rating": 4.380221,
+   "students": 8355,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T11:19:42.681712+00:00"
+  },
+  {
+   "id": "6886555",
+   "title": "Docker Containers | Crash course for developers",
+   "description": "Learn essential Docker skills | For DevOps and Developers.",
+   "coupon": "48358B96D7A4ECEC1826",
+   "link": "https://www.udemy.com/course/docker-crash-course/?couponCode=48358B96D7A4ECEC1826",
+   "rating": 4.0591984,
+   "students": 6404,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T11:19:38.962927+00:00"
+  },
+  {
+   "id": "6982145",
+   "title": "Mastering Bash Shell Scripting | Developers and Linux users",
+   "description": "Learn Bash Scriping / Shell scripting for automating tasks in Linux.",
+   "coupon": "2F1CA12E6CE7FADA7ECE",
+   "link": "https://www.udemy.com/course/bash-fundamentals-for-linux-users/?couponCode=2F1CA12E6CE7FADA7ECE",
+   "rating": 4.0780997,
+   "students": 5795,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T11:19:35.161690+00:00"
+  },
+  {
+   "id": "6589641",
+   "title": "Mastering Tmux | Linux Terminal Productivity",
+   "description": "Updated Oct 2026 | Learn to Master the Tmux Terminal Multiplexer for Better Productivity",
+   "coupon": "0A3FCBFC25EC3D9AB1BE",
+   "link": "https://www.udemy.com/course/tmux-fundamentals/?couponCode=0A3FCBFC25EC3D9AB1BE",
+   "rating": 4.696058,
+   "students": 5695,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T11:19:31.400706+00:00"
+  },
+  {
+   "id": "6581417",
+   "title": "Mastering Vim and Neovim: The Complete Course",
+   "description": "The most feature-rich Vim course! From buffers and macros to folds and configuration. Updated Oct 2026!",
+   "coupon": "C052F414637454EA41CA",
+   "link": "https://www.udemy.com/course/vim-fundamentals/?couponCode=C052F414637454EA41CA",
+   "rating": 4.4131203,
+   "students": 5788,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T11:19:27.708985+00:00"
+  },
+  {
    "id": "6722115",
    "title": "PHP CodeIgniter 4: Build Restaurant Management System 2026",
    "description": "Learn to Build a Complete Restaurant Management System Using PHP CodeIgniter 4, MySQL, Bootstrap and PayPal",
@@ -2689,5 +2749,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-29T10:30:37.134119+00:00"
+ "updated": "2026-12-29T11:19:52.753013+00:00"
 }
