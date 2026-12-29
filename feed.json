@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6118667",
+   "title": "Mastering Procurement and Supply Chain Management",
+   "description": "Mastering Procurement and Supply Chain Management: From Basics to Advanced",
+   "coupon": "FBFF2814239BD16B5822",
+   "link": "https://www.udemy.com/course/procurementandscm/?couponCode=FBFF2814239BD16B5822",
+   "rating": 4.156665,
+   "students": 2773,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T19:32:15.072299+00:00"
+  },
+  {
+   "id": "7092627",
+   "title": "Postgraduate Diploma in Fire Safety & Risk Management",
+   "description": "Master Fire Prevention, Fire Risk Assessment, Safety Regulations, Emergency Planning and Fire Protection Strategies",
+   "coupon": "CF7A876EF8A1D43DD8C7",
+   "link": "https://www.udemy.com/course/fire-safety-and-risk-management/?couponCode=CF7A876EF8A1D43DD8C7",
+   "rating": 4.2022233,
+   "students": 983,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T19:32:11.203806+00:00"
+  },
+  {
    "id": "6940535",
    "title": "Complete jQuery Bootcamp: Events, UI, Animations & Projects",
    "description": "Learn jQuery step-by-step with events, UI effects, animations, and real-world projects to build interactive, dynamic web",
@@ -2821,5 +2845,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-29T17:53:44.227897+00:00"
+ "updated": "2026-12-29T19:32:21.391069+00:00"
 }
