@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "id": "5645246",
+   "title": "Google Sheets - The Complete Google Sheets Course",
+   "description": "Learn the basic to advanced of Google Sheets : Learn VLOOKUP, XLOOKUP, HLOOKUP, Macros, Charts and More",
+   "coupon": "D4E6246DF9EE7BF0658E",
+   "link": "https://www.udemy.com/course/google-sheets-the-complete-google-sheets-course/?couponCode=D4E6246DF9EE7BF0658E",
+   "rating": 4.0631437,
+   "students": 25918,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T09:34:14.286518+00:00"
+  },
+  {
+   "id": "5446348",
+   "title": "PHP Laravel: Build Coffee Shop Management System",
+   "description": "Build Complete Coffee Shop Management System with Laravel MySQL and Bootstrap and Level up your Web Development Skills",
+   "coupon": "LARAVECOFFEE75",
+   "link": "https://www.udemy.com/course/php-laravel-2023-build-coffee-shop-management-system/?couponCode=LARAVECOFFEE75",
+   "rating": 4.5755053,
+   "students": 24302,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T09:34:10.762925+00:00"
+  },
+  {
+   "id": "6813871",
+   "title": "Machine Learning & Python Data Science for Business and AI",
+   "description": "Learn Python Programming, Data Analysis, and Machine Learning Techniques to Solve Real World Business Challenges with AI",
+   "coupon": "880FF63E5344443EC689",
+   "link": "https://www.udemy.com/course/machine-learning-python-data-science-for-business-and-ai/?couponCode=880FF63E5344443EC689",
+   "rating": 4.147227,
+   "students": 10379,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-29T09:34:00.795705+00:00"
+  },
+  {
+   "id": "6813825",
+   "title": "TensorFlow Course: Basic to Advanced Neural Network & Beyond",
+   "description": "Master TensorFlow and Deep learning — from basic neural networks to advanced models and real world AI applications.",
+   "coupon": "2CB5B6CC46C858E070C0",
+   "link": "https://www.udemy.com/course/tensorflow-course-basic-to-advanced-neural-network-beyond/?couponCode=2CB5B6CC46C858E070C0",
+   "rating": 4.336804,
+   "students": 9566,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-29T09:33:56.766106+00:00"
+  },
+  {
+   "id": "6764395",
+   "title": "The Complete SQL Course: From Zero to Data Analyst",
+   "description": "Master Foundational to Advanced SQL Concepts, including Joins, Subqueries, and Window Functions",
+   "coupon": "377E3F4F584F0DCCF486",
+   "link": "https://www.udemy.com/course/the-complete-sql-course-from-zero-to-data-analyst/?couponCode=377E3F4F584F0DCCF486",
+   "rating": 4.064225,
+   "students": 10252,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T09:33:52.835120+00:00"
+  },
+  {
+   "id": "6709303",
+   "title": "Python 101: Complete Python Programming Step by Step Guide",
+   "description": "Start your coding journey with Python 101 — build confidence and skills through simple, structured learning.",
+   "coupon": "89DB63ABCC724841FEB9",
+   "link": "https://www.udemy.com/course/python-101-complete-python-programming-step-by-step-guide/?couponCode=89DB63ABCC724841FEB9",
+   "rating": 4.2201962,
+   "students": 14313,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-29T09:33:41.730825+00:00"
+  },
+  {
+   "id": "6709411",
+   "title": "Responsive Web Design with CSS: A Complete CSS Guide",
+   "description": "Master responsive web design with CSS and build websites that look great on any device, from desktop to mobile.",
+   "coupon": "20442C05C58617075140",
+   "link": "https://www.udemy.com/course/responsive-web-design-with-css-a-complete-css-guide/?couponCode=20442C05C58617075140",
+   "rating": 4.1052356,
+   "students": 8599,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T09:33:37.309936+00:00"
+  },
+  {
    "id": "5000842",
    "title": "Learn Salesforce (Admin + Developer) with LWC Live Project",
    "description": "Salesforce (Admin + Developer) with Lightning Web Components (LWC) Real Time Project",
@@ -2581,5 +2665,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-29T07:55:53.636129+00:00"
+ "updated": "2026-12-29T09:34:17.306769+00:00"
 }
