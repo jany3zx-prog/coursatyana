@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "6853875",
+   "title": "PHR Exam Prep: Professional in Human Resources, 440+ Tools",
+   "description": "Scenario questions that feel like traps? HRCI PHR exam prep: 221 practice questions, US HR law, total rewards",
+   "coupon": "PAPAHR_DEC_512733",
+   "link": "https://www.udemy.com/course/phr-professional-in-human-resources-hrci-exam-prep-test-en/?couponCode=PAPAHR_DEC_512733",
+   "rating": 4.1049113,
+   "students": 2230,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T03:02:23.081242+00:00"
+  },
+  {
+   "id": "6997217",
+   "title": "POSH 2.0: Prevention of Sexual Harassment in India",
+   "description": "Guide to POSH compliance, IC inquiry protocols, and preventing harassment in remote and hybrid teams.",
+   "coupon": "FREE-DEC26",
+   "link": "https://www.udemy.com/course/posh-2-prevention-of-sexual-harassment-in-india/?couponCode=FREE-DEC26",
+   "rating": 4.7542815,
+   "students": 916,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T03:02:19.589296+00:00"
+  },
+  {
+   "id": "7460851",
+   "title": "إيجاد السلام الداخلي: رحلة تشافٍ عملية مع أجزائك الداخلية",
+   "description": "تعرّف على أصواتك الداخلية، وقابِل ناقدك الداخلي بالتعاطف، وابنِ سلامًا داخليًّا يدوم، خطوة بخطوة",
+   "coupon": "SALAM-FREE100",
+   "link": "https://www.udemy.com/course/finding-inner-peace-ifs-arabic/?couponCode=SALAM-FREE100",
+   "rating": null,
+   "students": 72,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T03:02:15.382630+00:00"
+  },
+  {
    "id": "6609829",
    "title": "Postgraduate Diploma in Supply Chain & Operations Management",
    "description": "Master Global Supply Chain & Operations Management: Inventory, Logistics, Procurement, Lean, Six Sigma & SCM Strategies",
@@ -2377,5 +2413,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-28T20:17:16.414892+00:00"
+ "updated": "2026-12-29T03:02:35.647924+00:00"
 }
