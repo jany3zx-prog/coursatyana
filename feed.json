@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6722115",
+   "title": "PHP CodeIgniter 4: Build Restaurant Management System 2026",
+   "description": "Learn to Build a Complete Restaurant Management System Using PHP CodeIgniter 4, MySQL, Bootstrap and PayPal",
+   "coupon": "CIRESTURANT66",
+   "link": "https://www.udemy.com/course/php-codeigniter-4-build-restaurant-management-system-2025/?couponCode=CIRESTURANT66",
+   "rating": 4.7263236,
+   "students": 2828,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T10:30:32.669845+00:00"
+  },
+  {
+   "id": "7329245",
+   "title": "DeepSeek Harness: Build AI Coding Agents with Free Models",
+   "description": "Run DeepSeek Harness locally with free Gemini and OpenRouter models, build custom tools, and automate coding workflows.",
+   "coupon": "AF7B9B1656BCDF43CCB5",
+   "link": "https://www.udemy.com/course/deepseek-harness-build-ai-coding-agents-with-free-models/?couponCode=AF7B9B1656BCDF43CCB5",
+   "rating": 4.2440476,
+   "students": 120,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-29T10:30:22.859063+00:00"
+  },
+  {
    "id": "5645246",
    "title": "Google Sheets - The Complete Google Sheets Course",
    "description": "Learn the basic to advanced of Google Sheets : Learn VLOOKUP, XLOOKUP, HLOOKUP, Macros, Charts and More",
@@ -2665,5 +2689,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-29T09:34:17.306769+00:00"
+ "updated": "2026-12-29T10:30:37.134119+00:00"
 }
