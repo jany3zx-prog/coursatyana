@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "7136605",
+   "title": "AI for Finance & Analytics Mastery Bundle",
+   "description": "Learn AI-powered finance workflows using ChatGPT, Excel, FP&A, analytics, and quantitative finance",
+   "coupon": "AIFINANCE100",
+   "link": "https://www.udemy.com/course/ai-for-finance-analytics-mastery-bundle/?couponCode=AIFINANCE100",
+   "rating": 4.4710484,
+   "students": 639,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-29T14:38:00.154865+00:00"
+  },
+  {
+   "id": "7118281",
+   "title": "Commodity Trading Essentials: Basics to Technical Analysis",
+   "description": "Learn Commodity Markets, TradingView, Price Action, Candlestick Patterns, Chart Patterns, RSI, MACD, and Trend Analysis",
+   "coupon": "COMMTRADING100",
+   "link": "https://www.udemy.com/course/commodity-trading-essentials-basics-to-technical-analysis/?couponCode=COMMTRADING100",
+   "rating": 4.7634807,
+   "students": 678,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T14:37:56.211833+00:00"
+  },
+  {
+   "id": "6651247",
+   "title": "Excel & Power BI for Business Intelligence & Data Analysis",
+   "description": "Learn Excel, Power BI, Power Pivot, DAX, dashboards, reporting, data modeling, and analytics workflows",
+   "coupon": "EXCELMOJO100",
+   "link": "https://www.udemy.com/course/excel-power-bi-for-business-intelligence/?couponCode=EXCELMOJO100",
+   "rating": 4.572638,
+   "students": 1043,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T14:37:52.150964+00:00"
+  },
+  {
    "id": "7467111",
    "title": "Anti-Money Laundering (AML): Compliance & Investigations",
    "description": "Master Anti-Money Laundering (AML) & CFT: Global Standards, High-Risk Sectors, Compliance Programs & Investigations",
@@ -2761,5 +2797,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-29T12:05:38.374333+00:00"
+ "updated": "2026-12-29T14:38:03.171242+00:00"
 }
