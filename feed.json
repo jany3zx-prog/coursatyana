@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "7205597",
+   "title": "ISO 14001:2026 Lead Auditor",
+   "description": "EMS Audit Step by Step — plan, execute, find, report, and follow up against the 2026 edition—–———",
+   "coupon": "B2802F653DAC7388DCBD",
+   "link": "https://www.udemy.com/course/iso-140012026-lead-auditor/?couponCode=B2802F653DAC7388DCBD",
+   "rating": 4.701917,
+   "students": 122,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T21:08:11.975638+00:00"
+  },
+  {
    "id": "7090105",
    "title": "ISO/IEC 27701:2025 – Privacy Management Step by Step",
    "description": "Build a privacy information management system (PIMS) to ISO/IEC 27701:2025, with GDPR and the EU AI Act",
@@ -2857,5 +2869,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-29T20:24:55.531006+00:00"
+ "updated": "2026-12-29T21:08:19.719450+00:00"
 }
