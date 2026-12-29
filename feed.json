@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6940535",
+   "title": "Complete jQuery Bootcamp: Events, UI, Animations & Projects",
+   "description": "Learn jQuery step-by-step with events, UI effects, animations, and real-world projects to build interactive, dynamic web",
+   "coupon": "JBDEC26",
+   "link": "https://www.udemy.com/course/complete-jquery-bootcamp-events-ui-animations-projects/?couponCode=JBDEC26",
+   "rating": null,
+   "students": 2412,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T17:53:40.264916+00:00"
+  },
+  {
+   "id": "3730812",
+   "title": "Adobe Photoshop Selection and Masking Master Course 2022",
+   "description": "Master Selections and Mask Out Anything from the Background in Adobe Photoshop CC 2022",
+   "coupon": "8C667883FEC831D69335",
+   "link": "https://www.udemy.com/course/adobe-photoshop-selections-master-course/?couponCode=8C667883FEC831D69335",
+   "rating": 4.4236608,
+   "students": 25929,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-29T17:53:36.327863+00:00"
+  },
+  {
    "id": "7136605",
    "title": "AI for Finance & Analytics Mastery Bundle",
    "description": "Learn AI-powered finance workflows using ChatGPT, Excel, FP&A, analytics, and quantitative finance",
@@ -2797,5 +2821,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-29T14:38:03.171242+00:00"
+ "updated": "2026-12-29T17:53:44.227897+00:00"
 }
