@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "6169799",
+   "title": "Transformational IT Leadership - The No-Nonsense guide 2027",
+   "description": "Success Strategies for IT Leaders,Directors,Managers,CIO,CTO,CDO,CISO with Leadership Centric Project Management",
+   "coupon": "LEAD2027",
+   "link": "https://www.udemy.com/course/rise-to-modern-it-leadership/?couponCode=LEAD2027",
+   "rating": 4.603,
+   "students": 1066,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T20:23:45.135298+00:00"
+  },
+  {
    "id": "7177462",
    "title": "Financial Services: Financial Wellbeing for Employees",
    "description": "ALL You Need for to Master Your Finances",
@@ -3505,5 +3517,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T18:55:50.965813+00:00"
+ "updated": "2026-12-30T20:23:57.428175+00:00"
 }
