@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "id": "6499789",
+   "title": "Advanced AI-powered Google Sheets Course: Be a Pro",
+   "description": "Build Google Sheets Skills | Create Charts, Use VLOOKUP & Pivot Tables | Automate Spreadsheet Tasks with Gemini AI",
+   "coupon": "5A7A094B3F581BC86BC3",
+   "link": "https://www.udemy.com/course/google-sheets-beginners-guide-2025-learn-fast-easy/?couponCode=5A7A094B3F581BC86BC3",
+   "rating": 4.3784885,
+   "students": 10979,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-30T13:28:54.287903+00:00"
+  },
+  {
+   "id": "6583467",
+   "title": "Anti-Money Laundering (AML) Certification: KYC, CDD & EDD",
+   "description": "Learn AML KYC Compliance | 5 AML Directives | Customer Due Diligence | MLRO Duties | SDD and RBA",
+   "coupon": "674BC381016E38FBA7B1",
+   "link": "https://www.udemy.com/course/anti-money-laundering-aml-kyc-compliance/?couponCode=674BC381016E38FBA7B1",
+   "rating": 4.4352317,
+   "students": 6167,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T13:28:50.165065+00:00"
+  },
+  {
+   "id": "6597735",
+   "title": "Certificate in Compliance, Audit & Risk Management",
+   "description": "Compliance Management: Regulatory Compliance, Google Looker Dashboard, & Ethical AI for Governance & Risk Management",
+   "coupon": "FECB3B1C9FD63D095CB5",
+   "link": "https://www.udemy.com/course/fundamentals-of-compliance-management-and-risk-management/?couponCode=FECB3B1C9FD63D095CB5",
+   "rating": 4.571043,
+   "students": 6901,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T13:28:46.204041+00:00"
+  },
+  {
+   "id": "6672677",
+   "title": "Create a Powerful Vision Board That Works",
+   "description": "Discover how to design vision boards, overcome blocks, and manifest your goals faster and smarter",
+   "coupon": "AD3CC4EF73325F60AFE4",
+   "link": "https://www.udemy.com/course/vision-board-blueprint-unlock-the-law-of-attraction/?couponCode=AD3CC4EF73325F60AFE4",
+   "rating": 4.5424113,
+   "students": 6157,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T13:28:42.050289+00:00"
+  },
+  {
+   "id": "6747789",
+   "title": "Designated Safeguarding Lead (DSL) Training for Schools",
+   "description": "Protect children by recognising abuse, responding to concerns, keeping records and following school procedures.",
+   "coupon": "00DD5FE49BCFDDB4BCF3",
+   "link": "https://www.udemy.com/course/designated-safeguarding-lead-dsl-training/?couponCode=00DD5FE49BCFDDB4BCF3",
+   "rating": 4.2841153,
+   "students": 2859,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T13:28:38.104705+00:00"
+  },
+  {
+   "id": "6773377",
+   "title": "Certification in Child Psychology and Child Development",
+   "description": "Child Psychology | Early Childhood Education | Child Development | Safeguarding | Abuse Prevention | Child Safety",
+   "coupon": "E92FEBEA83BB9270531C",
+   "link": "https://www.udemy.com/course/certification-in-child-psychology-and-child-development/?couponCode=E92FEBEA83BB9270531C",
+   "rating": 4.4721246,
+   "students": 3741,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T13:28:34.033403+00:00"
+  },
+  {
    "id": "5574530",
    "title": "CodeIgniter 4: Build Real Estate Management System",
    "description": "Build Complete Real Estate Management System in PHP CodeIgniter MySQL and Bootstrap and Up your Web Development Skills",
@@ -3253,5 +3325,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T10:14:47.367437+00:00"
+ "updated": "2026-12-30T13:29:01.500288+00:00"
 }
