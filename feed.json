@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "id": "6575371",
+   "title": "Certification Course in Product Design and Innovation",
+   "description": "Turn Ideas Into Products Users Love: User Research, Personas, Brainstorming, Prioritization & Innovation Frameworks",
+   "coupon": "2DCAC41C3A7C22A2E9CC",
+   "link": "https://www.udemy.com/course/the-art-and-science-of-great-products-aakaro/?couponCode=2DCAC41C3A7C22A2E9CC",
+   "rating": 5.0,
+   "students": 1001,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T08:35:52.920244+00:00"
+  },
+  {
+   "id": "6935729",
+   "title": "Certificate Course in HRM for Beginners",
+   "description": "Learn Recruitment, Boolean Search, L&D Models & Performance Management to Start Your HR Career",
+   "coupon": "35391FE99DFC49CB6189",
+   "link": "https://www.udemy.com/course/human-resource-management-hrm-for-beginners-aakaro/?couponCode=35391FE99DFC49CB6189",
+   "rating": 4.467379,
+   "students": 1379,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T08:35:49.263855+00:00"
+  },
+  {
+   "id": "6916811",
+   "title": "Certificate in Employee Engagement for Managers and Leaders",
+   "description": "Build People Management, Employee Relations, DEI, Gen Z Coaching & Engagement Measurement Skills for Leaders",
+   "coupon": "756F784A98A246447F58",
+   "link": "https://www.udemy.com/course/aakaro-employee-engagement-techniques-for-managers-and-leaders/?couponCode=756F784A98A246447F58",
+   "rating": 4.726734,
+   "students": 1140,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T08:35:45.705472+00:00"
+  },
+  {
+   "id": "6915623",
+   "title": "Certificate Course in Talent Management Across Borders",
+   "description": "Strategies for Cross-Culture Communication, Recruitment, Engagement, and Compliance in a Global Workforce",
+   "coupon": "46EBB2CC47F2BB13CDE0",
+   "link": "https://www.udemy.com/course/international-hrm-managing-talent-across-borders-aakaro/?couponCode=46EBB2CC47F2BB13CDE0",
+   "rating": 4.611826,
+   "students": 1282,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T08:35:42.086354+00:00"
+  },
+  {
+   "id": "7530733",
+   "title": "Vulnerability Management in the AI Era: What to Patch First",
+   "description": "Triage with KEV, EPSS and SSVC, patch fast without breaking things, act when there is no patch, and close findings",
+   "coupon": "43D6A5627F79592D9FFB",
+   "link": "https://www.udemy.com/course/vulnerability-management-in-the-ai-era-what-to-patch-first/?couponCode=43D6A5627F79592D9FFB",
+   "rating": null,
+   "students": 0,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T08:35:32.845736+00:00"
+  },
+  {
+   "id": "7530581",
+   "title": "SSL/TLS Certificates: Be Prepared for the 47-Day Era",
+   "description": "Check chains, automate renewal with ACME, run your own CA, monitor what the server sends, and rehearse an expiry",
+   "coupon": "D77E56423866AEEA6A44",
+   "link": "https://www.udemy.com/course/ssltls-certificates-be-prepared-for-the-47-day-era/?couponCode=D77E56423866AEEA6A44",
+   "rating": null,
+   "students": 0,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-30T08:35:28.716405+00:00"
+  },
+  {
    "id": "7328769",
    "title": "Certificate Course - Influence & Persuasion for Leaders",
    "description": "Master persuasion psychology, negotiation & objection handling with ethical influence tactics for managers, sales & HR",
@@ -3061,5 +3133,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T07:43:11.666086+00:00"
+ "updated": "2026-12-30T08:35:55.948563+00:00"
 }
