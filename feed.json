@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "6783121",
+   "title": "Certificate Course Prompt Engineering for Managers & Leaders",
+   "description": "Master ChatGPT Prompts, Generative AI & Prompt Engineering to Boost Productivity for Managers and Leaders",
+   "coupon": "59CF7377877027EAC523",
+   "link": "https://www.udemy.com/course/generative-ai-prompt-engineering-and-chatgpt-for-managers-aakaro/?couponCode=59CF7377877027EAC523",
+   "rating": 4.174612,
+   "students": 1639,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-30T09:28:36.090672+00:00"
+  },
+  {
+   "id": "6781537",
+   "title": "Certificate Course in AI Prompt Engineering & GenAI for HR",
+   "description": "Learn to Use ChatGPT, Prompt Engineering & GenAI for Hiring, HR Analytics, Policies & HR Tasks — No Tech Background Need",
+   "coupon": "AA55EC679A203E224AEE",
+   "link": "https://www.udemy.com/course/chatgpt-prompt-engineering-gen-ai-for-hrs-aakaro-consulting-training/?couponCode=AA55EC679A203E224AEE",
+   "rating": 4.6180906,
+   "students": 1416,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-30T09:28:32.582254+00:00"
+  },
+  {
+   "id": "6693411",
+   "title": "Certification Course in Contract Drafting & Law",
+   "description": "Draft Business Contracts, Indemnity, IP & Payment Clauses Like a Pro — No Legal Background Needed (With AI Prompts)",
+   "coupon": "ADA9E858D941409DE31A",
+   "link": "https://www.udemy.com/course/essentials-of-contract-drafting-by-aakaro/?couponCode=ADA9E858D941409DE31A",
+   "rating": 4.2401376,
+   "students": 1222,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T09:28:29.029714+00:00"
+  },
+  {
+   "id": "6621767",
+   "title": "Certification in Global Workplace Sexual Harassment Training",
+   "description": "Prevent Workplace Harassment Globally: Investigation Procedures, Interim Relief, Employer Obligations & HR Policy Guides",
+   "coupon": "5860BDB7118CC5369175",
+   "link": "https://www.udemy.com/course/sexual-harassment-at-workplace-top-hr-consultant-aakaro/?couponCode=5860BDB7118CC5369175",
+   "rating": 4.323584,
+   "students": 1067,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T09:28:25.516884+00:00"
+  },
+  {
+   "id": "7523295",
+   "title": "JBoss EAP on OpenShift: Hands-On Admin and Troubleshooting",
+   "description": "JBoss EAP administration, Jakarta EE deployments, security, upgrades and production troubleshooting on Red Hat OpenShift",
+   "coupon": "FREECODE",
+   "link": "https://www.udemy.com/course/jboss-eap-on-openshift-hands-on-admin-and-troubleshooting/?couponCode=FREECODE",
+   "rating": null,
+   "students": 0,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T09:28:13.813658+00:00"
+  },
+  {
    "id": "6575371",
    "title": "Certification Course in Product Design and Innovation",
    "description": "Turn Ideas Into Products Users Love: User Research, Personas, Brainstorming, Prioritization & Innovation Frameworks",
@@ -3133,5 +3193,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T08:35:55.948563+00:00"
+ "updated": "2026-12-30T09:28:41.081522+00:00"
 }
