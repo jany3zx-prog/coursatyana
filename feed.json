@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "477958",
+   "title": "User Stories+User Story Writing: Agile Scrum & Product Owner",
+   "description": "Complete overview of requirements, user story template, epics, splitting, acceptance criteria +business analyst examples",
+   "coupon": "301226_FREE",
+   "link": "https://www.udemy.com/course/userstory/?couponCode=301226_FREE",
+   "rating": 4.15646,
+   "students": 61523,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T05:32:46.679221+00:00"
+  },
+  {
    "id": "6720120",
    "title": "Finance Essentials for Analysts & Decision Makers",
    "description": "Learn Financial Modeling, Company Valuation, Capital Markets, Bonds, Fixed Income, and Financial Analysis Fundamentals",
@@ -2965,5 +2977,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T04:35:01.202845+00:00"
+ "updated": "2026-12-30T05:32:54.043727+00:00"
 }
