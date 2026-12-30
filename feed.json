@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "7529691",
+   "title": "Java JVM Troubleshooting on OpenShift",
+   "description": "Diagnose OOMKilled restarts, CPU throttling, GC pauses, and lock contention with JVM tools on OpenShift CRC",
+   "coupon": "FREECODE",
+   "link": "https://www.udemy.com/course/java-jvm-troubleshooting-on-openshift/?couponCode=FREECODE",
+   "rating": null,
+   "students": 0,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T16:39:16.631324+00:00"
+  },
+  {
    "id": "5226758",
    "title": "Ethical Hacking Practical Cert Bootcamp – Real Hands-On Labs",
    "description": "Hands-on labs, challenges, and real-world techniques for ethical hacking practical exam preparation with tips",
@@ -3469,5 +3481,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T15:15:00.928182+00:00"
+ "updated": "2026-12-30T16:39:20.906251+00:00"
 }
