@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "id": "7359373",
+   "title": "Managing Project Risk, Quality, Cost & Procurement",
+   "description": "Essential Strategies for Managing Project Risks, Ensuring Quality, Controlling Costs, and Optimizing Procurement",
+   "coupon": "FREE_COURSES",
+   "link": "https://www.udemy.com/course/managing-project-risk-quality-cost-procurement/?couponCode=FREE_COURSES",
+   "rating": null,
+   "students": 395,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T14:22:22.094514+00:00"
+  },
+  {
+   "id": "7523147",
+   "title": "AI Governance and Risk Management: ISO 42001 and NIST AI RMF",
+   "description": "Build a Responsible AI framework: AI policy, risk register, EU AI Act, GDPR, bias and audits. 17 templates, No coding.",
+   "coupon": "D4356E9AC4826602C482",
+   "link": "https://www.udemy.com/course/ai-governance-and-risk-management-iso-42001-and-nist-ai-rmf/?couponCode=D4356E9AC4826602C482",
+   "rating": null,
+   "students": 2,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T14:22:14.349612+00:00"
+  },
+  {
+   "id": "6291297",
+   "title": "Constructive Debates In the Workplace",
+   "description": "How to have constructive debates in the workplace, Listening, EQ, Debate formats, frameworks, Psychological Safety",
+   "coupon": "12THDEC",
+   "link": "https://www.udemy.com/course/constructive-debates-in-the-workplace-j/?couponCode=12THDEC",
+   "rating": 4.7611713,
+   "students": 1144,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T14:22:10.399935+00:00"
+  },
+  {
+   "id": "6518245",
+   "title": "Financial Services: Overview of Commodities",
+   "description": "An Overview of Financial Services & Commodities, Precious Metals, Rare Earth minerals with ample real world examples",
+   "coupon": "12THDEC",
+   "link": "https://www.udemy.com/course/financial-services-overview-of-commodities/?couponCode=12THDEC",
+   "rating": 4.609909,
+   "students": 2423,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T14:22:06.456002+00:00"
+  },
+  {
+   "id": "6411385",
+   "title": "Financial Services - Government Bonds, Notes & Treasuries",
+   "description": "Get an understanding of basics of Government Bonds, Treasury Bills, Notes work, who uses them, impact, useful AI prompts",
+   "coupon": "12THDEC",
+   "link": "https://www.udemy.com/course/financial-services-government-bonds-notes-treasuries/?couponCode=12THDEC",
+   "rating": 4.445889,
+   "students": 1253,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T14:22:02.444119+00:00"
+  },
+  {
+   "id": "7213235",
+   "title": "Financial Services: Sovereign Wealth & National Funds",
+   "description": "Get a foundational understanding of Sovereign Wealth Funds with many real world examples",
+   "coupon": "12THDEC",
+   "link": "https://www.udemy.com/course/financial-services-sovereign-wealth-national-funds/?couponCode=12THDEC",
+   "rating": 5.0,
+   "students": 1494,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T14:21:58.249199+00:00"
+  },
+  {
+   "id": "5908336",
+   "title": "Audit Administration - Audit Sampling",
+   "description": "Understand Audit Sampling Methodologies, Risks, Materiality, Thresholds and other Audit related standards",
+   "coupon": "12THDEC",
+   "link": "https://www.udemy.com/course/audit-administration-audit-sampling/?couponCode=12THDEC",
+   "rating": 4.5548654,
+   "students": 2472,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T14:21:53.863327+00:00"
+  },
+  {
    "id": "6499789",
    "title": "Advanced AI-powered Google Sheets Course: Be a Pro",
    "description": "Build Google Sheets Skills | Create Charts, Use VLOOKUP & Pivot Tables | Automate Spreadsheet Tasks with Gemini AI",
@@ -3325,5 +3409,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T13:29:01.500288+00:00"
+ "updated": "2026-12-30T14:22:27.367603+00:00"
 }
