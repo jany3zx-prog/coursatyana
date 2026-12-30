@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "774776",
+   "title": "No Oil Cooking Recipes - Eat Healthy! Live Strong!",
+   "description": "Zero Oil. Zero Guilt. 100% Flavor: Transform Your Health One Recipe at a Time",
+   "coupon": "DEC2026FREE01",
+   "link": "https://www.udemy.com/course/no-oil-cooking-recipes-no-cholesterol-fat-free-food/?couponCode=DEC2026FREE01",
+   "rating": 4.073357,
+   "students": 68754,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T23:04:46.645512+00:00"
+  },
+  {
    "id": "7524567",
    "title": "RAG with Python: Build and Test a Document Assistant 2027",
    "description": "Build a Python RAG assistant that ranks runbook passages, cites sources, and tests answer quality.",
@@ -3541,5 +3553,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T22:29:30.019637+00:00"
+ "updated": "2026-12-30T23:04:50.446631+00:00"
 }
