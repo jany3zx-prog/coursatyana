@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6720120",
+   "title": "Finance Essentials for Analysts & Decision Makers",
+   "description": "Learn Financial Modeling, Company Valuation, Capital Markets, Bonds, Fixed Income, and Financial Analysis Fundamentals",
+   "coupon": "EMFINESSENTIALS100",
+   "link": "https://www.udemy.com/course/finance-essentials-for-analysts-decision-makers/?couponCode=EMFINESSENTIALS100",
+   "rating": 4.790197,
+   "students": 991,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T04:34:56.186945+00:00"
+  },
+  {
+   "id": "4842194",
+   "title": "Selenium Webdriver with Java & TestNG Testing Framework",
+   "description": "Automation Testing using Selenium & TestNG",
+   "coupon": "A2EF8806FB6394EC5BD5",
+   "link": "https://www.udemy.com/course/selenium-webdriver-with-java-testng-testing-framework/?couponCode=A2EF8806FB6394EC5BD5",
+   "rating": 4.7708936,
+   "students": 18633,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-30T04:34:51.921828+00:00"
+  },
+  {
    "id": "6675457",
    "title": "Love After Baby: Reconnecting as a Couple Post-Parenthood",
    "description": "Reconnect Emotionally and Romantically After Baby: Strengthen Intimacy and Bond as a Couple Post-Parenthood",
@@ -2941,5 +2965,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T03:32:36.423956+00:00"
+ "updated": "2026-12-30T04:35:01.202845+00:00"
 }
