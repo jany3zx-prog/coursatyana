@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "id": "7328769",
+   "title": "Certificate Course - Influence & Persuasion for Leaders",
+   "description": "Master persuasion psychology, negotiation & objection handling with ethical influence tactics for managers, sales & HR",
+   "coupon": "6966A8202A9915FD7938",
+   "link": "https://www.udemy.com/course/influence-and-persuasion-skills-for-professional-success-aakaro/?couponCode=6966A8202A9915FD7938",
+   "rating": null,
+   "students": 302,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T07:43:06.129624+00:00"
+  },
+  {
+   "id": "7097995",
+   "title": "Certificate Course Prompt Engineering & Gen AI for Beginners",
+   "description": "Start Your Generative AI Journey: No-Code Prompt Engineering with ChatGPT, Claude, Gemini, Copilot & AI Agents",
+   "coupon": "9B712AC2B350DA23653B",
+   "link": "https://www.udemy.com/course/prompt-engineering-and-generative-ai-for-absolute-beginners-aakaro/?couponCode=9B712AC2B350DA23653B",
+   "rating": 4.1492276,
+   "students": 822,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-30T07:43:02.514275+00:00"
+  },
+  {
+   "id": "6989225",
+   "title": "Certificate Course in Leadership Development Program (LDP)",
+   "description": "Master the CEO Mindset: Business Strategy, Finance, Talent, Influence & AI Prompts with Practical Frameworks for Leaders",
+   "coupon": "B6979596AFDFC9D47BED",
+   "link": "https://www.udemy.com/course/leadership-development-program-ldp-aakaro/?couponCode=B6979596AFDFC9D47BED",
+   "rating": 4.363459,
+   "students": 938,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T07:42:58.788641+00:00"
+  },
+  {
+   "id": "6936067",
+   "title": "Certificate Course in Labour Laws (New Codes)",
+   "description": "Apply Labour Law & Employment Law (New Codes): A Practical Guide for HR, Payroll & Business Leaders – with FAQs",
+   "coupon": "3CD62CECE4542D46DA98",
+   "link": "https://www.udemy.com/course/labour-laws-and-statutory-compliances-new-codes-aakaro/?couponCode=3CD62CECE4542D46DA98",
+   "rating": 4.135465,
+   "students": 1248,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T07:42:55.171973+00:00"
+  },
+  {
+   "id": "6320805",
+   "title": "Certification Course in UX & UI Design for Developers",
+   "description": "UX Design Fundamentals for Developers & Designers: Frameworks, User Research, Wireframes, Prototyping & Usability",
+   "coupon": "C42C09BFBAC47931F0B4",
+   "link": "https://www.udemy.com/course/user-experience-ux-design-aakaro/?couponCode=C42C09BFBAC47931F0B4",
+   "rating": 4.4461684,
+   "students": 1406,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T07:42:47.184891+00:00"
+  },
+  {
+   "id": "6137323",
+   "title": "Python for Data Science Pro: The Complete Mastery Course",
+   "description": "Become a Data Science Pro: Master Data Analysis, Visualization, and Machine Learning with Python",
+   "coupon": "903EEC229B7716CABEF5",
+   "link": "https://www.udemy.com/course/python-for-data-science-pro-the-complete-mastery-course/?couponCode=903EEC229B7716CABEF5",
+   "rating": 4.2859416,
+   "students": 33706,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-30T07:42:42.348234+00:00"
+  },
+  {
+   "id": "6119481",
+   "title": "C, C++ and PHP: Comprehensive Programming Bootcamp",
+   "description": "Learn to Build Robust Applications by Full Spectrum of Programming in C, C++, and PHP, from Basics to Advanced Technique",
+   "coupon": "903697281607749BE20C",
+   "link": "https://www.udemy.com/course/c-c-and-php-comprehensive-programming-bootcamp/?couponCode=903697281607749BE20C",
+   "rating": 4.390169,
+   "students": 15299,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T07:42:36.245154+00:00"
+  },
+  {
    "id": "477958",
    "title": "User Stories+User Story Writing: Agile Scrum & Product Owner",
    "description": "Complete overview of requirements, user story template, epics, splitting, acceptance criteria +business analyst examples",
@@ -2977,5 +3061,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T05:32:54.043727+00:00"
+ "updated": "2026-12-30T07:43:11.666086+00:00"
 }
