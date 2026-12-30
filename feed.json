@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6675457",
+   "title": "Love After Baby: Reconnecting as a Couple Post-Parenthood",
+   "description": "Reconnect Emotionally and Romantically After Baby: Strengthen Intimacy and Bond as a Couple Post-Parenthood",
+   "coupon": "2691850791E1E2FBDB98",
+   "link": "https://www.udemy.com/course/love-after-baby/?couponCode=2691850791E1E2FBDB98",
+   "rating": 4.377923,
+   "students": 2883,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T03:32:25.142496+00:00"
+  },
+  {
+   "id": "7092631",
+   "title": "PGD in Fire Safety and Emergency Management",
+   "description": "Master Fire Risk Assessment, Emergency Response Planning, Evacuation Protocols, and Regulatory Compliance.",
+   "coupon": "8D17628C55FB3ED3F5FA",
+   "link": "https://www.udemy.com/course/pgd-in-fire-safety/?couponCode=8D17628C55FB3ED3F5FA",
+   "rating": 4.801724,
+   "students": 331,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T03:32:21.274119+00:00"
+  },
+  {
    "id": "6663115",
    "title": "AI-Powered Change Management for Digital Transformation",
    "description": "Lead AI-driven change management initiatives, implement change management plans, and scale AI adoption successfully.",
@@ -2917,5 +2941,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T02:31:27.173347+00:00"
+ "updated": "2026-12-30T03:32:36.423956+00:00"
 }
