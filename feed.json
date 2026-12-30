@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "7518007",
+   "title": "IBM Cloud Pak for Integration on OpenShift: Hands-On",
+   "description": "Master IBM CP4I, OpenShift, DataPower, MQ, App Connect, API Connect & Event Streams with Hands-On GUI Administration",
+   "coupon": "8815460D533967158237",
+   "link": "https://www.udemy.com/course/ibm-cloud-pak-for-integration-on-openshift-hands-on/?couponCode=8815460D533967158237",
+   "rating": null,
+   "students": 11,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T01:45:09.824722+00:00"
+  },
+  {
+   "id": "5937310",
+   "title": "OpenShift Administration Management For Beginners (Arabic)",
+   "description": "Deploy, scale, and troubleshoot apps in the OpenShift Web Console with hands-on CRC labs taught in Egyptian Arabic.",
+   "coupon": "FREECODE",
+   "link": "https://www.udemy.com/course/openshift-administration-and-kubernetes-management-arabic/?couponCode=FREECODE",
+   "rating": 4.4654384,
+   "students": 33,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T01:45:05.672604+00:00"
+  },
+  {
    "id": "7205597",
    "title": "ISO 14001:2026 Lead Auditor",
    "description": "EMS Audit Step by Step — plan, execute, find, report, and follow up against the 2026 edition—–———",
@@ -2869,5 +2893,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-29T21:08:19.719450+00:00"
+ "updated": "2026-12-30T01:45:12.858037+00:00"
 }
