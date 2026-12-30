@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "5226758",
+   "title": "Ethical Hacking Practical Cert Bootcamp – Real Hands-On Labs",
+   "description": "Hands-on labs, challenges, and real-world techniques for ethical hacking practical exam preparation with tips",
+   "coupon": "9F46F662BA117AAF1D17",
+   "link": "https://www.udemy.com/course/ethical-hacker-practical/?couponCode=9F46F662BA117AAF1D17",
+   "rating": 4.3517337,
+   "students": 8187,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T15:14:57.903460+00:00"
+  },
+  {
+   "id": "4897506",
+   "title": "Complete Windows Password Cracking Course | Practical Guide",
+   "description": "Learn to bypass, reset, recover and crack Windows passwords. Hacking local Windows PCs by cracking & bypassing passwords",
+   "coupon": "92BE07CB52EEFD1D2FEA",
+   "link": "https://www.udemy.com/course/crack-windows-passwords/?couponCode=92BE07CB52EEFD1D2FEA",
+   "rating": 4.422371,
+   "students": 57635,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T15:14:54.139829+00:00"
+  },
+  {
+   "id": "7529685",
+   "title": "The Art of War: Strategy for Business, Leadership and Life",
+   "description": "Learn strategy, negotiation, competitive intelligence and ethical leadership from Sun Tzu, and win without fighting",
+   "coupon": "A06CCAFF6755DE0AAC20",
+   "link": "https://www.udemy.com/course/the-art-of-war-strategy-for-business-leadership-and-life/?couponCode=A06CCAFF6755DE0AAC20",
+   "rating": null,
+   "students": 2,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T15:14:48.775785+00:00"
+  },
+  {
+   "id": "7529597",
+   "title": "Agentic HR: Human Resource Management with AI Agents",
+   "description": "Learn HR and agentic AI: recruitment, onboarding, payroll basics, HR analytics and seven no-code AI agents you control",
+   "coupon": "62A985FABDB39E6DAF20",
+   "link": "https://www.udemy.com/course/agentic-hr-human-resource-management-with-ai-agents/?couponCode=62A985FABDB39E6DAF20",
+   "rating": null,
+   "students": 2,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-30T15:14:44.700294+00:00"
+  },
+  {
+   "id": "6555007",
+   "title": "Financial Services - Basics of Business & Corporate Banking",
+   "description": "Get an understanding of Business and Corporate Banking, services, products how they differ with ample examples",
+   "coupon": "10THDEC",
+   "link": "https://www.udemy.com/course/financial-services-basics-of-business-corporate-banking/?couponCode=10THDEC",
+   "rating": 4.45004,
+   "students": 26057,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T15:14:40.694457+00:00"
+  },
+  {
    "id": "7359373",
    "title": "Managing Project Risk, Quality, Cost & Procurement",
    "description": "Essential Strategies for Managing Project Risks, Ensuring Quality, Controlling Costs, and Optimizing Procurement",
@@ -3409,5 +3469,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T14:22:27.367603+00:00"
+ "updated": "2026-12-30T15:15:00.928182+00:00"
 }
