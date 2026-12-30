@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "5574530",
+   "title": "CodeIgniter 4: Build Real Estate Management System",
+   "description": "Build Complete Real Estate Management System in PHP CodeIgniter MySQL and Bootstrap and Up your Web Development Skills",
+   "coupon": "CIREALESTATE91",
+   "link": "https://www.udemy.com/course/codeigniter-4-for-2023-build-real-estate-management-system/?couponCode=CIREALESTATE91",
+   "rating": 4.2565446,
+   "students": 13404,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T10:14:42.676067+00:00"
+  },
+  {
+   "id": "6578009",
+   "title": "Certification Course in Talent Management for Team Managers",
+   "description": "People Management, Team Management, L&D, Performance Management, Employee Engagement & Global Talent for Managers",
+   "coupon": "1B259DDE25D267BC192C",
+   "link": "https://www.udemy.com/course/effective-talent-development-for-manager-aakaro/?couponCode=1B259DDE25D267BC192C",
+   "rating": 4.6978745,
+   "students": 1229,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T10:14:36.415425+00:00"
+  },
+  {
+   "id": "6603017",
+   "title": "Build Interactive Excel Dashboards with Real Data & Projects",
+   "description": "Build interactive Excel dashboards with real projects, dynamic charts, and data visualization techniques",
+   "coupon": "EXCELMOJOADVD100",
+   "link": "https://www.udemy.com/course/advanced-excel-dashboard-masterclass/?couponCode=EXCELMOJOADVD100",
+   "rating": 4.6057277,
+   "students": 675,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T10:14:31.061286+00:00"
+  },
+  {
+   "id": "6690161",
+   "title": "Financial Modeling Starter Pack",
+   "description": "Learn Excel, financial modeling, valuation, fixed income, and capital markets for finance and financial analyst careers",
+   "coupon": "FMSTARTER100",
+   "link": "https://www.udemy.com/course/financial-modeling-starter-pack-2025-edition/?couponCode=FMSTARTER100",
+   "rating": 4.754103,
+   "students": 1050,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T10:14:27.147837+00:00"
+  },
+  {
+   "id": "7069807",
+   "title": "Forex Trading: Learn Charts, Trends, and Price Analysis",
+   "description": "Learn how the forex market works, analyze price movements, and understand how traders make decisions using key concepts",
+   "coupon": "FOREXTRADING100",
+   "link": "https://www.udemy.com/course/basics-of-forex-trading-course/?couponCode=FOREXTRADING100",
+   "rating": 4.419983,
+   "students": 755,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T10:14:23.233445+00:00"
+  },
+  {
    "id": "6783121",
    "title": "Certificate Course Prompt Engineering for Managers & Leaders",
    "description": "Master ChatGPT Prompts, Generative AI & Prompt Engineering to Boost Productivity for Managers and Leaders",
@@ -3193,5 +3253,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T09:28:41.081522+00:00"
+ "updated": "2026-12-30T10:14:47.367437+00:00"
 }
