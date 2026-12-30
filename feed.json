@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "7524567",
+   "title": "RAG with Python: Build and Test a Document Assistant 2027",
+   "description": "Build a Python RAG assistant that ranks runbook passages, cites sources, and tests answer quality.",
+   "coupon": "DECFREE02",
+   "link": "https://www.udemy.com/course/rag-with-python-build-and-test-a-document-assistant-2027/?couponCode=DECFREE02",
+   "rating": null,
+   "students": 159,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-30T22:29:24.437714+00:00"
+  },
+  {
    "id": "7530133",
    "title": "Stock Fundamental Analysis: Avoid Bad Stocks Before You Buy",
    "description": "Financial statement analysis in 8 simple checks: spot accounting tricks, with real cases like Enron, Cisco and WorldCom",
@@ -3529,5 +3541,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T21:07:04.991657+00:00"
+ "updated": "2026-12-30T22:29:30.019637+00:00"
 }
