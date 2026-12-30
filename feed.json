@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "7177462",
+   "title": "Financial Services: Financial Wellbeing for Employees",
+   "description": "ALL You Need for to Master Your Finances",
+   "coupon": "12THDEC",
+   "link": "https://www.udemy.com/course/financial-services-financial-wellbeing-for-employees/?couponCode=12THDEC",
+   "rating": 4.672326,
+   "students": 2041,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T18:55:46.895464+00:00"
+  },
+  {
+   "id": "6154383",
+   "title": "Organizational Influences & Project Management Lifecycle",
+   "description": "Projects rarely succeed because of technical knowledge alone. Get a full understanding of major influences and impact.",
+   "coupon": "12THDEC",
+   "link": "https://www.udemy.com/course/organizational-influences-project-management-lifecycle-qi/?couponCode=12THDEC",
+   "rating": 4.5857544,
+   "students": 2426,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T18:55:43.232870+00:00"
+  },
+  {
    "id": "7529691",
    "title": "Java JVM Troubleshooting on OpenShift",
    "description": "Diagnose OOMKilled restarts, CPU throttling, GC pauses, and lock contention with JVM tools on OpenShift CRC",
@@ -3481,5 +3505,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T16:39:20.906251+00:00"
+ "updated": "2026-12-30T18:55:50.965813+00:00"
 }
