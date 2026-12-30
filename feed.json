@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6663115",
+   "title": "AI-Powered Change Management for Digital Transformation",
+   "description": "Lead AI-driven change management initiatives, implement change management plans, and scale AI adoption successfully.",
+   "coupon": "STARFREE_COURSES",
+   "link": "https://www.udemy.com/course/ai-powered-change-management-strategies/?couponCode=STARFREE_COURSES",
+   "rating": 4.4130397,
+   "students": 4202,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T02:31:24.156361+00:00"
+  },
+  {
+   "id": "6926281",
+   "title": "Subsea Controls in Oil and Gas: Systems and Operations",
+   "description": "Learn subsea control systems, MUX systems, SCMs, HPU, hydraulics, ESD, troubleshooting, FAT and commissioning",
+   "coupon": "4E0F169E679568948683",
+   "link": "https://www.udemy.com/course/subsea-controls-a-complete-guide-to-systems-and-operations/?couponCode=4E0F169E679568948683",
+   "rating": 4.649147,
+   "students": 134,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-30T02:31:19.418488+00:00"
+  },
+  {
    "id": "7518007",
    "title": "IBM Cloud Pak for Integration on OpenShift: Hands-On",
    "description": "Master IBM CP4I, OpenShift, DataPower, MQ, App Connect, API Connect & Event Streams with Hands-On GUI Administration",
@@ -2893,5 +2917,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T01:45:12.858037+00:00"
+ "updated": "2026-12-30T02:31:27.173347+00:00"
 }
