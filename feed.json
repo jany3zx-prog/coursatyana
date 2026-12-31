@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "5640234",
+   "title": "Mastering Google Docs - Complete Google Docs Course",
+   "description": "A Beginner to Advanced Course : Mastering Google Docs and Take Your Work with Anywhere!",
+   "coupon": "FB49D9FF6065BD1269E6",
+   "link": "https://www.udemy.com/course/mastering-google-docs-complete-google-docs-course/?couponCode=FB49D9FF6065BD1269E6",
+   "rating": 4.202396,
+   "students": 18622,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T10:28:57.797929+00:00"
+  },
+  {
+   "id": "7249113",
+   "title": "Sports Nutrition & Coaching Techniques for Athlete Success",
+   "description": "Sports Nutrition Fundamentals | Sports Coaching Techniques | Maximize Athlete Health and Performance",
+   "coupon": "9998B4E9846101F98444",
+   "link": "https://www.udemy.com/course/sports-nutrition-coaching-techniques-for-athlete-success/?couponCode=9998B4E9846101F98444",
+   "rating": 5.0,
+   "students": 642,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T10:28:54.380225+00:00"
+  },
+  {
+   "id": "7000705",
+   "title": "Adult Safeguarding for Health and Social Care",
+   "description": "Recognise abuse, respond to disclosures, record concerns and follow UK safeguarding procedures with confidence.",
+   "coupon": "267A6BDE16861217002B",
+   "link": "https://www.udemy.com/course/safeguarding-adults-vulnerable-people-expert-training/?couponCode=267A6BDE16861217002B",
+   "rating": 4.7228384,
+   "students": 2160,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T10:28:50.406152+00:00"
+  },
+  {
    "id": "2725460",
    "title": "Get UX Design Buy-In: Persuasive Cliffhanger Storytelling",
    "description": "The one secret to seize attention and build intrigue when pitching UX ideas, or getting User Experience design buy-in",
@@ -3563,43 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-24T08:28:43.944216+00:00"
-  },
-  {
-   "id": "7252241",
-   "title": "Managing Gen Z Employees with AI: HR Course, 460+ Tools",
-   "description": "Hiring and leading Gen Z the old way? EVP, AI recruiting, onboarding, feedback, rewards, retention, leadership",
-   "coupon": "PAPAHR_DEC_379390",
-   "link": "https://www.udemy.com/course/managing-gen-z-employees-with-ai-hr-course-en/?couponCode=PAPAHR_DEC_379390",
-   "rating": null,
-   "students": 486,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T08:28:39.861960+00:00"
-  },
-  {
-   "id": "7160575",
-   "title": "Payroll Manager: Run Monthly HR Payroll with 50+ Tools",
-   "description": "Close your Payroll Process with Payroll Management, Payroll Compliance and Gross-to-Net checks using 50+ practical tools",
-   "coupon": "PAPAHR_DEC_540103",
-   "link": "https://www.udemy.com/course/people-management-for-hr-ua/?couponCode=PAPAHR_DEC_540103",
-   "rating": 4.4999995,
-   "students": 591,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T08:28:35.803490+00:00"
-  },
-  {
-   "id": "6650411",
-   "title": "Notion AI for Business: Project Management, Wiki, Databases",
-   "description": "Run your team in one workspace: relations, rollups, formulas, CRM, OKR tracker, automations and 10 interactive tools",
-   "coupon": "PAPAHR_DEC_236406",
-   "link": "https://www.udemy.com/course/ai-rekrytointi-hr-prosessien-automaatio-ja-optimointi-fi/?couponCode=PAPAHR_DEC_236406",
-   "rating": null,
-   "students": 534,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T08:28:31.636540+00:00"
   }
  ],
- "updated": "2026-12-31T08:41:35.805303+00:00"
+ "updated": "2026-12-31T10:29:01.499619+00:00"
 }
