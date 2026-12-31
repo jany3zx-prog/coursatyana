@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6627515",
+   "title": "Foundational English Language Skills Course",
+   "description": "Start Strong – Your First Steps to English Fluency I Ventures Unofficial",
+   "coupon": "0535ED6731E2026F11CC",
+   "link": "https://www.udemy.com/course/foundational-english-language-skills-course/?couponCode=0535ED6731E2026F11CC",
+   "rating": 4.2885265,
+   "students": 5266,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T19:52:13.640303+00:00"
+  },
+  {
+   "id": "6288699",
+   "title": "Python for Ethical Hacking : Learn By Building Projects",
+   "description": "Python for Ethical Hacking : Learn By Building Projects : From Fundamentals to Advanced Python",
+   "coupon": "03696F043490936AC5D1",
+   "link": "https://www.udemy.com/course/python-for-ethical-hacking-learn-by-building-projects/?couponCode=03696F043490936AC5D1",
+   "rating": 4.753046,
+   "students": 2790,
+   "hours": null,
+   "category": "ai",
+   "added": "2026-12-31T19:52:09.011068+00:00"
+  },
+  {
    "id": "7068341",
    "title": "Speak English with Confidence تحدث الإنجليزية بثقة",
    "description": "تعلم الإنجليزية بثقة خطوة بخطوة للمبتدئين الكبار",
@@ -3575,31 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-24T10:14:12.618172+00:00"
-  },
-  {
-   "id": "6770165",
-   "title": "Brand Management with Generative AI",
-   "description": "Harness GenAI to craft brand stories, scale content, and engage with precision",
-   "coupon": "42394CE0340B9B639FAD",
-   "link": "https://www.udemy.com/course/brand-management-with-generative-ai-q/?couponCode=42394CE0340B9B639FAD",
-   "rating": 4.346079,
-   "students": 8482,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-24T10:14:09.201226+00:00"
-  },
-  {
-   "id": "6791329",
-   "title": "FigJam Mastery: From Visual Brainstorms to Product Launches",
-   "description": "Learn how to plan, think, and collaborate visually using FigJam’s full toolkit!",
-   "coupon": "380976869E17EEC04440",
-   "link": "https://www.udemy.com/course/figjam-mastery-from-visual-brainstorms-to-product-launches/?couponCode=380976869E17EEC04440",
-   "rating": 4.3446937,
-   "students": 7950,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T10:14:05.777732+00:00"
   }
  ],
- "updated": "2026-12-31T19:14:12.645796+00:00"
+ "updated": "2026-12-31T19:52:16.668011+00:00"
 }
