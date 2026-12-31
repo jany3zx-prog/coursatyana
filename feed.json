@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "2725460",
+   "title": "Get UX Design Buy-In: Persuasive Cliffhanger Storytelling",
+   "description": "The one secret to seize attention and build intrigue when pitching UX ideas, or getting User Experience design buy-in",
+   "coupon": "COZYUP",
+   "link": "https://www.udemy.com/course/pitch-ux-cliffhanger/?couponCode=COZYUP",
+   "rating": 4.01388,
+   "students": 1287,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T08:41:32.778733+00:00"
+  },
+  {
+   "id": "5436836",
+   "title": "PHP Laravel: Build Amazing Restaurant Management System",
+   "description": "Build Complete Restaurant Management System with Laravel MySQL and Bootstrap and Level up your Web Development Skills",
+   "coupon": "LARAVELRESTAURANT75",
+   "link": "https://www.udemy.com/course/php-laravel-2023-build-amazing-restaurant-management-system/?couponCode=LARAVELRESTAURANT75",
+   "rating": 4.661063,
+   "students": 21878,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T08:41:27.673820+00:00"
+  },
+  {
+   "id": "6841049",
+   "title": "PHP for Beginners: Learn PHP OOP PHP PDO and PHP Security",
+   "description": "A Practical Crash Course in PHP: Learn PHP OOP, Database Management with PDO and MySQL, and Secure Coding Practices",
+   "coupon": "PHPOOPPDOSEC57",
+   "link": "https://www.udemy.com/course/php-for-beginners-complete-intermediate-php-crash-course/?couponCode=PHPOOPPDOSEC57",
+   "rating": 4.406962,
+   "students": 2460,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T08:41:23.825666+00:00"
+  },
+  {
    "id": "5006260",
    "title": "Best Online Video Editor InVideo : 5+ Real World Projects",
    "description": "Creating stunning videos has never been easier! With InVideo, you can make professional-quality videos in just 15 minute",
@@ -3563,43 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-24T08:28:31.636540+00:00"
-  },
-  {
-   "id": "7273113",
-   "title": "Directing the Machines: The Agentic-Era Skill Stack",
-   "description": "Learn to direct, verify, and decide with AI agents - and build a rare, defensible skill stack for the agentic era.",
-   "coupon": "A5ECA8C047E7C4B2EAFD",
-   "link": "https://www.udemy.com/course/directing-the-machines-the-agentic-era-skill-stack/?couponCode=A5ECA8C047E7C4B2EAFD",
-   "rating": null,
-   "students": 112,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T07:15:47.847315+00:00"
-  },
-  {
-   "id": "7347409",
-   "title": "SOC 2 Type 2 — Trust Services Audit & Compliance",
-   "description": "Implement CI/CD guardrails, Okta SCIM, and Terraform to automate SOC 2 Type 2 compliance and pass audits cleanly.",
-   "coupon": "FREE-DEC26-2",
-   "link": "https://www.udemy.com/course/soc-2-type-2-trust-services-audit-compliance/?couponCode=FREE-DEC26-2",
-   "rating": 5.0,
-   "students": 327,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-24T07:15:43.883850+00:00"
-  },
-  {
-   "id": "7436525",
-   "title": "Strategic Thinking & AI Fluency",
-   "description": "Execute enterprise AI strategy using TCO models, governance councils, and shadow pilots to scale operational workflows.",
-   "coupon": "FREE-DEC26-2",
-   "link": "https://www.udemy.com/course/strategic-thinking-ai-fluency/?couponCode=FREE-DEC26-2",
-   "rating": null,
-   "students": 300,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T07:15:39.588760+00:00"
   }
  ],
- "updated": "2026-12-31T07:53:10.092137+00:00"
+ "updated": "2026-12-31T08:41:35.805303+00:00"
 }
