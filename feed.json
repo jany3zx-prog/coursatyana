@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "6119801",
+   "title": "JavaScript, jQuery & TypeScript: Full-Stack Web Development",
+   "description": "Master Full-Stack Web Development with JavaScript, jQuery & TypeScript through Hands-On Projects and Real-World Example.",
+   "coupon": "DB65B9DFEA32F7C8C6B3",
+   "link": "https://www.udemy.com/course/javascript-jquery-typescript-full-stack-web-development/?couponCode=DB65B9DFEA32F7C8C6B3",
+   "rating": 4.26952,
+   "students": 27609,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T04:35:14.368423+00:00"
+  },
+  {
+   "id": "7043059",
+   "title": "Master Microsoft Word for Business and Career Success",
+   "description": "Microsoft Word For Business, Office Productivity, Formatting And Document Management",
+   "coupon": "15C8DE19BBDEB6E33CCB",
+   "link": "https://www.udemy.com/course/master-microsoft-word-for-business-and-career-success/?couponCode=15C8DE19BBDEB6E33CCB",
+   "rating": 4.577455,
+   "students": 1507,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T04:35:07.455822+00:00"
+  },
+  {
+   "id": "7043097",
+   "title": "Excel Data Analysis: From Beginner to Advanced Techniques",
+   "description": "Master Data Analysis, PivotTables, Charts, and Formulas in Excel",
+   "coupon": "67615591CB6D6BFBBF1E",
+   "link": "https://www.udemy.com/course/excel-data-analysis-from-beginner-to-advanced-techniques/?couponCode=67615591CB6D6BFBBF1E",
+   "rating": 4.6019998,
+   "students": 1432,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T04:35:03.554832+00:00"
+  },
+  {
    "id": "774776",
    "title": "No Oil Cooking Recipes - Eat Healthy! Live Strong!",
    "description": "Zero Oil. Zero Guilt. 100% Flavor: Transform Your Health One Recipe at a Time",
@@ -3553,5 +3589,5 @@
    "added": "2026-12-23T18:32:12.992426+00:00"
   }
  ],
- "updated": "2026-12-30T23:04:50.446631+00:00"
+ "updated": "2026-12-31T04:35:20.220621+00:00"
 }
