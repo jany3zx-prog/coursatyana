@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "7087219",
+   "title": "Medical Receptionist Training: Legal, Record & Call Skills",
+   "description": "Medical Law | Records Management | Telephone Handling | Enhance Receptionist Performance and Patient Communication",
+   "coupon": "0A77F638655A8E148726",
+   "link": "https://www.udemy.com/course/medical-receptionist-training-legal-record-call-skills/?couponCode=0A77F638655A8E148726",
+   "rating": 4.751427,
+   "students": 1049,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T11:12:32.125952+00:00"
+  },
+  {
+   "id": "6314837",
+   "title": "Introduction to Occupational Health and Safety Professional",
+   "description": "Occupational Health and Safety",
+   "coupon": "C09E2EA3736BBAA1B5B5",
+   "link": "https://www.udemy.com/course/introduction-to-occupational-health-and-safety-professional/?couponCode=C09E2EA3736BBAA1B5B5",
+   "rating": 4.59665,
+   "students": 5690,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T11:12:27.101668+00:00"
+  },
+  {
+   "id": "6120939",
+   "title": "Implementation of Occupational Health and Safety in Industry",
+   "description": "Occupational Health and Safety",
+   "coupon": "DE4E7B7EBCE26AE1D4AB",
+   "link": "https://www.udemy.com/course/implementation-of-occupational-health-and-safety-in-industry/?couponCode=DE4E7B7EBCE26AE1D4AB",
+   "rating": 4.609337,
+   "students": 10567,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T11:12:23.440759+00:00"
+  },
+  {
+   "id": "6150435",
+   "title": "Timeboxing for Enhanced Productivity: A Practical Guide",
+   "description": "A Short Course on how to Boost your Productivity",
+   "coupon": "824E212B42F4C111999F",
+   "link": "https://www.udemy.com/course/timeboxing-for-boosting-productivity-efficiency/?couponCode=824E212B42F4C111999F",
+   "rating": 4.469858,
+   "students": 10704,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T11:12:18.229422+00:00"
+  },
+  {
+   "id": "5840638",
+   "title": "AZ900: Microsoft Azure Fundamentals Full Course & Exam 2026",
+   "description": "490 Practice Questions | Course + Practice Test Combo | Azure az900 | Microsoft azure fundamentals az900",
+   "coupon": "04C2C04BF08857D56725",
+   "link": "https://www.udemy.com/course/fundamentals-of-cloud-computing-a/?couponCode=04C2C04BF08857D56725",
+   "rating": 4.350262,
+   "students": 59359,
+   "hours": null,
+   "category": "other",
+   "added": "2026-12-31T11:12:14.636595+00:00"
+  },
+  {
    "id": "5640234",
    "title": "Mastering Google Docs - Complete Google Docs Course",
    "description": "A Beginner to Advanced Course : Mastering Google Docs and Take Your Work with Anywhere!",
@@ -3539,67 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-24T09:16:25.268401+00:00"
-  },
-  {
-   "id": "5401192",
-   "title": "PHP Laravel: Build Complete Job Portal",
-   "description": "Build Amazing Job Board with PHP Laravel MySQL and Bootstrap and Level up your Web Development Skills",
-   "coupon": "LARAVELJOBPORTAL91",
-   "link": "https://www.udemy.com/course/php-laravel-10-for-2023-build-complete-job-portal/?couponCode=LARAVELJOBPORTAL91",
-   "rating": 4.62352,
-   "students": 6942,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T09:16:17.626736+00:00"
-  },
-  {
-   "id": "7518899",
-   "title": "The EU AI Act: A Practical 1-Hour Guide",
-   "description": "Understand EU AI Act compliance in plain English: risk levels, prohibited AI, GPAI, provider and deployer duties, fines",
-   "coupon": "C35497B65C05D202E1C6",
-   "link": "https://www.udemy.com/course/the-eu-ai-act/?couponCode=C35497B65C05D202E1C6",
-   "rating": null,
-   "students": 0,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T09:16:12.409032+00:00"
-  },
-  {
-   "id": "7437069",
-   "title": "AI Governance & Ethics for HR Professionals",
-   "description": "Audit recruitment tools, manage third-party software liability, and establish internal oversight for workforce systems.",
-   "coupon": "FREE-DEC26-2",
-   "link": "https://www.udemy.com/course/ai-governance-ethics-for-hr-professionals/?couponCode=FREE-DEC26-2",
-   "rating": null,
-   "students": 300,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T08:28:53.524691+00:00"
-  },
-  {
-   "id": "7198191",
-   "title": "Strategic Thinking & Critical Analysis",
-   "description": "Develop strategic foresight, root cause analysis, and dual-lens management to drive organizational alignment",
-   "coupon": "FREE-DEC26-2",
-   "link": "https://www.udemy.com/course/strategic-thinking-critical-analysis/?couponCode=FREE-DEC26-2",
-   "rating": null,
-   "students": 423,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T08:28:49.794413+00:00"
-  },
-  {
-   "id": "6626133",
-   "title": "Strategic Leadership: Direction and Execution, 360+ Tools",
-   "description": "Strategy approved at the offsite, forgotten by March? Strategic leadership, strategic planning, OKR, change management",
-   "coupon": "PAPAHR_DEC_242175",
-   "link": "https://www.udemy.com/course/hr-strategy-ru/?couponCode=PAPAHR_DEC_242175",
-   "rating": 5.0,
-   "students": 3108,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T08:28:43.944216+00:00"
   }
  ],
- "updated": "2026-12-31T10:29:01.499619+00:00"
+ "updated": "2026-12-31T11:12:35.467595+00:00"
 }
