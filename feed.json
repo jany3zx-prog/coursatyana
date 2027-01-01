@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "id": "7110861",
+   "title": "New TOEFL iBT 2026 Enhanced: Modular System",
+   "description": "Master all sections of the new TOEFL iBT exam with guidance from expert item writers and university instructors.",
+   "coupon": "DEC2026",
+   "link": "https://www.udemy.com/course/new-toefl-ibt/?couponCode=DEC2026",
+   "rating": 4.7964435,
+   "students": 1552,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T14:29:35.820141+00:00"
+  },
+  {
+   "id": "6189819",
+   "title": "The New TOEFL 2026 and the TOEIC Exams: 2-in-1 Course Bundle",
+   "description": "Everything you need to know and all the practice you need in order to ace the New TOEFL 2026 and the TOEIC tests!",
+   "coupon": "DEC2026",
+   "link": "https://www.udemy.com/course/learn-toeic/?couponCode=DEC2026",
+   "rating": 4.778161,
+   "students": 8787,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T14:29:32.208095+00:00"
+  },
+  {
+   "id": "2389126",
+   "title": "Complete English Grammar For Lower Levels",
+   "description": "Learn all major grammar topics through high-profile materials and lots of fun elements. QUALITY promised!",
+   "coupon": "DEC2026",
+   "link": "https://www.udemy.com/course/temel-ingilizce-dilbilgisi-2/?couponCode=DEC2026",
+   "rating": 4.6714,
+   "students": 60757,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T14:29:26.813236+00:00"
+  },
+  {
+   "id": "6922025",
+   "title": "DaVinci Resolve Course: Video Editing & AI for Freelancers",
+   "description": "Edit YouTube videos, interviews and Shorts in free DaVinci Resolve 21: sound, color, subtitles, 6 tools, client pricing",
+   "coupon": "PAPAHR_JAN_119928",
+   "link": "https://www.udemy.com/course/coaching-icf-ecf-ua/?couponCode=PAPAHR_JAN_119928",
+   "rating": null,
+   "students": 757,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T14:29:22.900723+00:00"
+  },
+  {
+   "id": "7213065",
+   "title": "Microsoft PowerPoint with AI: Presentation Design & Copilot",
+   "description": "Build a business presentation and branded template: slide design, charts, Copilot, ChatGPT and Claude, plus 6 HTML tools",
+   "coupon": "PAPAHR_JAN_348610",
+   "link": "https://www.udemy.com/course/claude-ai-cb-total-rewards-hr-ru/?couponCode=PAPAHR_JAN_348610",
+   "rating": null,
+   "students": 654,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-01T14:29:18.755972+00:00"
+  },
+  {
+   "id": "7176328",
+   "title": "Performance Review Playbook: Evaluation Forms, 270+ Tools",
+   "description": "Reviews filled in five minutes before the deadline? Performance review forms, phrases, 360 feedback, calibration",
+   "coupon": "PAPAHR_JAN_024352",
+   "link": "https://www.udemy.com/course/performance-review-playbook-evaluation-forms-en/?couponCode=PAPAHR_JAN_024352",
+   "rating": null,
+   "students": 820,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T14:29:15.395778+00:00"
+  },
+  {
+   "id": "5644110",
+   "title": "Complete Elastic Stack 8 Course | Hands-On Project Included",
+   "description": "Hands-On training to master Elasticsearch, Beats, Kibana and APM for monitoring and visualization",
+   "coupon": "E73F8A8BF375557B25CE",
+   "link": "https://www.udemy.com/course/complete-elastic-stack-8-course-hands-on-project-included/?couponCode=E73F8A8BF375557B25CE",
+   "rating": 4.481171,
+   "students": 2492,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T14:29:11.470616+00:00"
+  },
+  {
    "id": "6669423",
    "title": "Postgraduate Diploma in Supply Chain Engineering Management",
    "description": "Master Advanced Supply Chain Design, Logistics Engineering, Process Optimization, Analytics and Technology Integration",
@@ -3515,91 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-25T10:12:27.409784+00:00"
-  },
-  {
-   "id": "6612417",
-   "title": "Prioritization: Three Priorities, Not Nine, 260+ Tools",
-   "description": "Nine priorities, none of them done? Prioritization with OKR, KPI design, decision making, time audit and delegation",
-   "coupon": "PAPAHR_DEC_636766",
-   "link": "https://www.udemy.com/course/okr-for-managers-and-employees/?couponCode=PAPAHR_DEC_636766",
-   "rating": 4.7806625,
-   "students": 3206,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T10:12:23.577236+00:00"
-  },
-  {
-   "id": "6593255",
-   "title": "Cross-Cultural Communication: When Yes Means No, 400 Tools",
-   "description": "Intercultural skills for global teams: feedback, negotiation and decisions across cultures, plus English for HR lessons",
-   "coupon": "PAPAHR_DEC_655329",
-   "link": "https://www.udemy.com/course/mastering-cross-cultural-communication-in-global-teams/?couponCode=PAPAHR_DEC_655329",
-   "rating": 4.685795,
-   "students": 7499,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T10:12:19.786331+00:00"
-  },
-  {
-   "id": "6599125",
-   "title": "Gen Z at Work Course: Digital HR, HRIS, 3900+ Tools",
-   "description": "Manage young employees: Generation Z engagement, Gen Alpha talent, digital workforce, survey kits and feedback scripts",
-   "coupon": "PAPAHR_DEC_457313",
-   "link": "https://www.udemy.com/course/gen-z-hr-mastery-hire-engage-retain-zoomers-generation/?couponCode=PAPAHR_DEC_457313",
-   "rating": 4.6677537,
-   "students": 7984,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T10:12:16.238142+00:00"
-  },
-  {
-   "id": "6620589",
-   "title": "Facilitation for Trainers: Let the Group Work, 310 Tools",
-   "description": "Adults do not learn from being told? Facilitation for trainers: session design, group dynamics, coaching, conflict",
-   "coupon": "PAPAHR_DEC_812486",
-   "link": "https://www.udemy.com/course/hr-bots-ru/?couponCode=PAPAHR_DEC_812486",
-   "rating": 5.0,
-   "students": 3039,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T10:12:12.418465+00:00"
-  },
-  {
-   "id": "7518067",
-   "title": "WordPress with AI: No-Code Business Website, 30+ Tools",
-   "description": "Plan, design and launch your own site: web design basics, AI copywriting, contact forms, plugins, blog SEO, 6 HTML tools",
-   "coupon": "PAPAHR_DEC_012758",
-   "link": "https://www.udemy.com/course/wordpress-with-ai-no-code-business-website-30-tools/?couponCode=PAPAHR_DEC_012758",
-   "rating": null,
-   "students": 0,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-25T09:26:30.231231+00:00"
-  },
-  {
-   "id": "7352341",
-   "title": "Sales Operations Director: Forecast, Quotas, CRM, 200+ Tools",
-   "description": "Run sales ops as one system: capacity planning, territory design, pipeline health, KPI scorecard, QBR, 90-day plan",
-   "coupon": "PAPAHR_DEC_969356",
-   "link": "https://www.udemy.com/course/sales-operations-director-forecast-pipeline-quotas-crm/?couponCode=PAPAHR_DEC_969356",
-   "rating": 4.0,
-   "students": 313,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T09:26:18.846635+00:00"
-  },
-  {
-   "id": "7367733",
-   "title": "Product Owner Course: Backlog, Roadmap, 230+ Tools",
-   "description": "Use 230+ tools for Scrum and Agile delivery with user stories, acceptance criteria and practical prioritization",
-   "coupon": "PAPAHR_DEC_942729",
-   "link": "https://www.udemy.com/course/product-owner-course-backlog-roadmap-230-tools/?couponCode=PAPAHR_DEC_942729",
-   "rating": null,
-   "students": 200,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T09:26:15.074328+00:00"
   }
  ],
- "updated": "2027-01-01T13:39:42.488050+00:00"
+ "updated": "2027-01-01T14:29:38.849812+00:00"
 }
