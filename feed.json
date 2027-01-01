@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "7268367",
+   "title": "AI for Creative Leaders",
+   "description": "Lead AI adoption in your creative team: prompts, ethics, workflow, and metrics",
+   "coupon": "BFCE488891BBEA406AFC",
+   "link": "https://www.udemy.com/course/ai-for-creative-leaders-p/?couponCode=BFCE488891BBEA406AFC",
+   "rating": 2.9999998,
+   "students": 129,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T06:32:07.668944+00:00"
+  },
+  {
+   "id": "7329431",
+   "title": "PKI and Certificates: A Practical, Hands-On Course",
+   "description": "Master X.509, TLS, CAs, revocation and post-quantum PKI — with in-browser labs, OpenSSL walkthroughs and your own CA",
+   "coupon": "4CED8F221EE4732319AD",
+   "link": "https://www.udemy.com/course/pki-and-certificates-a-practical-hands-on-course/?couponCode=4CED8F221EE4732319AD",
+   "rating": 4.5,
+   "students": 128,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T06:32:03.848997+00:00"
+  },
+  {
    "id": "5636428",
    "title": "CSS - The Complete Guide to CSS for Beginners",
    "description": "A Complete CSS Programming Course for Beginners to Advanced. Create Colorful, Interactive and Accessible CSS Websites!",
@@ -3575,31 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-24T12:23:34.544811+00:00"
-  },
-  {
-   "id": "6672613",
-   "title": "Salesforce Admin & Developer Skills from Scratch",
-   "description": "Master Salesforce Admin & Developer skills with Apex, automation, security, integrations and a wide range of core topics",
-   "coupon": "SALESFORCEADMINDEV",
-   "link": "https://www.udemy.com/course/salesforce-admin-training-from-basics-to-advanced-skills/?couponCode=SALESFORCEADMINDEV",
-   "rating": 4.513786,
-   "students": 9180,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-24T12:23:29.724605+00:00"
-  },
-  {
-   "id": "6815115",
-   "title": "AI for Business Analysts",
-   "description": "Craft your Business Analysis deliverables using AI-Driven Strategies with ChatGPT",
-   "coupon": "DECFREE",
-   "link": "https://www.udemy.com/course/ai-for-business-analysts/?couponCode=DECFREE",
-   "rating": 4.279196,
-   "students": 11696,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-24T10:59:45.565319+00:00"
   }
  ],
- "updated": "2027-01-01T05:36:29.915283+00:00"
+ "updated": "2027-01-01T06:32:13.396740+00:00"
 }
