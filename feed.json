@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "7376213",
+   "title": "After Effects for Beginners: Animate Stickers & Expressions",
+   "description": "Learn After Effects by animating 6 fun stickers with keyframes, easy ease and simple expressions, then export looping GI",
+   "coupon": "FREEJAN27AE",
+   "link": "https://www.udemy.com/course/after-effects-for-beginners-animate-stickers-expressions/?couponCode=FREEJAN27AE",
+   "rating": null,
+   "students": 200,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T22:59:56.100373+00:00"
+  },
+  {
+   "id": "7376209",
+   "title": "Logo Design Basics: Moodboard, Typography & Brand Colors",
+   "description": "Design a simple, memorable logo in Illustrator: moodboard, shape psychology, typography and a brand color palette",
+   "coupon": "FREEJAN27LOGO",
+   "link": "https://www.udemy.com/course/logo-design-basics-moodboard-typography-brand-colors/?couponCode=FREEJAN27LOGO",
+   "rating": null,
+   "students": 200,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T22:59:52.499363+00:00"
+  },
+  {
+   "id": "7376207",
+   "title": "Figma Prototyping: Parallax, Reveals & Page Transitions",
+   "description": "Bring website designs to life in Figma with Smart Animate: parallax scrolling, mask reveals, hover and page transitions",
+   "coupon": "FREEJAN27PROTO",
+   "link": "https://www.udemy.com/course/figma-prototyping-parallax-reveals-page-transitions/?couponCode=FREEJAN27PROTO",
+   "rating": null,
+   "students": 200,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T22:59:48.700918+00:00"
+  },
+  {
    "id": "7337401",
    "title": "EU Pay Transparency: Gender Gap, Salary Bands, 40+ Tools",
    "description": "Pay gap reports are due from June 2027. Calculate your gender pay gap, build publishable salary bands, train managers",
@@ -3563,43 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-25T16:30:23.089414+00:00"
-  },
-  {
-   "id": "6664459",
-   "title": "Credit Risk Analysis & AI-Powered Underwriting 2026",
-   "description": "Master AI-Powered Credit Risk Analytics, Corporate Credit Assessment, Underwriting and Financial Risk Decision-Making",
-   "coupon": "FREE_COURSES",
-   "link": "https://www.udemy.com/course/credit-risk-essentials-analytics-ai-underwriting/?couponCode=FREE_COURSES",
-   "rating": 4.465147,
-   "students": 12744,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T16:30:19.045983+00:00"
-  },
-  {
-   "id": "5812670",
-   "title": "Practical IoT Security and Penetration testing for Beginners",
-   "description": "Learn the Basics of IoT security and penetration testing of IoT devices with hands on course",
-   "coupon": "A648890443731C4C35D6",
-   "link": "https://www.udemy.com/course/iot-security-beginners/?couponCode=A648890443731C4C35D6",
-   "rating": 4.315342,
-   "students": 20880,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T15:49:00.658158+00:00"
-  },
-  {
-   "id": "7028709",
-   "title": "AI Literacy for All Employees: ChatGPT, Claude, 7 Tools",
-   "description": "Write clearer drafts: prompt engineering, generative AI, Gemini and Copilot, with an answer checklist and practice plan",
-   "coupon": "PAPAHR_DEC_493445",
-   "link": "https://www.udemy.com/course/critical-thinking-ru/?couponCode=PAPAHR_DEC_493445",
-   "rating": null,
-   "students": 773,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-25T15:10:51.421438+00:00"
   }
  ],
- "updated": "2027-01-01T22:27:36.813363+00:00"
+ "updated": "2027-01-01T22:59:59.131885+00:00"
 }
