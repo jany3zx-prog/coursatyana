@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "7027917",
+   "title": "Data Structures And Algorithms In Practice: Learn by Coding",
+   "description": "Practical Approach To Understanding And Applying Data Structures And Algorithms.",
+   "coupon": "512C0F178574D145834D",
+   "link": "https://www.udemy.com/course/data-structures-and-algorithms-in-practice-learn-by-coding/?couponCode=512C0F178574D145834D",
+   "rating": 4.4803433,
+   "students": 4473,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T04:38:39.494550+00:00"
+  },
+  {
+   "id": "7042937",
+   "title": "Excel Data Analysis for Professionals and Analysts",
+   "description": "From Beginner Formulas To Advanced Data Analysis and Visualization Techniques",
+   "coupon": "FA9D4ED3E331ED2108C3",
+   "link": "https://www.udemy.com/course/excel-data-analysis-for-professionals-and-analysts/?couponCode=FA9D4ED3E331ED2108C3",
+   "rating": 4.428278,
+   "students": 2828,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T04:38:35.021167+00:00"
+  },
+  {
+   "id": "7533765",
+   "title": "Prometheus and Grafana on OpenShift: Hands-On Monitoring",
+   "description": "Resolve a payment incident in a live lab. Write PromQL, build Grafana dashboards, and fix missing metrics.",
+   "coupon": "3BE36597262C840E4B1C",
+   "link": "https://www.udemy.com/course/prometheus-and-grafana-on-openshift-hands-on-monitoring/?couponCode=3BE36597262C840E4B1C",
+   "rating": null,
+   "students": 0,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T04:38:30.772947+00:00"
+  },
+  {
    "id": "754112",
    "title": "Healthy living with \"No Oil\" Recipes - Non Vegetarian",
    "description": "Flavor Without the Fat — Cook Mouthwatering Non-Veg Meals with Zero Oil, Zero Guilt.",
@@ -3563,43 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-24T10:14:34.545840+00:00"
-  },
-  {
-   "id": "6742525",
-   "title": "Interview Mastery: Land the Offer",
-   "description": "Interview preparation with STAR method, CV review, elevator pitch & smart questions",
-   "coupon": "DECFREE",
-   "link": "https://www.udemy.com/course/interview-mastery-land-the-offer/?couponCode=DECFREE",
-   "rating": 4.332063,
-   "students": 8818,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T10:14:30.518788+00:00"
-  },
-  {
-   "id": "6629477",
-   "title": "AI for Product Management & Innovation",
-   "description": "AI for Product Management: Master GENAI tools for Dynamic Product Management and  Innovation",
-   "coupon": "DECFREE",
-   "link": "https://www.udemy.com/course/ai-for-product-management-innovation/?couponCode=DECFREE",
-   "rating": 4.2534323,
-   "students": 17618,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T10:14:25.858264+00:00"
-  },
-  {
-   "id": "6477577",
-   "title": "ChatGPT for Product Owners",
-   "description": "Deliver Backlogs, Product Strategy, and Agile Outcomes Faster Using AI and ChatGPT",
-   "coupon": "DECFREE",
-   "link": "https://www.udemy.com/course/chatgpt-for-product-managers/?couponCode=DECFREE",
-   "rating": 4.6247187,
-   "students": 9572,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-24T10:14:21.903110+00:00"
   }
  ],
- "updated": "2027-01-01T01:52:09.476735+00:00"
+ "updated": "2027-01-01T04:38:53.705549+00:00"
 }
