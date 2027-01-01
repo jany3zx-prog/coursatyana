@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "6255563",
+   "title": "Scrum Master Certification Prep",
+   "description": "Scrum Master Certification Prep Course. Pass the Scrum Master Exam! NEW Scrum Guide!",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/scrum-master-certification-exam-prep/?couponCode=JANFREE",
+   "rating": 4.6320806,
+   "students": 14553,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T18:00:11.193277+00:00"
+  },
+  {
    "id": "2956460",
    "title": "Mac Terminal from Scratch: Command Line for Beginners",
    "description": "Use the macOS Terminal with confidence: files, find, grep, pipes, permissions, sudo, processes, sed, awk and aliases",
@@ -3587,19 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-25T11:28:33.813612+00:00"
-  },
-  {
-   "id": "2835516",
-   "title": "Complete TikTok Marketing Course for Business TikTok Habits",
-   "description": "Learn Daily TikTok Marketing Habits to Promote Your Business or Passion - You Can Master TikTok Marketing",
-   "coupon": "23EFA13D08E56BFBCFEA",
-   "link": "https://www.udemy.com/course/complete-tiktok-marketing-course-for-business-tiktok-habits/?couponCode=23EFA13D08E56BFBCFEA",
-   "rating": 4.1346416,
-   "students": 39406,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T11:28:29.802931+00:00"
   }
  ],
- "updated": "2027-01-01T16:51:29.753894+00:00"
+ "updated": "2027-01-01T18:00:14.211273+00:00"
 }
