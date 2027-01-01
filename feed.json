@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "5636428",
+   "title": "CSS - The Complete Guide to CSS for Beginners",
+   "description": "A Complete CSS Programming Course for Beginners to Advanced. Create Colorful, Interactive and Accessible CSS Websites!",
+   "coupon": "6CED83ACDD44BFECA808",
+   "link": "https://www.udemy.com/course/css-the-complete-guide-to-css-zero-to-hero/?couponCode=6CED83ACDD44BFECA808",
+   "rating": 4.342165,
+   "students": 29869,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T05:36:21.908837+00:00"
+  },
+  {
+   "id": "5663766",
+   "title": "Python Programming: Python Bootcamp For Beginners",
+   "description": "Learn the Python Basics then Build Inspiring Python Projects. The Easiest Way to Learn Python in Depth.",
+   "coupon": "B0B2F758088B327F4B27",
+   "link": "https://www.udemy.com/course/python-programming-python-bootcamp-for-beginners/?couponCode=B0B2F758088B327F4B27",
+   "rating": 4.3919826,
+   "students": 48634,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-01T05:36:17.706102+00:00"
+  },
+  {
    "id": "7027917",
    "title": "Data Structures And Algorithms In Practice: Learn by Coding",
    "description": "Practical Approach To Understanding And Applying Data Structures And Algorithms.",
@@ -3575,31 +3599,7 @@
    "hours": null,
    "category": "ai",
    "added": "2026-12-24T10:59:45.565319+00:00"
-  },
-  {
-   "id": "178650",
-   "title": "Customer Service Training: Create Loyal Customers for Life",
-   "description": "Customer Care | Listening | Great Customer Service | Concern for Others | Company Culture | Engaging People | Responding",
-   "coupon": "FREE_COURSES",
-   "link": "https://www.udemy.com/course/customer-service-fundamentals/?couponCode=FREE_COURSES",
-   "rating": 4.2562447,
-   "students": 28224,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T10:59:39.897738+00:00"
-  },
-  {
-   "id": "6742531",
-   "title": "Interview & CV Mastery: From CV to Job Offer",
-   "description": "Interview preparation & CV writing—ATS-ready resume, STAR answers, elevator pitch, smart questions",
-   "coupon": "DECFREE",
-   "link": "https://www.udemy.com/course/interview-cv-mastery-from-cv-to-job-offer/?couponCode=DECFREE",
-   "rating": 4.557414,
-   "students": 11454,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T10:14:34.545840+00:00"
   }
  ],
- "updated": "2027-01-01T04:38:53.705549+00:00"
+ "updated": "2027-01-01T05:36:29.915283+00:00"
 }
