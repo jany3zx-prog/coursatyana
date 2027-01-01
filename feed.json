@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6669423",
+   "title": "Postgraduate Diploma in Supply Chain Engineering Management",
+   "description": "Master Advanced Supply Chain Design, Logistics Engineering, Process Optimization, Analytics and Technology Integration",
+   "coupon": "D0B40C281F937CA2D26D",
+   "link": "https://www.udemy.com/course/pgdinscem/?couponCode=D0B40C281F937CA2D26D",
+   "rating": 4.3730416,
+   "students": 3605,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T13:39:39.046017+00:00"
+  },
+  {
+   "id": "6716205",
+   "title": "Professional Diploma in Office Management (PDOM)",
+   "description": "Master Modern Office Administration, Communication, HR, IT and Workflow Systems for Efficient Business Operations",
+   "coupon": "2BA2226425F3B205B273",
+   "link": "https://www.udemy.com/course/diploma-in-office-management/?couponCode=2BA2226425F3B205B273",
+   "rating": 4.0551963,
+   "students": 3152,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T13:39:35.015555+00:00"
+  },
+  {
    "id": "363396",
    "title": "Public Speaking: Give a Great Retirement Speech!",
    "description": "Public Speaking: Why not make your last business speech your best one ever?",
@@ -3575,31 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-25T09:26:15.074328+00:00"
-  },
-  {
-   "id": "7407683",
-   "title": "Compliance in Financial Services: A Guide for Management",
-   "description": "Regulatory compliance in financial services: compliance risk assessment, monitoring, board reporting and inspections",
-   "coupon": "COMP-DEC-A",
-   "link": "https://www.udemy.com/course/compliance-in-financial-services-a-guide-for-management/?couponCode=COMP-DEC-A",
-   "rating": 5.0,
-   "students": 118,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T08:32:11.442395+00:00"
-  },
-  {
-   "id": "7515365",
-   "title": "Practical Cathodic Protection for Pipelines and Tanks",
-   "description": "Take pipe-to-soil readings you can trust, judge each test post, and trace rectifier faults, with worked numbers",
-   "coupon": "CP-OPEN-10",
-   "link": "https://www.udemy.com/course/practical-cathodic-protection-for-pipelines-and-tanks/?couponCode=CP-OPEN-10",
-   "rating": null,
-   "students": 0,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T08:32:05.962998+00:00"
   }
  ],
- "updated": "2027-01-01T11:50:57.667423+00:00"
+ "updated": "2027-01-01T13:39:42.488050+00:00"
 }
