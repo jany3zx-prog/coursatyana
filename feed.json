@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "7021919",
+   "title": "CV for Developers using ChatGPT: Land Your Next Tech Job",
+   "description": "Use ChatGPT to build an ATS-proof resume, write killer cover letters, and get past recruiters — fast.",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/cv-for-developers-using-chatgpt/?couponCode=JANFREE",
+   "rating": 5.0,
+   "students": 1207,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-01T21:57:43.466565+00:00"
+  },
+  {
+   "id": "7131529",
+   "title": "AI for Product Managers",
+   "description": "Craft Your Product Management Deliverables Using AI-Driven Strategies & Tools Like ChatGPT",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/ai-for-product-managers-z/?couponCode=JANFREE",
+   "rating": 4.28847,
+   "students": 1166,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-01T21:57:39.909886+00:00"
+  },
+  {
    "id": "6081469",
    "title": "Scrum Master Course",
    "description": "Scrum Master Course by Agile Enterprise Coach, London",
@@ -3575,31 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-25T12:56:05.885925+00:00"
-  },
-  {
-   "id": "6729957",
-   "title": "Practical AI for Finance: Reports That Reconcile, 100+ Tools",
-   "description": "AI explains the numbers confidently, but do they add up? AI for finance teams: reporting, variance, forecasts",
-   "coupon": "PAPAHR_DEC_994819",
-   "link": "https://www.udemy.com/course/financial-literacy-for-business-efficiency-driven-strategy/?couponCode=PAPAHR_DEC_994819",
-   "rating": 4.9396744,
-   "students": 3334,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T12:56:01.608405+00:00"
-  },
-  {
-   "id": "6616381",
-   "title": "Quantum Computing for Decision Makers: Executive Essentials",
-   "description": "What Every Business Leader Needs to Know About Quantum Computing",
-   "coupon": "DECFREE01",
-   "link": "https://www.udemy.com/course/quantum-computing-for-decision-makers-executive-essentials/?couponCode=DECFREE01",
-   "rating": 4.5237575,
-   "students": 14583,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T12:03:33.872127+00:00"
   }
  ],
- "updated": "2027-01-01T21:19:11.240550+00:00"
+ "updated": "2027-01-01T21:57:47.374807+00:00"
 }
