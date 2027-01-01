@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "id": "6859743",
+   "title": "Digital Marketing Foundations for Beginners",
+   "description": "Build Strong Skills in SEO, SEM, Social Media, and Content Strategy",
+   "coupon": "02D504C02F71139D8C19",
+   "link": "https://www.udemy.com/course/digital-marketing-foundations-for-beginners/?couponCode=02D504C02F71139D8C19",
+   "rating": 4.3465858,
+   "students": 6861,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T09:31:10.879960+00:00"
+  },
+  {
+   "id": "6753179",
+   "title": "Google Analytics 4 Fundamentals",
+   "description": "Master GA4 Setup, Tracking, and Reporting to Understand Your Website and App Performance",
+   "coupon": "30840FFACE870ABC30B3",
+   "link": "https://www.udemy.com/course/google-analytics-4-fundamentals/?couponCode=30840FFACE870ABC30B3",
+   "rating": 4.520237,
+   "students": 8546,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T09:31:07.251972+00:00"
+  },
+  {
+   "id": "6729963",
+   "title": "Marketing Analytics for Beginners",
+   "description": "Learn how to track KPIs, set up Google Analytics, build dashboards, and measure campaign performance with confidence.",
+   "coupon": "357D1A5E8DEC10E691A3",
+   "link": "https://www.udemy.com/course/marketing-analytics-for-beginners/?couponCode=357D1A5E8DEC10E691A3",
+   "rating": 4.0432687,
+   "students": 9160,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T09:31:03.506281+00:00"
+  },
+  {
+   "id": "6621499",
+   "title": "Mental Health at Work: Notice Before Resignation, 240+ Tools",
+   "description": "Found out from the resignation letter? Mental health at work: noticing, one-to-ones, surveys, engagement, wellbeing",
+   "coupon": "PAPAHR_JAN_492486",
+   "link": "https://www.udemy.com/course/eq-for-leaders-ru/?couponCode=PAPAHR_JAN_492486",
+   "rating": null,
+   "students": 3130,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T09:30:59.260779+00:00"
+  },
+  {
+   "id": "6618375",
+   "title": "Corporate Train the Trainer Course: Facilitator, 380+ Tools",
+   "description": "Deliver corporate training: trainer certification, adult learning, training facilitation, scripts and exercises",
+   "coupon": "PAPAHR_JAN_980842",
+   "link": "https://www.udemy.com/course/train-the-trainer-master-corporate-learning-facilitation/?couponCode=PAPAHR_JAN_980842",
+   "rating": 4.333783,
+   "students": 8706,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T09:30:55.571387+00:00"
+  },
+  {
+   "id": "6616425",
+   "title": "English Grammar for Business Writing with AI, 50+ Tools",
+   "description": "Fix your ESL errors in emails and reports: verb tenses, articles, prepositions, commas, ChatGPT prompts and 10 trainers",
+   "coupon": "PAPAHR_JAN_435311",
+   "link": "https://www.udemy.com/course/hiring-software-developers/?couponCode=PAPAHR_JAN_435311",
+   "rating": 5.0,
+   "students": 3184,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-01T09:30:51.928541+00:00"
+  },
+  {
+   "id": "6541231",
+   "title": "Remote Work, Hybrid Team Management: Leadership, 270+ Tools",
+   "description": "Lead distributed teams: remote 1:1 meetings, feedback, OKR, virtual hiring and onboarding, collaboration apps, wellbeing",
+   "coupon": "PAPAHR_JAN_857414",
+   "link": "https://www.udemy.com/course/hybrid-work-environments-manage-remote-hybrid-teams/?couponCode=PAPAHR_JAN_857414",
+   "rating": 4.882891,
+   "students": 10667,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T09:30:48.216911+00:00"
+  },
+  {
+   "id": "6338105",
+   "title": "People Management Course: Team Manager Leadership 350+ Tools",
+   "description": "Build team management skills for new leaders: coaching, delegation, motivation, talent development, 1-on-1 scripts",
+   "coupon": "PAPAHR_JAN_804788",
+   "link": "https://www.udemy.com/course/become-better-people-manager-with-these-50-tools/?couponCode=PAPAHR_JAN_804788",
+   "rating": 4.455754,
+   "students": 14340,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T09:30:42.086529+00:00"
+  },
+  {
    "id": "6895159",
    "title": "Fuzz Faster U Fool — The Practical FFUF Course",
    "description": "Learn FFUF for web fuzzing, directory discovery, login attacks, parameter fuzzing, and virtual host enumeration",
@@ -3503,103 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-24T17:23:10.219866+00:00"
-  },
-  {
-   "id": "180360",
-   "title": "Equity Swaps: A Complete Guide for Finance Professionals",
-   "description": "Understand equity swap contracts, pricing, clearinghouse mechanics, and variance swap structures from basics to advanced",
-   "coupon": "FREE_COURSES",
-   "link": "https://www.udemy.com/course/equity-swaps/?couponCode=FREE_COURSES",
-   "rating": 4.462059,
-   "students": 6133,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T15:56:20.541323+00:00"
-  },
-  {
-   "id": "6291287",
-   "title": "Emotional Intelligence in Leadership",
-   "description": "Master the Art of Leading and Adapting to various situations",
-   "coupon": "08THDEC",
-   "link": "https://www.udemy.com/course/emotional-intelligence-in-leadership-y/?couponCode=08THDEC",
-   "rating": 4.4628196,
-   "students": 27638,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T15:56:16.879879+00:00"
-  },
-  {
-   "id": "6749677",
-   "title": "The Professional’s Guide to Credit Portfolio Management",
-   "description": "Learn credit analysis, bond pricing, CDS, Basel III compliance, and credit portfolio strategies with real-world insights",
-   "coupon": "FREE_COURSES",
-   "link": "https://www.udemy.com/course/credit-portfolio-strategy-and-regulatory-compliance/?couponCode=FREE_COURSES",
-   "rating": 4.82607,
-   "students": 3290,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T15:13:19.762057+00:00"
-  },
-  {
-   "id": "180384",
-   "title": "The Complete Yield Curve & Bond Markets Course 2026",
-   "description": "Learn fixed income valuation, duration, spot/forward rates, and total return modeling used in global financial markets.",
-   "coupon": "FREE_COURSES",
-   "link": "https://www.udemy.com/course/yield-curve-dynamics/?couponCode=FREE_COURSES",
-   "rating": 4.6927643,
-   "students": 6996,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T15:13:16.127851+00:00"
-  },
-  {
-   "id": "178776",
-   "title": "Bond Markets & Fixed Income Securities Mastery 2026",
-   "description": "Master bond valuation, convertibles, MBS, ABS & CDOs : Learn to trade, and analyze fixed income markets like a pro.",
-   "coupon": "FREE_COURSES",
-   "link": "https://www.udemy.com/course/fixed-income-securities/?couponCode=FREE_COURSES",
-   "rating": 4.578694,
-   "students": 16755,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T15:13:12.572397+00:00"
-  },
-  {
-   "id": "7404549",
-   "title": "FCCM Exam Traps: 50 FIDIC Questions Explained on Video",
-   "description": "Video walkthroughs of 50 FCCM-style FIDIC scenarios: spot the trap, apply IRAC, check the quoted Red Book 2017 clause",
-   "coupon": "PMCFREE-FCCMTR-DEC26",
-   "link": "https://www.udemy.com/course/fccm-exam-traps-50-fidic-questions-explained-on-video/?couponCode=PMCFREE-FCCMTR-DEC26",
-   "rating": 4.7689147,
-   "students": 247,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T14:20:54.910562+00:00"
-  },
-  {
-   "id": "7318427",
-   "title": "FCCM Exam Prep: FIDIC Certified Contract Manager Strategy",
-   "description": "90-minute FCCM strategy: pick the right FIDIC Book and edition, beat close distractors and plan your final study",
-   "coupon": "PMCFREE-FCCMST-DEC26",
-   "link": "https://www.udemy.com/course/fccm-exam-strategy-masterclass-fidic-contract-management/?couponCode=PMCFREE-FCCMST-DEC26",
-   "rating": 4.3277,
-   "students": 356,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T14:20:51.259168+00:00"
-  },
-  {
-   "id": "6847069",
-   "title": "Flutter Masterclass: Build Android and iOS Apps from Scratch",
-   "description": "Learn Flutter in 2025: Master Widgets, UI Design, Navigation & Create Professional Mobile Applications",
-   "coupon": "0788869D8D10963FFA77",
-   "link": "https://www.udemy.com/course/flutter-masterclass-build-android-and-ios-apps-from-scratch/?couponCode=0788869D8D10963FFA77",
-   "rating": 4.670353,
-   "students": 2416,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T12:23:41.417183+00:00"
   }
  ],
- "updated": "2027-01-01T08:41:06.239186+00:00"
+ "updated": "2027-01-01T09:31:13.908991+00:00"
 }
