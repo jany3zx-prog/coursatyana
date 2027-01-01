@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "363396",
+   "title": "Public Speaking: Give a Great Retirement Speech!",
+   "description": "Public Speaking: Why not make your last business speech your best one ever?",
+   "coupon": "2A94171A6D71F42C7696",
+   "link": "https://www.udemy.com/course/how-to-give-a-retirement-speech/?couponCode=2A94171A6D71F42C7696",
+   "rating": 4.208239,
+   "students": 24206,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T11:50:54.648281+00:00"
+  },
+  {
+   "id": "363378",
+   "title": "Journalism: Conduct Great Media Interviews",
+   "description": "Journalism: You can conduct skillful video or audio interviews with experts, news makers or even colleagues",
+   "coupon": "4CF8826C5BECA70D07DE",
+   "link": "https://www.udemy.com/course/how-to-conduct-interviews/?couponCode=4CF8826C5BECA70D07DE",
+   "rating": 4.288319,
+   "students": 27034,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T11:50:50.889391+00:00"
+  },
+  {
+   "id": "351142",
+   "title": "Personal Communication-Introduce Yourself With Confidence",
+   "description": "You can appear confident and memorable when introducing yourself in business and networking events",
+   "coupon": "9D0E8B340AD9A9A501C6",
+   "link": "https://www.udemy.com/course/how-to-introduce-yourself/?couponCode=9D0E8B340AD9A9A501C6",
+   "rating": 4.3472185,
+   "students": 50871,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T11:50:47.091959+00:00"
+  },
+  {
+   "id": "5823052",
+   "title": "Proxmox VE Quick Start: Install, Cluster and Run VMs",
+   "description": "Install Proxmox VE in a nested Hyper-V lab, build a cluster, and create VMs, templates, clones and snapshots in one hour",
+   "coupon": "6A618F8ED42B1E3DE41E",
+   "link": "https://www.udemy.com/course/proxmox-ve-installing-and-configuring-from-scratch/?couponCode=6A618F8ED42B1E3DE41E",
+   "rating": 4.148089,
+   "students": 1447,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T11:50:43.112942+00:00"
+  },
+  {
    "id": "6171551",
    "title": "Linux Mastery: LPIC-1 (101-500 and 102-500) Ultimate Prep",
    "description": "Prepare for LPIC-1 101-500 and 102-500: Linux commands, Vim, users, storage, networking, logs, scripting and practice",
@@ -3551,55 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-25T08:32:05.962998+00:00"
-  },
-  {
-   "id": "7318659",
-   "title": "Claude for Project Management: Cowork, Excel & Reporting",
-   "description": "Get a day a week back: evidence-first status reports, Cowork automation, Claude for Excel and Outlook.",
-   "coupon": "EC35FCC2098A3F61F794",
-   "link": "https://www.udemy.com/course/claude-for-project-management-cowork-excel-reporting/?couponCode=EC35FCC2098A3F61F794",
-   "rating": 3.0,
-   "students": 106,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-25T07:38:50.387529+00:00"
-  },
-  {
-   "id": "4715406",
-   "title": "Jumpstart your Project Management career",
-   "description": "FROM Accidental Project Manager TO Excellent Project Manager",
-   "coupon": "CHRISTMASDAY",
-   "link": "https://www.udemy.com/course/jumpstart-your-project-management-career/?couponCode=CHRISTMASDAY",
-   "rating": 4.347075,
-   "students": 28963,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T06:16:03.032764+00:00"
-  },
-  {
-   "id": "5194730",
-   "title": "How to Add Value in the Project Management Role",
-   "description": "Unfollow some \"Roles\" and Follow some \"Rules\"",
-   "coupon": "CHRISTMASDAY",
-   "link": "https://www.udemy.com/course/how-to-add-value-in-the-project-management-role/?couponCode=CHRISTMASDAY",
-   "rating": 4.166921,
-   "students": 17173,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T06:15:59.132023+00:00"
-  },
-  {
-   "id": "6132275",
-   "title": "The 3C’s to Become an AI-Ready Project Manager",
-   "description": "Get more Clarity, Confidence, and Conviction to be AI-Ready PM",
-   "coupon": "CHRISTMASDAY",
-   "link": "https://www.udemy.com/course/the-3cs-to-become-an-ai-ready-project-manager/?couponCode=CHRISTMASDAY",
-   "rating": 4.0096917,
-   "students": 6651,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T06:15:54.203247+00:00"
   }
  ],
- "updated": "2027-01-01T11:12:54.064408+00:00"
+ "updated": "2027-01-01T11:50:57.667423+00:00"
 }
