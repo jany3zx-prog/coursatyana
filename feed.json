@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "7337401",
+   "title": "EU Pay Transparency: Gender Gap, Salary Bands, 40+ Tools",
+   "description": "Pay gap reports are due from June 2027. Calculate your gender pay gap, build publishable salary bands, train managers",
+   "coupon": "PAPAHR_JAN_970409",
+   "link": "https://www.udemy.com/course/pay-transparency-pay-equity-eu-directive-compliance-en/?couponCode=PAPAHR_JAN_970409",
+   "rating": null,
+   "students": 452,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T22:27:33.781921+00:00"
+  },
+  {
+   "id": "6638761",
+   "title": "Workplace Grievances and Misconduct: Act Early, 290+ Tools",
+   "description": "By the time it is formal, the options are gone? Grievance handling, workplace investigations, misconduct, PIP",
+   "coupon": "PAPAHR_JAN_026244",
+   "link": "https://www.udemy.com/course/modern-recruiter-ua/?couponCode=PAPAHR_JAN_026244",
+   "rating": 4.4661045,
+   "students": 2437,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T22:27:29.227232+00:00"
+  },
+  {
+   "id": "6609831",
+   "title": "Workplace Productivity: Time Management, Focus, 230+ Tools",
+   "description": "Busy all week, nothing to show by Friday? Time management, focus, personal productivity, remote work, delegation",
+   "coupon": "PAPAHR_JAN_830441",
+   "link": "https://www.udemy.com/course/gtd-online-course/?couponCode=PAPAHR_JAN_830441",
+   "rating": 5.0,
+   "students": 3404,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T22:27:24.795784+00:00"
+  },
+  {
+   "id": "6620281",
+   "title": "Agile Project Management: Decisions, Not Rituals, 510 Tools",
+   "description": "Stand-ups, sprints and boards, but decisions still stall? Agile project management: Scrum, Kanban, backlog, OKR",
+   "coupon": "PAPAHR_JAN_367118",
+   "link": "https://www.udemy.com/course/the-big-recruitment-cert-course/?couponCode=PAPAHR_JAN_367118",
+   "rating": 4.749022,
+   "students": 3320,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T22:27:20.361325+00:00"
+  },
+  {
    "id": "7021919",
    "title": "CV for Developers using ChatGPT: Land Your Next Tech Job",
    "description": "Use ChatGPT to build an ATS-proof resume, write killer cover letters, and get past recruiters — fast.",
@@ -3551,55 +3599,7 @@
    "hours": null,
    "category": "ai",
    "added": "2026-12-25T15:10:51.421438+00:00"
-  },
-  {
-   "id": "6647373",
-   "title": "Coaching Course: ICF Core Competencies, GROW, 260+ Tools",
-   "description": "Coach employees and clients: GROW model, powerful questions, feedback, 1:1 meetings, emotional intelligence, mentoring",
-   "coupon": "PAPAHR_DEC_799187",
-   "link": "https://www.udemy.com/course/coaching-skills-for-hr-google-approach-icf-ecf-model/?couponCode=PAPAHR_DEC_799187",
-   "rating": 4.062952,
-   "students": 5320,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T14:30:08.151774+00:00"
-  },
-  {
-   "id": "6633889",
-   "title": "Multigenerational Management: Gen Z to Boomers, 340+ Tools",
-   "description": "Thirty-five years between the oldest and youngest? Gen Z, Alpha, Millennials and Boomers in one team, one system",
-   "coupon": "PAPAHR_DEC_094219",
-   "link": "https://www.udemy.com/course/zoomers-ru/?couponCode=PAPAHR_DEC_094219",
-   "rating": 4.155581,
-   "students": 3026,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T14:30:03.917349+00:00"
-  },
-  {
-   "id": "5415040",
-   "title": "PHP Laravel: Build Real Estate Management System",
-   "description": "Build Real Estate Property Listing Project with Laravel 10 MySQL and Bootstrap and Build up your Web Development Skills",
-   "coupon": "LARAREALESTATE76",
-   "link": "https://www.udemy.com/course/php-laravel-2023-build-real-estate-management-system/?couponCode=LARAREALESTATE76",
-   "rating": 4.2049036,
-   "students": 27034,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T13:43:53.285819+00:00"
-  },
-  {
-   "id": "7243101",
-   "title": "Business Continuity: Risk, Succession, Recovery, 390+ Tools",
-   "description": "Build a business continuity plan with ready tools: risk register, ISO 31000, succession planning, crisis management",
-   "coupon": "PAPAHR_DEC_064549",
-   "link": "https://www.udemy.com/course/coo-ua-s/?couponCode=PAPAHR_DEC_064549",
-   "rating": null,
-   "students": 397,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T12:56:05.885925+00:00"
   }
  ],
- "updated": "2027-01-01T21:57:47.374807+00:00"
+ "updated": "2027-01-01T22:27:36.813363+00:00"
 }
