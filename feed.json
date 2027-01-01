@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "6081469",
+   "title": "Scrum Master Course",
+   "description": "Scrum Master Course by Agile Enterprise Coach, London",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/scrum-master-course/?couponCode=JANFREE",
+   "rating": 4.6315494,
+   "students": 25347,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T21:19:08.219990+00:00"
+  },
+  {
+   "id": "7477593",
+   "title": "Business Analyst Certification",
+   "description": "Business Analyst Certification by Agile Enterprise Coach: video course with BA toolkit, quizzes and practice test",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/business-analyst-certification-b/?couponCode=JANFREE",
+   "rating": 5.0,
+   "students": 255,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T21:19:04.768400+00:00"
+  },
+  {
+   "id": "5724176",
+   "title": "Master Scrum Basics",
+   "description": "Unlock the Path to Scrum Excellence",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/master-scrum-basics/?couponCode=JANFREE",
+   "rating": 4.6798763,
+   "students": 29264,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T21:19:01.250544+00:00"
+  },
+  {
+   "id": "6970705",
+   "title": "Build Product Management deliverable portfolio using ChatGPT",
+   "description": "Craft your draft Portfolio Product Management in less than a month using AI-Driven Strategies with ChatGPT",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/build-product-management-deliverable-portfolio-using-chatgpt-oe/?couponCode=JANFREE",
+   "rating": null,
+   "students": 231,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-01T21:18:52.814972+00:00"
+  },
+  {
    "id": "6817911",
    "title": "Interview & Resume Mastery: From Resume to Job Offer",
    "description": "Interview preparation & Resume writing—ATS-ready resume, STAR answers, elevator pitch, smart questions",
@@ -3551,55 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-25T12:03:33.872127+00:00"
-  },
-  {
-   "id": "6839495",
-   "title": "School of AI Certified Solutions Architect (Associate)",
-   "description": "Master AWS cloud design, high availability, and secure architectures to become a certified Solutions Architect",
-   "coupon": "DECFREE02",
-   "link": "https://www.udemy.com/course/school-of-ai-certified-solutions-architect-associate/?couponCode=DECFREE02",
-   "rating": 4.605795,
-   "students": 10049,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T11:28:52.741743+00:00"
-  },
-  {
-   "id": "6896605",
-   "title": "Senior Executive Program: AI, Robotics, and Systems",
-   "description": "Lead the future of intelligent enterprises through mastery of AI, robotics, and complex system innovation",
-   "coupon": "DECFREE01",
-   "link": "https://www.udemy.com/course/senior-executive-program-ai-robotics-and-systems/?couponCode=DECFREE01",
-   "rating": 4.284828,
-   "students": 8503,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T11:28:49.031605+00:00"
-  },
-  {
-   "id": "6751609",
-   "title": "Creativity Masterclass: Create Great Ideas for Anything",
-   "description": "Learn powerful techniques to generate ideas for Apps, Business, Stories & more + AI Idea eBook for life-changing ideas",
-   "coupon": "IDEAS100-DEC2026",
-   "link": "https://www.udemy.com/course/creativity-masterclass-generate-great-ideas-for-anything/?couponCode=IDEAS100-DEC2026",
-   "rating": 4.7888293,
-   "students": 2500,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T11:28:41.265978+00:00"
-  },
-  {
-   "id": "2970530",
-   "title": "Home Workout Habits in 10 Min - Fitness for Busy-Lazy People",
-   "description": "You Can Improve Fitness, Muscle Building, Fat Loss and Weight Loss by Doing a Simple and Short  Home Workout Daily",
-   "coupon": "7834311607ABC8F5482B",
-   "link": "https://www.udemy.com/course/home-workout-habits-10-minutes-or-less-for-busy-lazy-people/?couponCode=7834311607ABC8F5482B",
-   "rating": 4.362837,
-   "students": 40628,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T11:28:37.432326+00:00"
   }
  ],
- "updated": "2027-01-01T18:39:04.292843+00:00"
+ "updated": "2027-01-01T21:19:11.240550+00:00"
 }
