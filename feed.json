@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "2956460",
+   "title": "Mac Terminal from Scratch: Command Line for Beginners",
+   "description": "Use the macOS Terminal with confidence: files, find, grep, pipes, permissions, sudo, processes, sed, awk and aliases",
+   "coupon": "DD3438A900B1D9F27FC6",
+   "link": "https://www.udemy.com/course/mac-terminal-from-scratch-command-line-for-beginners/?couponCode=DD3438A900B1D9F27FC6",
+   "rating": 4.4129047,
+   "students": 3456,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T16:51:24.688924+00:00"
+  },
+  {
+   "id": "6096223",
+   "title": "Product Owner Certification",
+   "description": "Product Owner Certification by Agile Enterprise Coach and for preparation of Scrum exams by other institutes",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/product-owner-certification-agileenterprisecoach/?couponCode=JANFREE",
+   "rating": 4.897693,
+   "students": 17183,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T16:51:20.615021+00:00"
+  },
+  {
+   "id": "5724784",
+   "title": "ChatGPT for Business Analysts",
+   "description": "Craft your Business Analysis deliverables using AI-Driven Strategies with ChatGPT",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/build-product-management-deliverable-portfolio-using-chatgpt/?couponCode=JANFREE",
+   "rating": 4.5602503,
+   "students": 42539,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-01T16:51:16.525683+00:00"
+  },
+  {
+   "id": "5916184",
+   "title": "ChatGPT and Generative AI in Business, Management, Marketing",
+   "description": "ChatGPT and Generative AI in Business, Management, Marketing by MTF Institute",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/chatgpt-and-generative-ai-in-business-management-marketing/?couponCode=JANFREE",
+   "rating": 4.3963504,
+   "students": 43111,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-01T16:51:12.320754+00:00"
+  },
+  {
+   "id": "5916100",
+   "title": "Professional Certificate in Agile and SCRUM",
+   "description": "Professional Certificate in Agile and SCRUM by MTF Institute",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/professional-certificate-in-agile-and-scrum/?couponCode=JANFREE",
+   "rating": 4.418412,
+   "students": 40499,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T16:51:08.301317+00:00"
+  },
+  {
    "id": "7338345",
    "title": "Chief Compliance Officer: A Program That Holds Up, 90 Tools",
    "description": "Policies in place and still caught out? Compliance risk assessment, due diligence, investigations, board reporting",
@@ -3539,67 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-25T11:28:29.802931+00:00"
-  },
-  {
-   "id": "363942",
-   "title": "Public Speaking for College Students: Become a Great Speaker",
-   "description": "Public speaking may be the single most important skill for long-term success and you are unlikely to learn it in college",
-   "coupon": "E6DC79D854E3A11E1212",
-   "link": "https://www.udemy.com/course/public-speaking-for-college-students/?couponCode=E6DC79D854E3A11E1212",
-   "rating": 4.3770413,
-   "students": 54580,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T11:28:26.136158+00:00"
-  },
-  {
-   "id": "7313609",
-   "title": "Claude Certified Developer Foundations: Build & Pass CCDV-F",
-   "description": "Build Claude applications that hold up in production — and prepare for the CCDV-F exam. Independent, unofficial.",
-   "coupon": "02F4837419A0C181BBB7",
-   "link": "https://www.udemy.com/course/claude-certified-developer-foundations-build-pass-ccdv-f/?couponCode=02F4837419A0C181BBB7",
-   "rating": 3.86166,
-   "students": 112,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T10:52:27.421931+00:00"
-  },
-  {
-   "id": "7419357",
-   "title": "Non-Human Identity Security: Secrets, Tokens and AI Agents",
-   "description": "Find, scope, rotate and revoke the keys, tokens and service accounts behind AI agents, with free labs on your laptop",
-   "coupon": "0925AF8A8E369345E675",
-   "link": "https://www.udemy.com/course/non-human-identity-security-secrets-tokens-and-ai-agents/?couponCode=0925AF8A8E369345E675",
-   "rating": 5.0,
-   "students": 113,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T10:52:23.757299+00:00"
-  },
-  {
-   "id": "7112639",
-   "title": "CGEIT Crash Course: Enterprise IT Governance with AI Tools",
-   "description": "Fast-track CGEIT exam prep: governance frameworks, IT resources, benefits realization & risk optimization with AI",
-   "coupon": "E9611A9F77A17EE1AF03",
-   "link": "https://www.udemy.com/course/cgeit-crash-course-enterprise-it-governance-with-ai-tools-j/?couponCode=E9611A9F77A17EE1AF03",
-   "rating": null,
-   "students": 114,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T10:52:20.104025+00:00"
-  },
-  {
-   "id": "6630021",
-   "title": "AI-Ready Manager: Decide How Your Team Uses AI, 450+ Tools",
-   "description": "Your team already uses AI, each in their own way? AI for managers: prompts, context, agents, Claude, rollout",
-   "coupon": "PAPAHR_DEC_886557",
-   "link": "https://www.udemy.com/course/chatgpt-for-hr/?couponCode=PAPAHR_DEC_886557",
-   "rating": 4.106383,
-   "students": 3124,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T10:12:31.231173+00:00"
   }
  ],
- "updated": "2027-01-01T15:18:19.283407+00:00"
+ "updated": "2027-01-01T16:51:29.753894+00:00"
 }
