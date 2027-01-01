@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "6817911",
+   "title": "Interview & Resume Mastery: From Resume to Job Offer",
+   "description": "Interview preparation & Resume writing—ATS-ready resume, STAR answers, elevator pitch, smart questions",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/interview-resume-mastery-from-resume-to-job-offer/?couponCode=JANFREE",
+   "rating": 4.4540267,
+   "students": 9999,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T18:39:01.262230+00:00"
+  },
+  {
    "id": "6255563",
    "title": "Scrum Master Certification Prep",
    "description": "Scrum Master Certification Prep Course. Pass the Scrum Master Exam! NEW Scrum Guide!",
@@ -3587,19 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-25T11:28:37.432326+00:00"
-  },
-  {
-   "id": "2966802",
-   "title": "Public Speaking for Parents - Teach Your Kids to Present 1Hr",
-   "description": "You can help your child become an excellent speaker and build confidence for Every communications opportunity in Life!",
-   "coupon": "DD264028BE8D97B857A1",
-   "link": "https://www.udemy.com/course/public-speaking-for-parents-teach-your-kids-to-present-1hr/?couponCode=DD264028BE8D97B857A1",
-   "rating": 4.2004395,
-   "students": 39328,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T11:28:33.813612+00:00"
   }
  ],
- "updated": "2027-01-01T18:00:14.211273+00:00"
+ "updated": "2027-01-01T18:39:04.292843+00:00"
 }
