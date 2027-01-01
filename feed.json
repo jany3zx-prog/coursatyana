@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "754112",
+   "title": "Healthy living with \"No Oil\" Recipes - Non Vegetarian",
+   "description": "Flavor Without the Fat — Cook Mouthwatering Non-Veg Meals with Zero Oil, Zero Guilt.",
+   "coupon": "23C1DFA5945FB0930F7C",
+   "link": "https://www.udemy.com/course/no-oil-cooking-meat-recipes-no-cholesterol-fat-free-food/?couponCode=23C1DFA5945FB0930F7C",
+   "rating": 4.185484,
+   "students": 47021,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T01:52:02.386474+00:00"
+  },
+  {
+   "id": "6481029",
+   "title": "Data Analysis With Python A to Z | Arabic",
+   "description": "Learn Python fundamentals, OOP, Pandas, NumPy, Data Analysis, Data Visualization, Kaggle, and real-world projects",
+   "coupon": "9432464F422C7FEE8CD0",
+   "link": "https://www.udemy.com/course/data-analysis-with-python-a-to-z-arabic/?couponCode=9432464F422C7FEE8CD0",
+   "rating": 4.7431846,
+   "students": 841,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-01T01:51:57.899728+00:00"
+  },
+  {
    "id": "6627515",
    "title": "Foundational English Language Skills Course",
    "description": "Start Strong – Your First Steps to English Fluency I Ventures Unofficial",
@@ -3575,31 +3599,7 @@
    "hours": null,
    "category": "ai",
    "added": "2026-12-24T10:14:21.903110+00:00"
-  },
-  {
-   "id": "6739873",
-   "title": "The Complete CV Writing & Tailoring Masterclass",
-   "description": "Write a Job-Winning Resume That Gets Noticed, Passes ATS, and Lands Interviews",
-   "coupon": "DECFREE",
-   "link": "https://www.udemy.com/course/the-complete-cv-writing-tailoring-masterclass/?couponCode=DECFREE",
-   "rating": 4.6256027,
-   "students": 14175,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T10:14:17.717778+00:00"
-  },
-  {
-   "id": "6271431",
-   "title": "Effective Cold Email Outreach: From Strategy to Execution",
-   "description": "GenAI, Email Marketing, Cold Emails, Salesforge, Mailforge, Infraforge",
-   "coupon": "649AF09FB498405F2411",
-   "link": "https://www.udemy.com/course/effective-cold-email-outreach-from-strategy-to-execution/?couponCode=649AF09FB498405F2411",
-   "rating": 4.2935038,
-   "students": 15697,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-24T10:14:12.618172+00:00"
   }
  ],
- "updated": "2026-12-31T19:52:16.668011+00:00"
+ "updated": "2027-01-01T01:52:09.476735+00:00"
 }
