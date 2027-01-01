@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "6171551",
+   "title": "Linux Mastery: LPIC-1 (101-500 and 102-500) Ultimate Prep",
+   "description": "Prepare for LPIC-1 101-500 and 102-500: Linux commands, Vim, users, storage, networking, logs, scripting and practice",
+   "coupon": "97E3B36B56ECB70454BD",
+   "link": "https://www.udemy.com/course/lpic-1-ultimate-prep/?couponCode=97E3B36B56ECB70454BD",
+   "rating": 4.2217937,
+   "students": 7045,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T11:12:48.840585+00:00"
+  },
+  {
+   "id": "6656725",
+   "title": "Build your Personal Portfolio Website",
+   "description": "Create a stunning professional portfolio website using AI",
+   "coupon": "253E720DAA10A0733050",
+   "link": "https://www.udemy.com/course/build-your-personal-website-using-chatgpt/?couponCode=253E720DAA10A0733050",
+   "rating": 4.2378063,
+   "students": 17321,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T11:12:45.303789+00:00"
+  },
+  {
+   "id": "1592856",
+   "title": "jQuery for Absolute Beginners : From Beginning to Advanced",
+   "description": "Learn jQuery : Client Side Web Development using jQuery through Step by Step Learning, JavaScript Library jQuery",
+   "coupon": "JQDEC26",
+   "link": "https://www.udemy.com/course/learn-jquery-from-beginning-to-advanced/?couponCode=JQDEC26",
+   "rating": 4.376002,
+   "students": 186875,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-01T11:12:41.464145+00:00"
+  },
+  {
    "id": "7530793",
    "title": "103 English Idioms in Pictures: Meaning, Examples & Quizzes",
    "description": "Master 103 everyday and Business English idioms through  memorable pictures, clear examples and a quick quiz every  time",
@@ -3563,43 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-25T06:15:54.203247+00:00"
-  },
-  {
-   "id": "7159419",
-   "title": "AI Literacy for Project Managers",
-   "description": "Plan, Lead, and Deliver AI Projects with Confidence",
-   "coupon": "CHRISTMASDAY",
-   "link": "https://www.udemy.com/course/ai-literacy-for-project-managers/?couponCode=CHRISTMASDAY",
-   "rating": 4.4177213,
-   "students": 645,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T06:15:50.421779+00:00"
-  },
-  {
-   "id": "6523389",
-   "title": "GPHR Exam Prep: HRCI Global HR + PHRi, SHRM, 870+ Tools",
-   "description": "Prepare for GPHR: human resources certification, global strategy, expat payroll, HR analytics, quizzes and checklists",
-   "coupon": "PAPAHR_DEC_681373",
-   "link": "https://www.udemy.com/course/gphr-the-global-professional-in-human-resources-by-hrci/?couponCode=PAPAHR_DEC_681373",
-   "rating": 4.637405,
-   "students": 8571,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T06:15:46.417126+00:00"
-  },
-  {
-   "id": "7416563",
-   "title": "AI Model Risk Management: Validate, Monitor and Govern AI",
-   "description": "Validate AI, challenge LLM evidence and brief your committee, using the rules as they stand after SR 26-2.",
-   "coupon": "2BE465E15FB6A2E2CCE9",
-   "link": "https://www.udemy.com/course/ai-model-risk-management-validate-monitor-and-govern-ai/?couponCode=2BE465E15FB6A2E2CCE9",
-   "rating": null,
-   "students": 106,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-25T06:15:35.761286+00:00"
   }
  ],
- "updated": "2027-01-01T10:29:26.978886+00:00"
+ "updated": "2027-01-01T11:12:54.064408+00:00"
 }
