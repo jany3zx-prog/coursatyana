@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "7496825",
+   "title": "SQL with AI in BigQuery: 100+ Challenges to Master Data",
+   "description": "Learn SQL by solving 100+ real challenges — and catch the AI's mistakes before they cost you. BigQuery and Gemini.",
+   "coupon": "SQLFREEJAN27",
+   "link": "https://www.udemy.com/course/sql-with-ai-in-bigquery-100-challenges-to-master-data/?couponCode=SQLFREEJAN27",
+   "rating": 5.0,
+   "students": 101,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T01:42:10.661505+00:00"
+  },
+  {
+   "id": "468216",
+   "title": "P.O.W.E.R Resume System: Proven system to get job interviews",
+   "description": "Write Resumes That Work — Get Interviews in 6 Seconds or Less Using the Proven P.O.W.E.R Method",
+   "coupon": "JAN2027FREE1",
+   "link": "https://www.udemy.com/course/power-resume-and-cv-writing-that-lands-job-interviews/?couponCode=JAN2027FREE1",
+   "rating": 4.1490555,
+   "students": 96552,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T01:42:01.098434+00:00"
+  },
+  {
+   "id": "6190383",
+   "title": "Cybersecurity for Developers: From Basics to Best Practices",
+   "description": "Learn essential cybersecurity practices for developers through real-world web application examples & develop secure APIs",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/cybersecurity-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.479469,
+   "students": 9032,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T01:41:57.251962+00:00"
+  },
+  {
    "id": "7376213",
    "title": "After Effects for Beginners: Animate Stickers & Expressions",
    "description": "Learn After Effects by animating 6 fun stickers with keyframes, easy ease and simple expressions, then export looping GI",
@@ -3563,43 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-25T17:10:24.143491+00:00"
-  },
-  {
-   "id": "6726791",
-   "title": "Credit Risk Analysis & Fixed Income Essentials",
-   "description": "Master credit evaluation, bond analysis, and risk assessment techniques used in banking and investing",
-   "coupon": "FREE_COURSES",
-   "link": "https://www.udemy.com/course/principles-of-credit-evaluation-and-fixed-income-instruments/?couponCode=FREE_COURSES",
-   "rating": 4.8122725,
-   "students": 2923,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T17:10:20.699401+00:00"
-  },
-  {
-   "id": "6758145",
-   "title": "Innovative AI Practices in Telemedicine & Virtual Care",
-   "description": "Deliver Smarter Virtual Care: AI for Diagnostics, RPM, Virtual Assistants & Personalized Treatment Planning",
-   "coupon": "FREE_COURSES",
-   "link": "https://www.udemy.com/course/innovative-ai-practices-in-telemedicine-virtual-care/?couponCode=FREE_COURSES",
-   "rating": 4.5546436,
-   "students": 4107,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T16:30:27.788863+00:00"
-  },
-  {
-   "id": "6917843",
-   "title": "Advanced Digital Health: Data, Privacy & Governance",
-   "description": "Master digital health data, interoperability, privacy, and ethical governance in modern healthcare environments",
-   "coupon": "STARFREE_COURSES",
-   "link": "https://www.udemy.com/course/advanced-digital-health-data-governance-essentials/?couponCode=STARFREE_COURSES",
-   "rating": 4.3807845,
-   "students": 1951,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T16:30:23.089414+00:00"
   }
  ],
- "updated": "2027-01-01T22:59:59.131885+00:00"
+ "updated": "2027-01-02T01:42:17.290768+00:00"
 }
