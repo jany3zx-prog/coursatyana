@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "5085252",
+   "title": "PyCharm for Beginners: A Comprehensive Guide",
+   "description": "Install PyCharm, set up interpreters, customise the editor and use code completion to write Python faster",
+   "coupon": "217BABB55574F667FB63",
+   "link": "https://www.udemy.com/course/5085252/?couponCode=217BABB55574F667FB63",
+   "rating": 4.368745,
+   "students": 1308,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T15:43:29.732282+00:00"
+  },
+  {
    "id": "6628565",
    "title": "التغير المناخي: الأسباب والعواقب والحلول",
    "description": "التغير المناخي بشكل مبسط للجميع",
@@ -3587,19 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-28T10:29:37.544834+00:00"
-  },
-  {
-   "id": "6522467",
-   "title": "Agile Mindset & Adaptability: The Complete Guide to XP",
-   "description": "Efficient Software Development: Speed Up Work, Reduce Bugs & Improve Code Quality wtih Extreme Programming",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/agile-mindset-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.682728,
-   "students": 13585,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T10:29:34.037760+00:00"
   }
  ],
- "updated": "2027-01-02T15:14:00.621658+00:00"
+ "updated": "2027-01-02T15:43:34.407564+00:00"
 }
