@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "id": "4880998",
+   "title": "JPA & Hibernate: Complete Course with Online Shop Example",
+   "description": "Crash course with practical examples to learn Jakarta (Java) Persistence API and ORM Hibernate with Java examples",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/jpa-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.464261,
+   "students": 12220,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T02:26:38.449062+00:00"
+  },
+  {
+   "id": "4748836",
+   "title": "Secure coding in Java with Web Application Examples",
+   "description": "Learn the most common vulnerabilities and how to avoid them with Online Shop Web Application Example in Java",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/secure-coding-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.56036,
+   "students": 19519,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T02:26:34.155469+00:00"
+  },
+  {
+   "id": "4484366",
+   "title": "SDET Java: Automation Testing from Scratch - Complete Guide",
+   "description": "Practical guide to become Expert QA Automation Engineer (AQA) and SDET/Test Architect",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/sdet-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.385292,
+   "students": 9604,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T02:26:29.582317+00:00"
+  },
+  {
+   "id": "5253394",
+   "title": "Mastering English Idioms: Essential for ESL Communication",
+   "description": "Unlock the Power of Idioms in English Conversation and Writing with Essential Techniques and Real-Life Examples",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/mastering-idioms/?couponCode=DECEMBERFREE2026",
+   "rating": 4.610354,
+   "students": 49623,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T02:26:24.747813+00:00"
+  },
+  {
+   "id": "6289239",
+   "title": "Information Security Crash Course: Quick Steps to Safety",
+   "description": "Learn key cybersecurity principles, secure coding, data protection, encryption, and lots more to safeguard systems",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/information-security-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.6267347,
+   "students": 24651,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T02:26:20.726185+00:00"
+  },
+  {
+   "id": "4092686",
+   "title": "Webservices API Testing with Postman - Complete Guide",
+   "description": "Learn API testing with Postman from scratch",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/api-testing-with-postman-for-beginners-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.4046035,
+   "students": 100257,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T02:26:16.976760+00:00"
+  },
+  {
+   "id": "5280736",
+   "title": "Master Any Language with ChatGPT: Boost Your Language Skills",
+   "description": "Unlock Your Full Foreign Language Potential with Cutting-Edge ChatGPT Technology: Speaking, Writing, Listening, Grammar,",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/master-any-language-with-chatgpt-boost-your-language-skills/?couponCode=DECEMBERFREE2026",
+   "rating": 4.32007,
+   "students": 55790,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T02:26:13.262073+00:00"
+  },
+  {
+   "id": "5985862",
+   "title": "Customer Service with ChatGPT: AI-Driven Customer Care",
+   "description": "Strategies, Case Studies, and Practical Applications: Implementing AI-Powered ChatGPT for Seamless Customer Interactions",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/customer-service-with-chatgpt-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.6537175,
+   "students": 17713,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T02:26:09.464112+00:00"
+  },
+  {
    "id": "7496825",
    "title": "SQL with AI in BigQuery: 100+ Challenges to Master Data",
    "description": "Learn SQL by solving 100+ real challenges — and catch the AI's mistakes before they cost you. BigQuery and Gemini.",
@@ -3503,103 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-26T02:22:58.533968+00:00"
-  },
-  {
-   "id": "5734102",
-   "title": "Cryptography and System Security",
-   "description": "Cryptography Examples",
-   "coupon": "FREEDECEMBER2026",
-   "link": "https://www.udemy.com/course/cryptography-and-system-security/?couponCode=FREEDECEMBER2026",
-   "rating": 4.506775,
-   "students": 6019,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T23:56:00.109005+00:00"
-  },
-  {
-   "id": "6870005",
-   "title": "Fundamentals of Marketing and Brand Management Masterclass",
-   "description": "Brand Management, Brand Strategy, Digital Marketing, Ethical and Sustainable Marketing",
-   "coupon": "7C7F2015A657F59D2C05",
-   "link": "https://www.udemy.com/course/fundamentals1/?couponCode=7C7F2015A657F59D2C05",
-   "rating": 4.2126803,
-   "students": 5721,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T22:17:23.860715+00:00"
-  },
-  {
-   "id": "6971017",
-   "title": "Digital Marketing: Crisis & Reputation Management",
-   "description": "Digital Marketing, Crisis Management, social media marketing",
-   "coupon": "B09FE0274BDA336407B4",
-   "link": "https://www.udemy.com/course/digrepman/?couponCode=B09FE0274BDA336407B4",
-   "rating": 4.531684,
-   "students": 5125,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T22:17:19.946894+00:00"
-  },
-  {
-   "id": "6977579",
-   "title": "Marketing Strategy Masterclass: Build a Winning Growth Plan",
-   "description": "Market research & Customer Insights to Execution; Budgeting, ROI & Analytics, Marketing crisis",
-   "coupon": "37255E0B32B51E8772B1",
-   "link": "https://www.udemy.com/course/markstategy/?couponCode=37255E0B32B51E8772B1",
-   "rating": 4.1540327,
-   "students": 5595,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T22:17:16.061473+00:00"
-  },
-  {
-   "id": "7055333",
-   "title": "B2B Strategy: The Ultimate Guide to Business Negotiation",
-   "description": "Master B2B Sales, Procurement & Corporate Negotiation. Learn BATNA, Psychology, and Strategies to Close High-Value Deals",
-   "coupon": "2B7BA57F8382FC1424CD",
-   "link": "https://www.udemy.com/course/b2bnegotiation/?couponCode=2B7BA57F8382FC1424CD",
-   "rating": 4.107575,
-   "students": 2528,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T22:17:12.071938+00:00"
-  },
-  {
-   "id": "7066233",
-   "title": "Marketing Psychology Mastery: Digital Persuasion & Behavior",
-   "description": "Master Consumer Psychology: Ethical Persuasion, Visual Design, Copy & Pricing for Higher Conversions",
-   "coupon": "CFF35957EE3BFEF8E335",
-   "link": "https://www.udemy.com/course/digmarkpsy/?couponCode=CFF35957EE3BFEF8E335",
-   "rating": 4.3106003,
-   "students": 2073,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T22:17:08.161309+00:00"
-  },
-  {
-   "id": "4001272",
-   "title": "ArcGIS Level 2: Advanced Analysis, Editing and Mapping",
-   "description": "If you want to Learn Advanced Analysis, Advanced Editing and Mapping of ArcMap, Then This Course is For You.",
-   "coupon": "BD202612",
-   "link": "https://www.udemy.com/course/arcgislevel2/?couponCode=BD202612",
-   "rating": 4.3150992,
-   "students": 1068,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T20:25:39.498870+00:00"
-  },
-  {
-   "id": "6870529",
-   "title": "Business Communication for Leaders 2026",
-   "description": "Master active listening, business writing, and GenAI to lead with clarity and influence",
-   "coupon": "FREE_COURSES",
-   "link": "https://www.udemy.com/course/the-executive-communicator-leading-with-clarity/?couponCode=FREE_COURSES",
-   "rating": 4.4940944,
-   "students": 2036,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-25T17:10:24.143491+00:00"
   }
  ],
- "updated": "2027-01-02T01:42:17.290768+00:00"
+ "updated": "2027-01-02T02:26:41.469797+00:00"
 }
