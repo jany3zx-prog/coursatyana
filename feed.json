@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "7367563",
+   "title": "OSHA: Mastering Workplace Safety Training",
+   "description": "Learn OSHA workplace safety, hazard identification, risk assessment, fire safety, PPE, and emergency response.",
+   "coupon": "67598C245B57681525A0",
+   "link": "https://www.udemy.com/course/osha-mastering-workplace-safety-training/?couponCode=67598C245B57681525A0",
+   "rating": 4.902566,
+   "students": 310,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T12:28:19.031687+00:00"
+  },
+  {
+   "id": "7367561",
+   "title": "AI Productivity & Automation with ChatGPT & Copilot",
+   "description": "Boost productivity with ChatGPT and Copilot for writing, data analysis, automation, and communication",
+   "coupon": "7C4BC2C31B89EDF93550",
+   "link": "https://www.udemy.com/course/ai-productivity-automation-with-chatgpt-copilot/?couponCode=7C4BC2C31B89EDF93550",
+   "rating": 5.0,
+   "students": 327,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T12:28:14.772863+00:00"
+  },
+  {
+   "id": "7367433",
+   "title": "UK VAT for Business: Rates, Returns, Records & MTD",
+   "description": "Learn how UK VAT works in practice: registration, rates, invoicing, VAT returns, compliance and Making Tax Digital",
+   "coupon": "B922420CD106829693B6",
+   "link": "https://www.udemy.com/course/uk-vat-for-business-rates-returns-records-mtd-w/?couponCode=B922420CD106829693B6",
+   "rating": 4.679458,
+   "students": 339,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T12:28:10.885369+00:00"
+  },
+  {
+   "id": "2029910",
+   "title": "NGINX Mastery",
+   "description": "Install NGINX, set up virtual hosts, locations and logs, run PHP and MariaDB as a LEMP stack, plus Vagrant and Git labs",
+   "coupon": "8C842D6ADA73DEC91B14",
+   "link": "https://www.udemy.com/course/2029910/?couponCode=8C842D6ADA73DEC91B14",
+   "rating": 4.1279473,
+   "students": 8446,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T12:28:04.507179+00:00"
+  },
+  {
    "id": "6255517",
    "title": "Agile Coach Certification",
    "description": "Agile Coach Certification by Agile Enterprise Coach",
@@ -3551,55 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-28T08:19:44.345665+00:00"
-  },
-  {
-   "id": "4122552",
-   "title": "Diploma in Digital Marketing & Marketing Management",
-   "description": "Digital Marketing, Consumer Behaviour, Sales & Business Strategy, AI Prompts | Real Brand Case Studies, MBA Frameworks",
-   "coupon": "69897863732FF10A3FE5",
-   "link": "https://www.udemy.com/course/diploma-course-in-sales-and-marketing/?couponCode=69897863732FF10A3FE5",
-   "rating": 4.472454,
-   "students": 1244,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T08:19:40.731225+00:00"
-  },
-  {
-   "id": "3853880",
-   "title": "Diploma Course in Information Technology (IT)",
-   "description": "Upskill in Information Technology - Prompt Engineering, Web Development, Digital Marketing, MS Excel, and many more",
-   "coupon": "8C74AA9077DC8E0A2FF9",
-   "link": "https://www.udemy.com/course/certification-course-in-computer-science/?couponCode=8C74AA9077DC8E0A2FF9",
-   "rating": 4.415895,
-   "students": 2864,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-28T08:19:37.076053+00:00"
-  },
-  {
-   "id": "6931211",
-   "title": "Leadership & Management Training: Become an Effective Leader",
-   "description": "Leadership Training | Human Resources | Negotiation Skills | Project Management | Motivation & Team Leadership",
-   "coupon": "22082F7E5E0C4D93F368",
-   "link": "https://www.udemy.com/course/leadership-management-training-become-an-effective-leader/?couponCode=22082F7E5E0C4D93F368",
-   "rating": 4.473212,
-   "students": 2441,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T05:49:01.251217+00:00"
-  },
-  {
-   "id": "6897451",
-   "title": "Certificate in Criminal Psychology - Fully Accredited",
-   "description": "Explore Criminology, Forensic Science & Criminal Psychology to Understand Crime, Criminal Profiling & Justice.",
-   "coupon": "790238757B35684A604F",
-   "link": "https://www.udemy.com/course/certificate-in-criminal-psychology-fully-accredited/?couponCode=790238757B35684A604F",
-   "rating": 4.402031,
-   "students": 2560,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T05:48:57.337672+00:00"
   }
  ],
- "updated": "2027-01-02T11:56:21.324525+00:00"
+ "updated": "2027-01-02T12:28:22.059447+00:00"
 }
