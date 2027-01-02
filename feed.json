@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "id": "7362457",
+   "title": "The Complete AI Engineer Bootcamp 2026",
+   "description": "Learn Python, model APIs, prompting, RAG, and tool calling by building and testing your first AI assistant.",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/the-complete-ai-engineer-bootcamp-2026/?couponCode=JANFREE03",
+   "rating": null,
+   "students": 901,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T17:21:11.542420+00:00"
+  },
+  {
+   "id": "7366655",
+   "title": "Generative AI Engineer Masterclass",
+   "description": "Build AI apps with Python, LLMs, prompt engineering, RAG, tools, and multimodal features through hands-on labs",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/generative-ai-engineer-masterclass/?couponCode=JANFREE03",
+   "rating": null,
+   "students": 900,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T17:21:07.540200+00:00"
+  },
+  {
+   "id": "7393441",
+   "title": "Meme Coins Explained: Scams, Hype and Risk",
+   "description": "Learn how meme coins work, analyze tokenomics and on-chain data, recognize rug pulls, and understand trading risks.",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/meme-coins-explained-scams-hype-and-risk/?couponCode=JANFREE03",
+   "rating": 5.0,
+   "students": 902,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T17:21:00.883855+00:00"
+  },
+  {
+   "id": "7504767",
+   "title": "AI Business Strategy & Use-Case Design",
+   "description": "Identify, size and prioritize AI use cases that serve your strategy, from opportunity scan to the first pilots",
+   "coupon": "5DEFFA168D595C24E97D",
+   "link": "https://www.udemy.com/course/ai-business-strategy-use-case-design-i/?couponCode=5DEFFA168D595C24E97D",
+   "rating": null,
+   "students": 100,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T17:20:54.440287+00:00"
+  },
+  {
+   "id": "7512101",
+   "title": "Build Event-Driven Microservices with Python from Scratch",
+   "description": "Master Python Microservices, Event-Driven Architecture, Async Programming, Pub/Sub, Message Queues and Saga Patterns",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/build-event-driven-microservices-with-python-from-scratch/?couponCode=JANFREE03",
+   "rating": null,
+   "students": 300,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T17:20:50.606736+00:00"
+  },
+  {
+   "id": "7512069",
+   "title": "Build Your Own GraphQL API Platform with Python",
+   "description": "Master GraphQL API Development with Python, Build Lexers, Parsers, Typed Schemas, Resolvers and Flask APIs from Scratch",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/build-your-own-graphql-api-platform-with-python/?couponCode=JANFREE03",
+   "rating": 5.0,
+   "students": 300,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T17:20:46.398245+00:00"
+  },
+  {
    "id": "7478445",
    "title": "Python Object-Oriented Programming: Hands-On Projects",
    "description": "Master Python OOP, Classes, Objects, Inheritance, Encapsulation, Polymorphism & Design Patterns with a Practical Project",
@@ -3527,79 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-28T13:03:48.383945+00:00"
-  },
-  {
-   "id": "6949313",
-   "title": "Language Learning with AI: Practical Skills Guide",
-   "description": "Use ChatGPT and custom AI tools for vocabulary building, grammar practice, conversations, and personalized learning",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/language-learning-with-ai-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.2314405,
-   "students": 6755,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-28T12:10:20.688664+00:00"
-  },
-  {
-   "id": "6748711",
-   "title": "Secure Coding in Spring Boot: Real-World Coding Guide",
-   "description": "Secure endpoints, handle failure gracefully, and scale your system like a pro. Build systems that survive load & failure",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/secure-coding-spring-boot-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.6398406,
-   "students": 12615,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T12:10:17.072019+00:00"
-  },
-  {
-   "id": "6748695",
-   "title": "Resilience4j with Spring Boot: Build Fault-Tolerant Systems",
-   "description": "Use real-world resilience patterns to build robust, scalable, and failure-resistant backend systems",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/resilience4j-spring-boot-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.130573,
-   "students": 9582,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T12:10:13.315368+00:00"
-  },
-  {
-   "id": "6748697",
-   "title": "Resilience Patterns in Microservice Architecture: Hands-On",
-   "description": "Master circuit breakers, bulkheads, retries, and load balancing for stable distributed systems",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/resilience-patterns-microservice-architecture-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.5279083,
-   "students": 9867,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T12:10:09.388018+00:00"
-  },
-  {
-   "id": "6705809",
-   "title": "Secure Code in Java and Spring Boot: Build Resilient Apps",
-   "description": "Learn to write secure, robust Java and Spring Boot code by applying real-world security best practices and patterns",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/secure-code-java-spring-boot-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.0641007,
-   "students": 12667,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T12:10:05.575946+00:00"
-  },
-  {
-   "id": "6643209",
-   "title": "Defect Management & QA Reporting: Metrics & KPIs",
-   "description": "Learn defect lifecycle, bug tracking, Quality Assurance (QA) & Quality Control (QC) KPIs, metrics analysis, & reporting",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/test-metrics-kpis-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.2832837,
-   "students": 10630,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T12:10:01.846434+00:00"
   }
  ],
- "updated": "2027-01-02T16:49:07.174160+00:00"
+ "updated": "2027-01-02T17:21:15.242959+00:00"
 }
