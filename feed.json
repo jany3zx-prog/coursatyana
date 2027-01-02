@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "id": "7478445",
+   "title": "Python Object-Oriented Programming: Hands-On Projects",
+   "description": "Master Python OOP, Classes, Objects, Inheritance, Encapsulation, Polymorphism & Design Patterns with a Practical Project",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/python-object-oriented-programming-hands-on-projects/?couponCode=JANFREE03",
+   "rating": 5.0,
+   "students": 303,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T16:49:04.138768+00:00"
+  },
+  {
+   "id": "7497361",
+   "title": "Computational Biology with Python: Hands-On Bioinformatics",
+   "description": "Learn DNA Sequence Analysis, Gene Expression, Genomics, PCA, KMeans Clustering and Bioinformatics with NumPy and pandas",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/computational-biology-with-python-hands-on-bioinformatics/?couponCode=JANFREE03",
+   "rating": null,
+   "students": 303,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T16:49:00.413886+00:00"
+  },
+  {
+   "id": "7463301",
+   "title": "LLM Engineering Bootcamp",
+   "description": "Build LLM applications with Python, RAG, AI agents, and evaluation through coding exercises and guided hands-on labs.",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/llm-engineering-bootcamp/?couponCode=JANFREE03",
+   "rating": null,
+   "students": 301,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T16:48:56.419934+00:00"
+  },
+  {
+   "id": "7433163",
+   "title": "AI Engineer Bootcamp: From Machine Learning to AI Agents",
+   "description": "Master Python, Machine Learning, PyTorch, LLM APIs, Embeddings, RAG, AI Agents, AI Evaluation and FastAPI through Hands-",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/ai-engineer-bootcamp-from-machine-learning-to-ai-agents/?couponCode=JANFREE03",
+   "rating": null,
+   "students": 603,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T16:48:52.339579+00:00"
+  },
+  {
+   "id": "7433161",
+   "title": "10 Hands-On AI Projects: Machine Learning to AI Agents",
+   "description": "Build real-world AI solutions with Python, NLP, RAG, Computer Vision, Forecasting, Recommendation Systems, and AI Agents",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/10-hands-on-ai-projects-machine-learning-to-ai-agents/?couponCode=JANFREE03",
+   "rating": null,
+   "students": 600,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T16:48:48.632748+00:00"
+  },
+  {
+   "id": "7433067",
+   "title": "Complete Python Bootcamp: Learn Python from Scratch",
+   "description": "Master Python programming with 100 hands-on lessons covering variables, loops, functions, OOP, files and a project.",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/complete-python-bootcamp-learn-python-from-scratch-e/?couponCode=JANFREE03",
+   "rating": 4.5,
+   "students": 600,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T16:48:44.910031+00:00"
+  },
+  {
+   "id": "7433065",
+   "title": "Build Your Own AI Gateway with Python: Hands-On Projects",
+   "description": "Master LLM Routing, Multi-Provider APIs, Streaming, Authentication, Rate Limiting, AI Guardrails, and Observability.",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/build-your-own-ai-gateway-with-python-hands-on-projects/?couponCode=JANFREE03",
+   "rating": null,
+   "students": 601,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T16:48:41.116794+00:00"
+  },
+  {
+   "id": "7433063",
+   "title": "Build AI-Powered Trading Research Agents with Python",
+   "description": "Master Agentic AI, Financial Data Analysis, RAG, Multi-Agent Systems, Sentiment Analysis, Quantitative Trading and Backt",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/build-ai-powered-trading-research-agents-with-python/?couponCode=JANFREE03",
+   "rating": null,
+   "students": 605,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T16:48:37.390012+00:00"
+  },
+  {
    "id": "7350689",
    "title": "APTD Exam Prep: 115-Question Mock, 9 Trainers, 180+ Tools",
    "description": "Every option sounds right? APTD capabilities on video, nine exam trainers by area and a timed 115-question mock exam",
@@ -3503,103 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-28T12:10:01.846434+00:00"
-  },
-  {
-   "id": "6946213",
-   "title": "AI for Program Managers: Practical Skills and Automation",
-   "description": "Master AI driven planning, reporting, automation and integrations to manage complex programs with higher speed and accur",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/ai-for-program-managers-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.241876,
-   "students": 7680,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-28T11:17:10.909312+00:00"
-  },
-  {
-   "id": "6927317",
-   "title": "AI Security Fundamentals: Risks, Frameworks & Tools",
-   "description": "Master AI threat modeling, SDLC integration, and compliance for enterprise-grade systems",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/ai-security-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.437249,
-   "students": 7501,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T11:17:07.255137+00:00"
-  },
-  {
-   "id": "4612058",
-   "title": "Java EE, Web Development: HTTP, Server,Servlet,HTML/CSS,JSP",
-   "description": "Learn Client-Server Architecture, TCP/IP, HTTP, Web Servers, Tomcat, HTML/CSS, Servlets, Web Filters, JSP, JSTL, Maven",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/web-development-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.529638,
-   "students": 32279,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T11:17:03.614286+00:00"
-  },
-  {
-   "id": "4309902",
-   "title": "Relational Databases & SQL: Complete Guide for Developers",
-   "description": "Learn Database Architecture, Data Modelling, MySQL, PostgreSQL with examples",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/databases-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.4225492,
-   "students": 54863,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T11:16:59.934162+00:00"
-  },
-  {
-   "id": "6522461",
-   "title": "Extreme Programming (XP): Techniques for Agile Development",
-   "description": "The Complete Guide to XP. Master XP techniques to write cleaner, faster, and more reliable code. From Theory to Practice",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/xp-programming-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.581766,
-   "students": 12739,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T11:16:56.143152+00:00"
-  },
-  {
-   "id": "7477789",
-   "title": "OpenCode Crash Course: Automate Workflow with Free AI Models",
-   "description": "Build autonomous coding agents with OpenCode — MCP, Skills, Sub-agents & AGENTS md. No paid AI subscription.",
-   "coupon": "AI_DEC28",
-   "link": "https://www.udemy.com/course/opencode-crash-course-/?couponCode=AI_DEC28",
-   "rating": 4.921307,
-   "students": 30,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-28T11:16:50.569005+00:00"
-  },
-  {
-   "id": "6757241",
-   "title": "AI Cybersecurity Solutions: Overview of Applied AI Security",
-   "description": "Learn to identify, analyze, and mitigate GenAI threats using modern security playbooks",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/ai-cybersecurity-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.388574,
-   "students": 12146,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T10:29:44.508080+00:00"
-  },
-  {
-   "id": "3837246",
-   "title": "Diploma in Business Management and Entrepreneurship with AI",
-   "description": "Master Business Management, Entrepreneurship, MBA, AI, Leadership, Marketing, and Strategy for Startups and Corporates",
-   "coupon": "512E7EF3F6E1258DAEB6",
-   "link": "https://www.udemy.com/course/diploma-in-management-and-entrepreneurship/?couponCode=512E7EF3F6E1258DAEB6",
-   "rating": 4.6032643,
-   "students": 3916,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T10:29:41.018907+00:00"
   }
  ],
- "updated": "2027-01-02T16:15:17.907020+00:00"
+ "updated": "2027-01-02T16:49:07.174160+00:00"
 }
