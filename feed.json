@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "id": "5396824",
+   "title": "Learn JavaScript by Creating 10 Practical Projects",
+   "description": "JavaScript Mastery build 10 Real-World Applications from Scratch learn HTML, CSS, and JavaScript.",
+   "coupon": "17F2005CB197600305C8",
+   "link": "https://www.udemy.com/course/learn-javascript-by-creating-10-practical-projects/?couponCode=17F2005CB197600305C8",
+   "rating": 4.2298236,
+   "students": 64309,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T14:41:49.136272+00:00"
+  },
+  {
+   "id": "5378048",
+   "title": "Hands-On JavaScript, Crafting 10 Projects from Scratch",
+   "description": "Hands-On JavaScript Web Application Development: Build 10 Projects with HTML, CSS, and JavaScript",
+   "coupon": "264EC34F24AB7D269A50",
+   "link": "https://www.udemy.com/course/mastering-javascript-by-building-10-projects-from-scratch/?couponCode=264EC34F24AB7D269A50",
+   "rating": 4.1644716,
+   "students": 63437,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T14:41:45.441799+00:00"
+  },
+  {
+   "id": "5367018",
+   "title": "Master Android Application Build 3 Applications from Scratch",
+   "description": "Discover the Art of Android Development: Develop 3 Real-World Apps",
+   "coupon": "EDA995C90B70FC04AB71",
+   "link": "https://www.udemy.com/course/master-android-application-build-3-applications-from-scratch/?couponCode=EDA995C90B70FC04AB71",
+   "rating": 4.2529564,
+   "students": 57589,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T14:41:41.663740+00:00"
+  },
+  {
+   "id": "5301818",
+   "title": "Android App's Development Masterclass - Build 2 Apps - Java",
+   "description": "The \"Android Dev Masterclass - Build 2 Apps - Java\" course teaches you how to build 2 different Android applications",
+   "coupon": "E8CFC96BF4237B57E264",
+   "link": "https://www.udemy.com/course/android-apps-development-masterclass-build-2-apps-java/?couponCode=E8CFC96BF4237B57E264",
+   "rating": 4.668745,
+   "students": 73196,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T14:41:37.725500+00:00"
+  },
+  {
+   "id": "5437012",
+   "title": "Master Android by Building 3 Applications in Kotlin Language",
+   "description": "Master the Art of Android App Development with Java by Building Real-World Applications",
+   "coupon": "67C2E0C2E6F9A5D765CB",
+   "link": "https://www.udemy.com/course/master-android-by-building-3-applications-in-kotlin-language/?couponCode=67C2E0C2E6F9A5D765CB",
+   "rating": 4.2264285,
+   "students": 48937,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T14:41:33.720756+00:00"
+  },
+  {
+   "id": "5474610",
+   "title": "JavaScript 10 Projects in 10 Days Course for Beginners",
+   "description": "Embark on a 10-day learning journey through 10 practical examples using JavaScript, CSS, and HTML. Elevate your skills",
+   "coupon": "ED4BFE31A552B5F5A3E6",
+   "link": "https://www.udemy.com/course/javascript-10-projects-in-10-days-course-for-beginners/?couponCode=ED4BFE31A552B5F5A3E6",
+   "rating": 4.3013015,
+   "students": 60313,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T14:41:29.831795+00:00"
+  },
+  {
+   "id": "5640364",
+   "title": "Build a Quiz App with Java on Android Studio Beginner Course",
+   "description": "Mastering Android App Development: A Step-by-Step Guide to Creating Go Quiz App with Database Connectivity",
+   "coupon": "1E261F3B46C9C3C8C39E",
+   "link": "https://www.udemy.com/course/build-a-quiz-app-with-java-on-android-studio-beginner-course/?couponCode=1E261F3B46C9C3C8C39E",
+   "rating": 4.0563803,
+   "students": 38719,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T14:41:25.810820+00:00"
+  },
+  {
+   "id": "5550650",
+   "title": "JavaScript Projects Course Build 20 Projects in 20 Days",
+   "description": "Modern HTML5, CSS3, and JavaScript to build Beginners Friendly projects for your dream portfolio and resume!",
+   "coupon": "8A39A1D9EA9D4205BF2A",
+   "link": "https://www.udemy.com/course/javascript-projects-course-build-20-projects-in-20-days/?couponCode=8A39A1D9EA9D4205BF2A",
+   "rating": 4.5219364,
+   "students": 60742,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T14:41:22.032645+00:00"
+  },
+  {
    "id": "6255575",
    "title": "Product Owner Exam Prep",
    "description": "Product Owner Exam Preparationn course",
@@ -3503,103 +3599,7 @@
    "hours": null,
    "category": "ai",
    "added": "2026-12-28T09:32:04.054450+00:00"
-  },
-  {
-   "id": "4327046",
-   "title": "Software architecture",
-   "description": "Architecture is an important engineering step in the design and creation of software",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/software-architecture-it-bulls/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.141905,
-   "students": 97064,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T09:32:00.414879+00:00"
-  },
-  {
-   "id": "6967413",
-   "title": "AI for Customer Success: Transforming Customer Relationships",
-   "description": "Use AI to automate engagement, personalize communication, and drive retention and growth",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/ai-for-customer-success-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.22474,
-   "students": 4835,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-28T09:31:56.120392+00:00"
-  },
-  {
-   "id": "6756235",
-   "title": "OWASP Top 10 LLM 2025: AI Security Essentials",
-   "description": "Master the latest OWASP list for AI, protect Large Language Models apps, and build secure, resilient systems",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/owasp-llm-security-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.4165325,
-   "students": 11962,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-28T09:31:50.333499+00:00"
-  },
-  {
-   "id": "7516535",
-   "title": "Strategic HR Management & People Analytics with AI",
-   "description": "From HR operations to data-driven decisions with Excel, Power BI, ChatGPT, Claude, Gemini and Copilot. No coding.",
-   "coupon": "82F5526ED1222AFA2074",
-   "link": "https://www.udemy.com/course/strategic-hr-management-people-analytics-with-ai/?couponCode=82F5526ED1222AFA2074",
-   "rating": null,
-   "students": 2,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-28T09:31:46.291500+00:00"
-  },
-  {
-   "id": "5460526",
-   "title": "OpenAI API (ChatGPT, Whisper, DALL-E) - Complete Course",
-   "description": "Learn OpenAI API, including ChatGPT, DALL-E, Whisper, and create powerful Web apps with Slack, Jira, Gmail",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/openai-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.6373463,
-   "students": 13203,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-28T09:31:39.387646+00:00"
-  },
-  {
-   "id": "6949689",
-   "title": "AI for Business Analysts: Practical Workflow Automation",
-   "description": "Use GPT tools to create user stories, WBS, requirements, and estimates faster and with higher accuracy",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/ai-for-business-analysts-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.273647,
-   "students": 7136,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-28T09:31:33.763777+00:00"
-  },
-  {
-   "id": "4668728",
-   "title": "Certification in Human Resource Management (HRM) with AI",
-   "description": "HRM, Talent Acquisition/Recruitment, Workforce Planning, Job Analysis, Performance Management, HR Analytics, L&D, AI",
-   "coupon": "D558BF9659252192318A",
-   "link": "https://www.udemy.com/course/certification-course-in-human-resource-management-hrm/?couponCode=D558BF9659252192318A",
-   "rating": 4.369246,
-   "students": 14827,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T08:19:55.438548+00:00"
-  },
-  {
-   "id": "6967415",
-   "title": "Customer Service with AI: Practical Skills and Automation",
-   "description": "Learn how to apply AI to handle inquiries, automate support, and improve customer satisfaction",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/customer-service-with-ai-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.328262,
-   "students": 6232,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-28T08:19:51.720310+00:00"
   }
  ],
- "updated": "2027-01-02T14:03:26.626552+00:00"
+ "updated": "2027-01-02T14:41:52.165808+00:00"
 }
