@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6255575",
+   "title": "Product Owner Exam Prep",
+   "description": "Product Owner Exam Preparationn course",
+   "coupon": "DECFREE",
+   "link": "https://www.udemy.com/course/product-owner-certification-exam-prep/?couponCode=DECFREE",
+   "rating": 4.649625,
+   "students": 9961,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T14:03:23.596744+00:00"
+  },
+  {
+   "id": "5628029",
+   "title": "Master Agile & Scrum Basics",
+   "description": "Unlock the Path to Agile Excellence",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/master-agile-scrum-basics/?couponCode=JANFREE",
+   "rating": 4.6178865,
+   "students": 37123,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T14:03:18.835629+00:00"
+  },
+  {
    "id": "7367563",
    "title": "OSHA: Mastering Workplace Safety Training",
    "description": "Learn OSHA workplace safety, hazard identification, risk assessment, fire safety, PPE, and emergency response.",
@@ -3575,31 +3599,7 @@
    "hours": null,
    "category": "ai",
    "added": "2026-12-28T08:19:51.720310+00:00"
-  },
-  {
-   "id": "4107958",
-   "title": "GoF Design Patterns - Complete Course with Java Examples",
-   "description": "Software Design Patterns in OOP with Java examples. Architecture principles and clean code design in OOP applications",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/gof-design-patterns-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.529622,
-   "students": 96667,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T08:19:47.991175+00:00"
-  },
-  {
-   "id": "4487308",
-   "title": "Personality Development Course : Learn Practical tips",
-   "description": "For personal and professional growth. Covers communication skills, leadership quotient, email writing and soft skills",
-   "coupon": "93C2E245153A8ED5B4E2",
-   "link": "https://www.udemy.com/course/personality-development-course-new/?couponCode=93C2E245153A8ED5B4E2",
-   "rating": 4.216442,
-   "students": 5298,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T08:19:44.345665+00:00"
   }
  ],
- "updated": "2027-01-02T12:28:22.059447+00:00"
+ "updated": "2027-01-02T14:03:26.626552+00:00"
 }
