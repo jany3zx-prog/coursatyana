@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "4794422",
+   "title": "Gratitude",
+   "description": "The life transforming power of Gratitude",
+   "coupon": "22NDDEC26",
+   "link": "https://www.udemy.com/course/gratitude-w/?couponCode=22NDDEC26",
+   "rating": 4.372663,
+   "students": 23156,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T08:27:36.923662+00:00"
+  },
+  {
+   "id": "4492106",
+   "title": "Java Test Automation Engineer - from Zero to Hero",
+   "description": "4 coureses in 1! Practical guide to become a Professional QA Automation Engineer in Java (AQA)",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/java-test-automation-engineer-from-zero-to-hero/?couponCode=DECEMBERFREE2026",
+   "rating": 4.3834295,
+   "students": 56266,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T08:27:33.031701+00:00"
+  },
+  {
+   "id": "6757341",
+   "title": "Oracle Java SE 17 Developer Professional: 1Z0-829 Exam",
+   "description": "Hands-on Java 17 for OCP 1Z0-829 Certification: records, sealed classes, streams, modules, concurrency, I/O, JDBC, etc.",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/oracle-java-17-ocp-certification-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.523667,
+   "students": 11135,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T08:27:29.604502+00:00"
+  },
+  {
+   "id": "6041048",
+   "title": "SMART Goals Parenting",
+   "description": "5 Skills to Parenting Healthier and Easier. Bye-Bye Power Struggles!",
+   "coupon": "13THDEC",
+   "link": "https://www.udemy.com/course/smart-goals-parenting/?couponCode=13THDEC",
+   "rating": 4.815637,
+   "students": 23582,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T08:27:25.267816+00:00"
+  },
+  {
    "id": "5679864",
    "title": "Excel - Learn Excel Course From Beginners to Advanced",
    "description": "Learn Microsoft Excel From Scratch Beginners to advanced",
@@ -3551,55 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-27T15:58:00.456697+00:00"
-  },
-  {
-   "id": "7440855",
-   "title": "Schema Therapy: Healing Deep-Rooted Core Wounds",
-   "description": "Master the 18 Early Maladaptive Schemas, Mode Work, Imagery Rescripting, Chair Work & Limited Reparenting",
-   "coupon": "73224D5EB6777FCD74A4",
-   "link": "https://www.udemy.com/course/schema-therapy-healing-deep-rooted-core-wounds/?couponCode=73224D5EB6777FCD74A4",
-   "rating": 5.0,
-   "students": 6,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T15:57:56.781708+00:00"
-  },
-  {
-   "id": "7421393",
-   "title": "Quantum-Touch Mastery: Certified Energy Healing Course",
-   "description": "Quantum-Touch Mastery: The Complete Certified Guide to Resonance, Biofield & Energy Healing",
-   "coupon": "B48E40507A764E73B667",
-   "link": "https://www.udemy.com/course/quantum-touch-mastery-certified-energy-healing-course/?couponCode=B48E40507A764E73B667",
-   "rating": 3.0143933,
-   "students": 10,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T15:57:53.107314+00:00"
-  },
-  {
-   "id": "7432649",
-   "title": "Mastering Grief Healing Therapy:  The Complete Guide",
-   "description": "Master evidence-based clinical protocols, neurobiology, somatic regulation, and holistic healing frameworks.",
-   "coupon": "CF9B88234941C28A36DE",
-   "link": "https://www.udemy.com/course/mastering-grief-healing-therapy-the-complete-guide/?couponCode=CF9B88234941C28A36DE",
-   "rating": 5.0,
-   "students": 4,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T15:57:49.374459+00:00"
-  },
-  {
-   "id": "7437029",
-   "title": "Bipolar Spectrum Disorders: Mania, Depression & Treatment",
-   "description": "Master DSM-5-TR Diagnosis, Mood Stabilizers, CBT, IPSRT, Family-Focused Therapy & Crisis Stabilization Across 15 Module",
-   "coupon": "3BCA4BE260BCEBA249DB",
-   "link": "https://www.udemy.com/course/bipolar-spectrum-disorders-mania-depression-treatment/?couponCode=3BCA4BE260BCEBA249DB",
-   "rating": 5.0,
-   "students": 3,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T15:57:45.740392+00:00"
   }
  ],
- "updated": "2027-01-02T07:45:26.965945+00:00"
+ "updated": "2027-01-02T08:27:39.961222+00:00"
 }
