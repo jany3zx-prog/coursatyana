@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "5377010",
+   "title": "Build a Robust RESTful API with PHP 8, from Scratch!",
+   "description": "Build from scratch a clean PHP 8 backend API based on scalable and powerful N-Tier architecture",
+   "coupon": "518361C74F5F37743A99",
+   "link": "https://www.udemy.com/course/build-modern-php-api/?couponCode=518361C74F5F37743A99",
+   "rating": 4.0569115,
+   "students": 67743,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T09:09:19.219392+00:00"
+  },
+  {
+   "id": "4636182",
+   "title": "Build a User Web App from Scratch with Vanilla PHP 8+",
+   "description": "Build a real example web application from scratch with PHP 8 and MySQL",
+   "coupon": "9FB333FF777E24216E60",
+   "link": "https://www.udemy.com/course/create-real-world-php-webapp-from-scratch/?couponCode=9FB333FF777E24216E60",
+   "rating": 4.378357,
+   "students": 84744,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T09:09:13.067977+00:00"
+  },
+  {
    "id": "4794422",
    "title": "Gratitude",
    "description": "The life transforming power of Gratitude",
@@ -3575,31 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-27T17:28:07.263983+00:00"
-  },
-  {
-   "id": "6988471",
-   "title": "Certificate Course in Decision Psychology & Cognitive Bias",
-   "description": "Complete Behavioral Science & Leadership Guide: Overcome Bias, Sharpen Judgment, Negotiate & Use AI Prompts for Leaders",
-   "coupon": "062BC7B738998942AE9E",
-   "link": "https://www.udemy.com/course/overcoming-cognitive-biases-for-better-decision-making-aakaro/?couponCode=062BC7B738998942AE9E",
-   "rating": 4.5234175,
-   "students": 1242,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T17:00:03.366760+00:00"
-  },
-  {
-   "id": "7441071",
-   "title": "Clinical Psychiatry 101 DSM-5-TR Disorders & Diagnostics",
-   "description": "Master psychiatric interviewing, MSE, ICD-10-CM coding, differential diagnosis, and clinical case formulation",
-   "coupon": "2AB16EA9DA4116EBEB04",
-   "link": "https://www.udemy.com/course/clinical-psychiatry-101-dsm-5-tr-disorders-diagnostics/?couponCode=2AB16EA9DA4116EBEB04",
-   "rating": 5.0,
-   "students": 7,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T15:58:00.456697+00:00"
   }
  ],
- "updated": "2027-01-02T08:27:39.961222+00:00"
+ "updated": "2027-01-02T09:09:24.301437+00:00"
 }
