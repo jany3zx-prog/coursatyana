@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "7141941",
+   "title": "Anthropic Claude for Absolute Beginners",
+   "description": "Learn Claude from scratch—chat, write, research, organize work, and boost productivity with no technical experience.",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/anthropic-claude-for-absolute-beginners/?couponCode=JANFREE03",
+   "rating": 4.1943974,
+   "students": 3122,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T18:24:25.422399+00:00"
+  },
+  {
+   "id": "7433055",
+   "title": "100 Days of AI Development with Python: 105 Hands-On Labs",
+   "description": "Master Generative AI, LLMs, Prompt Engineering, RAG, Vector Search, AI Agents, Multimodal AI and Deployment.",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/100-days-of-ai-development-with-python-105-hands-on-labs/?couponCode=JANFREE03",
+   "rating": null,
+   "students": 601,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T18:24:14.592578+00:00"
+  },
+  {
    "id": "7273475",
    "title": "AI SEO 2027: GEO, AEO & AI Search Optimization",
    "description": "Master GEO, AEO and AI SEO for ChatGPT, Google AI, Gemini and Perplexity with practical no-code workflows.",
@@ -3575,31 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-28T14:59:58.096470+00:00"
-  },
-  {
-   "id": "4866888",
-   "title": "Leadership Through Tough Times",
-   "description": "How to cope as a Leader in uncertain times",
-   "coupon": "22NDDEC26",
-   "link": "https://www.udemy.com/course/leadership-through-tough-times/?couponCode=22NDDEC26",
-   "rating": 4.3910193,
-   "students": 28673,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T14:59:53.902688+00:00"
-  },
-  {
-   "id": "4866896",
-   "title": "Purpose Driven Leadership",
-   "description": "Leading with Purpose helps accentuate aspects that are bigger than just the immediate, building something longer lasting",
-   "coupon": "22NDDEC26",
-   "link": "https://www.udemy.com/course/purpose-driven-leadership-t/?couponCode=22NDDEC26",
-   "rating": 4.4417753,
-   "students": 29078,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T14:59:49.956038+00:00"
   }
  ],
- "updated": "2027-01-02T17:55:00.108888+00:00"
+ "updated": "2027-01-02T18:24:32.403976+00:00"
 }
