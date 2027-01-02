@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "id": "6914977",
+   "title": "Chief AI Officer (CAIO) Leading Enterprise AI Transformation",
+   "description": "Master AI strategy, governance, and enterprise transformation to lead as a Certified Chief AI Officer (CAIO)",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/chief-ai-officer-caio-leading-enterprise-ai-transformation/?couponCode=JANFREE03",
+   "rating": 4.50148,
+   "students": 9511,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T19:13:31.055645+00:00"
+  },
+  {
+   "id": "6916045",
+   "title": "Artificial Intelligence Journey: Beginner to Pro",
+   "description": "Master AI concepts, algorithms, and tools to create intelligent systems and real-world applications.",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/artificial-intelligence-journey-beginner-to-pro/?couponCode=JANFREE03",
+   "rating": 4.6269855,
+   "students": 14149,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T19:13:27.020078+00:00"
+  },
+  {
+   "id": "6919079",
+   "title": "Engineering Artificial General Intelligence Systems",
+   "description": "Build cognitive architectures, multi-agent systems, and alignment frameworks for next-generation AI.",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/agi-systems-and-alignment-professional-certificate/?couponCode=JANFREE03",
+   "rating": 4.3019705,
+   "students": 7836,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T19:13:22.996912+00:00"
+  },
+  {
+   "id": "6925309",
+   "title": "Certified Master in Artificial General Intelligence Systems",
+   "description": "Master the science, engineering, and ethics behind building human-level, general-purpose intelligent systems.",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/artificial-general-intelligence-agi/?couponCode=JANFREE03",
+   "rating": 4.6936617,
+   "students": 10470,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T19:13:19.052685+00:00"
+  },
+  {
+   "id": "7419581",
+   "title": "Enterprise AI Product Management: From Strategy to Scale",
+   "description": "Lead AI strategy, redesign workflows, write agent specifications, manage governance, and launch measurable AI products",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/enterprise-ai-product-management-from-strategy-to-scale/?couponCode=JANFREE03",
+   "rating": null,
+   "students": 606,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T19:13:12.812649+00:00"
+  },
+  {
+   "id": "7082799",
+   "title": "3-Day AI Engineering Bootcamp - Become an AI Engineer",
+   "description": "Build and deploy real AI applications with LLMs, RAG systems, and autonomous agents.",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/3-day-ai-engineering-bootcamp-become-an-ai-engineer/?couponCode=JANFREE03",
+   "rating": 4.083859,
+   "students": 3057,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T19:13:08.971074+00:00"
+  },
+  {
+   "id": "7077593",
+   "title": "AI Agent Economy: Build Autonomous AI Businesses",
+   "description": "Design autonomous AI agents that use tools, transact payments, and operate as independent digital economic actors.",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/ai-agent-economy-build-autonomous-ai-businesses/?couponCode=JANFREE03",
+   "rating": 4.7465453,
+   "students": 2984,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T19:13:04.017921+00:00"
+  },
+  {
+   "id": "745420",
+   "title": "100 AI Agents in 100 Days 2027",
+   "description": "Build 100 real-world autonomous AI agents—one practical, independent project every single day.",
+   "coupon": "JANFREE03",
+   "link": "https://www.udemy.com/course/100-ai-agents/?couponCode=JANFREE03",
+   "rating": 4.0605054,
+   "students": 56933,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T19:13:00.125994+00:00"
+  },
+  {
    "id": "7141941",
    "title": "Anthropic Claude for Absolute Beginners",
    "description": "Learn Claude from scratch—chat, write, research, organize work, and boost productivity with no technical experience.",
@@ -3503,103 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-29T03:02:15.382630+00:00"
-  },
-  {
-   "id": "6609829",
-   "title": "Postgraduate Diploma in Supply Chain & Operations Management",
-   "description": "Master Global Supply Chain & Operations Management: Inventory, Logistics, Procurement, Lean, Six Sigma & SCM Strategies",
-   "coupon": "54F71A7DCF2D6BC9D621",
-   "link": "https://www.udemy.com/course/pgd-in-scom/?couponCode=54F71A7DCF2D6BC9D621",
-   "rating": 4.468608,
-   "students": 3268,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T20:17:10.948274+00:00"
-  },
-  {
-   "id": "4485052",
-   "title": "Project Management 101: Project Management DUAL Certificate",
-   "description": "Project Management Essentials/Project Management DUAL Certification/Project Management Tactics/Project Managers Guide",
-   "coupon": "18AFFB4405D938CEE260",
-   "link": "https://www.udemy.com/course/project-management-concepts/?couponCode=18AFFB4405D938CEE260",
-   "rating": 4.0809283,
-   "students": 26318,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T18:55:04.808031+00:00"
-  },
-  {
-   "id": "4755744",
-   "title": "Classroom Management For Effective Teaching & Education K-12",
-   "description": "Classroom Management For Teaching Success/Effective Classroom Management/Classroom Behaviour Management For New Teachers",
-   "coupon": "106B212718D75BBDA79F",
-   "link": "https://www.udemy.com/course/classroom-management-teacher-training/?couponCode=106B212718D75BBDA79F",
-   "rating": 4.4465866,
-   "students": 4773,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T17:27:41.988123+00:00"
-  },
-  {
-   "id": "4790972",
-   "title": "Presentation Skills For Leaders: Management Presentations",
-   "description": "Ultimate Presentation Skills/Presentation Skills to Dominate Presentations or Speaking Events/Presentation Skills Hacks",
-   "coupon": "6C38CBD73B88306EE847",
-   "link": "https://www.udemy.com/course/presentations-and-public-speaking/?couponCode=6C38CBD73B88306EE847",
-   "rating": 4.395686,
-   "students": 20018,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T17:27:37.965519+00:00"
-  },
-  {
-   "id": "5841048",
-   "title": "Face Recognition with SQL Database: Complete ML Project",
-   "description": "Face Recognition Project Step-by-Step | Real-World Face Recognition Project with SQL Database | Master Face Recognition",
-   "coupon": "07BD7766BC2BE7DBFA14",
-   "link": "https://www.udemy.com/course/complete-face-recognition-using-sql-database-project/?couponCode=07BD7766BC2BE7DBFA14",
-   "rating": 4.2338243,
-   "students": 11550,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T17:27:28.124251+00:00"
-  },
-  {
-   "id": "4919820",
-   "title": "Public Speaking 101: Public Speaking COMPLETE Course (A-Z)",
-   "description": "Public Speaking and Communication Skills Accelerator/Public Speaking Hacks/Public Speaking Tips/Public Speaking by PROs",
-   "coupon": "E0327FA0C21F61F8A2B2",
-   "link": "https://www.udemy.com/course/public-speaking-mastery-public-speakers/?couponCode=E0327FA0C21F61F8A2B2",
-   "rating": 4.5268154,
-   "students": 19676,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T16:31:43.109074+00:00"
-  },
-  {
-   "id": "6008942",
-   "title": "YouTube Thumbnail Design (Stunning Thumbnails Masterclass)",
-   "description": "ULTIMATE YouTube Thumbnail Design Tactics | YouTube Thumbnail Creation A to Z | Youtube Marketing for Audience Growth",
-   "coupon": "E7331631E73A59ED03DD",
-   "link": "https://www.udemy.com/course/youtube-thumbnail-design-stunning-thumbnails/?couponCode=E7331631E73A59ED03DD",
-   "rating": 4.1483264,
-   "students": 12221,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T16:31:38.927471+00:00"
-  },
-  {
-   "id": "4866882",
-   "title": "Vigilant Leadership",
-   "description": "Enrich Your Leadership skills and understand what that entails",
-   "coupon": "22NDDEC26",
-   "link": "https://www.udemy.com/course/vigilant-leadership/?couponCode=22NDDEC26",
-   "rating": 4.3307757,
-   "students": 39949,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T14:59:58.096470+00:00"
   }
  ],
- "updated": "2027-01-02T18:24:32.403976+00:00"
+ "updated": "2027-01-02T19:13:34.079910+00:00"
 }
