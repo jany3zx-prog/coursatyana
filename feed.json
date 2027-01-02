@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "4216148",
+   "title": "Oracle Certified Associate Java Programmer (OCAJP) 1Z0-808",
+   "description": "Preparation for Oracle Certification (Java Certification) 1Z0-808 & 1Z0-811 with example and home tasks.",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/oracle-certification-1z0-808-and-1z0-811-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.6486416,
+   "students": 38154,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T10:15:42.462970+00:00"
+  },
+  {
    "id": "5219650",
    "title": "PHP with MySQL: Build Complete Forum with Admin Panel",
    "description": "Build Complete Forum with Admin Panel in PHP MySQL Bootstrap and PDO",
@@ -3587,19 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-27T21:26:10.961418+00:00"
-  },
-  {
-   "id": "7330459",
-   "title": "Instructional Design with ADDIE and AI",
-   "description": "Use ADDIE and responsible AI to diagnose needs, design aligned learning, improve transfer, and prove results.",
-   "coupon": "AC411E717B8ED04633F8",
-   "link": "https://www.udemy.com/course/instructional-design-with-addie-and-ai/?couponCode=AC411E717B8ED04633F8",
-   "rating": 3.8096774,
-   "students": 114,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T19:46:25.056934+00:00"
   }
  ],
- "updated": "2027-01-02T09:43:58.714881+00:00"
+ "updated": "2027-01-02T10:15:45.496316+00:00"
 }
