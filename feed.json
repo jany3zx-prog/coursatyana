@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "id": "5679864",
+   "title": "Excel - Learn Excel Course From Beginners to Advanced",
+   "description": "Learn Microsoft Excel From Scratch Beginners to advanced",
+   "coupon": "C9104236AED9AEE96F7C",
+   "link": "https://www.udemy.com/course/excel-learn-excel-course-from-beginners-to-advanced/?couponCode=C9104236AED9AEE96F7C",
+   "rating": 4.254919,
+   "students": 26558,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T07:45:23.939290+00:00"
+  },
+  {
+   "id": "5729682",
+   "title": "PowerPoint - Microsoft PowerPoint From Basic to Advanced",
+   "description": "Learn Microsoft PowerPoint Basic to Advanced. Complete PowerPoint Masterclass.",
+   "coupon": "1C336100D98CDC35C9E7",
+   "link": "https://www.udemy.com/course/powerpoint-microsoft-powerpoint-from-basic-to-advanced/?couponCode=1C336100D98CDC35C9E7",
+   "rating": 4.267086,
+   "students": 28321,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T07:45:20.245024+00:00"
+  },
+  {
+   "id": "6702485",
+   "title": "Master Tableau Desktop - From Basics to Advanced",
+   "description": "Learn Tableau for data analytics and data science step by step. Real-life data analytics exercises.",
+   "coupon": "B735D2A9F663BAD84360",
+   "link": "https://www.udemy.com/course/master-tableau-desktop/?couponCode=B735D2A9F663BAD84360",
+   "rating": 4.1491933,
+   "students": 2475,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T07:45:15.587899+00:00"
+  },
+  {
+   "id": "6242471",
+   "title": "Workplace Productivity - Supporting Others Through Change",
+   "description": "Understanding, Supporting Others, and Managing Change Anxiety in the Workplace",
+   "coupon": "13THDEC",
+   "link": "https://www.udemy.com/course/workplace-productivity-supporting-others-through-change/?couponCode=13THDEC",
+   "rating": 4.507254,
+   "students": 24821,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T07:45:11.186468+00:00"
+  },
+  {
+   "id": "6242493",
+   "title": "Mental Health for the Workplace",
+   "description": "A Comprehensive Course on Practical Workplace Mental Health practices - aimed at everyone in the Workplace",
+   "coupon": "13THDEC",
+   "link": "https://www.udemy.com/course/mental-health-for-the-workplace/?couponCode=13THDEC",
+   "rating": 4.5016966,
+   "students": 23620,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T07:45:07.483095+00:00"
+  },
+  {
+   "id": "6702467",
+   "title": "The Complete SQL Bootcamp : From Basics to Advanced",
+   "description": "The Only SQL Course with all concepts covered : learn Microsoft SQL Server from Basics",
+   "coupon": "206067D2D228394F7518",
+   "link": "https://www.udemy.com/course/bestsqlcourse/?couponCode=206067D2D228394F7518",
+   "rating": 4.3604536,
+   "students": 3709,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T07:45:03.341326+00:00"
+  },
+  {
+   "id": "6210279",
+   "title": "Managing Social Anxiety in the Workplace",
+   "description": "Helping You and Your Organisation Understand and Manage Social Anxiety within Your Workplace",
+   "coupon": "13THDEC",
+   "link": "https://www.udemy.com/course/managing-social-anxiety-in-the-workplace/?couponCode=13THDEC",
+   "rating": 4.53547,
+   "students": 26507,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T07:44:59.254179+00:00"
+  },
+  {
+   "id": "6066373",
+   "title": "Project Management: Post Mortems",
+   "description": "Turning Your Project Management Post Mortem into an Organizational Asset",
+   "coupon": "13THDEC",
+   "link": "https://www.udemy.com/course/project-management-post-mortems-x/?couponCode=13THDEC",
+   "rating": 4.6957,
+   "students": 2409,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T07:44:55.584754+00:00"
+  },
+  {
    "id": "6150957",
    "title": "Python, Java and PHP Essentials: Complete Coding Bootcamp",
    "description": "Master the Essentials of Python, Java and PHP: Learn to Code, Build Projects, and Enhance Your Programming Skills.",
@@ -3503,103 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-27T15:57:45.740392+00:00"
-  },
-  {
-   "id": "7437193",
-   "title": "Acceptance and Commitment Therapy (ACT) Certification",
-   "description": "Master Psychological Flexibility, the ACT Hexaflex, Cognitive Defusion, Mindfulness, Values & Clinical Protocols",
-   "coupon": "A99AE7C92CE46935D0ED",
-   "link": "https://www.udemy.com/course/acceptance-and-commitment-therapy-act-certification/?couponCode=A99AE7C92CE46935D0ED",
-   "rating": 5.0,
-   "students": 3,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T15:57:42.018076+00:00"
-  },
-  {
-   "id": "6844181",
-   "title": "Complete Guide to RPA Solution Architecture",
-   "description": "Become RPA Solution Architect in 30 Days",
-   "coupon": "DECFREE02",
-   "link": "https://www.udemy.com/course/become-rpa-solution-architect-in-30-days/?couponCode=DECFREE02",
-   "rating": 4.5116787,
-   "students": 7024,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-27T14:57:29.669951+00:00"
-  },
-  {
-   "id": "5554680",
-   "title": "PHP CodeIgniter 4: Build Complete Job Portal",
-   "description": "Build Complete Job Portal with Admin Panel in PHP CodeIgniter 4 MySQL and Bootstrap and Up your Web Development Skills",
-   "coupon": "CIJOBPORTAL108",
-   "link": "https://www.udemy.com/course/php-codeigniter-4-for-2023-build-complete-job-portal/?couponCode=CIJOBPORTAL108",
-   "rating": 4.3142033,
-   "students": 18189,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T14:57:26.109878+00:00"
-  },
-  {
-   "id": "5495274",
-   "title": "PHP Laravel: Build Hotel Booking Management System",
-   "description": "Build Amazing Hotel Booking Management System with PHP Laravel MySQL and Bootstrap and up your Web Development Skills",
-   "coupon": "LARAVELHOTEL109",
-   "link": "https://www.udemy.com/course/php-laravel-2023-build-hotel-booking-management-system/?couponCode=LARAVELHOTEL109",
-   "rating": 4.489776,
-   "students": 25458,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T12:55:20.307196+00:00"
-  },
-  {
-   "id": "7505783",
-   "title": "Claude Certified Architect Foundations (CCA-F) Exam Prep 26",
-   "description": "Claude AI Architecture, Agentic Workflows, Claude Code, MCP Integration, Tool Design, Context Engineering & Exam Prep",
-   "coupon": "DECFREE01",
-   "link": "https://www.udemy.com/course/claude-certified-architect-cca-f-zero-to-certification/?couponCode=DECFREE01",
-   "rating": 4.229649,
-   "students": 1303,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T12:55:16.797630+00:00"
-  },
-  {
-   "id": "6766135",
-   "title": "Certificate Course in Product Management with AI",
-   "description": "Become a Product Manager: Master Product Management, Product Strategy, Market Research, RICE, MVP, Roadmaps & Agile.",
-   "coupon": "047C48DD670A33164AA8",
-   "link": "https://www.udemy.com/course/product-management-aakaro-consulting-training/?couponCode=047C48DD670A33164AA8",
-   "rating": 4.2728653,
-   "students": 1369,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T12:01:00.512448+00:00"
-  },
-  {
-   "id": "7523933",
-   "title": "CompTIA SecAI+ CY0-001 AI Security: Exam Skills Explained",
-   "description": "Understand the four SecAI+ domains through one insurer, tell securing AI from using AI, and try the key tasks yourself",
-   "coupon": "STEPPE100",
-   "link": "https://www.udemy.com/course/comptia-secai-cy0-001-ai-security-exam-skills-explained/?couponCode=STEPPE100",
-   "rating": null,
-   "students": 0,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T12:00:52.014074+00:00"
-  },
-  {
-   "id": "7523923",
-   "title": "CPMAI Managing AI Projects: Exam Skills Explained",
-   "description": "Learn the five CPMAI exam domains and six project phases in plain words on one caterer example, with exercises",
-   "coupon": "STEPPE100",
-   "link": "https://www.udemy.com/course/cpmai-managing-ai-projects-exam-skills-explained/?couponCode=STEPPE100",
-   "rating": null,
-   "students": 0,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T12:00:43.247499+00:00"
   }
  ],
- "updated": "2027-01-02T06:58:32.129601+00:00"
+ "updated": "2027-01-02T07:45:26.965945+00:00"
 }
