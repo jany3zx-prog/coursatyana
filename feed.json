@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "6628565",
+   "title": "التغير المناخي: الأسباب والعواقب والحلول",
+   "description": "التغير المناخي بشكل مبسط للجميع",
+   "coupon": "168664D35764C8E12ED6",
+   "link": "https://www.udemy.com/course/ekbtfcmd/?couponCode=168664D35764C8E12ED6",
+   "rating": 4.6475716,
+   "students": 1670,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T15:13:57.124245+00:00"
+  },
+  {
+   "id": "5747404",
+   "title": "Linux Server Administration: 6 Hands-On Projects",
+   "description": "Learn Linux monitoring, security, web server deployment, backups, storage management, and Ansible automation | hands-on",
+   "coupon": "A47F080E3D003521CD04",
+   "link": "https://www.udemy.com/course/linux-mastery-real-world-job-simulation-projects/?couponCode=A47F080E3D003521CD04",
+   "rating": 4.2754383,
+   "students": 7038,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T15:13:49.242120+00:00"
+  },
+  {
    "id": "5396824",
    "title": "Learn JavaScript by Creating 10 Practical Projects",
    "description": "JavaScript Mastery build 10 Real-World Applications from Scratch learn HTML, CSS, and JavaScript.",
@@ -3575,31 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-28T10:29:34.037760+00:00"
-  },
-  {
-   "id": "6643217",
-   "title": "Data-Driven Quality Assurance & Quality Control: Metrics/KPI",
-   "description": "Explore QA & QC Metrics & KPIs, defect trends, automation & manual testing KPIs, and quality measurement strategies",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/qa-qc-metrics-kpis-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.4586377,
-   "students": 12241,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-28T10:29:30.554429+00:00"
-  },
-  {
-   "id": "3905344",
-   "title": "Selenium in C# - Setup Simple Test Automation Framework",
-   "description": "Learn Selenium from scratch and build Test Automation framework with minimum set of tools: C#, NuGet, NUnit, Selenium",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/selenium-in-c-sharp-taf-for-beginners-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.3717504,
-   "students": 92506,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-28T09:32:04.054450+00:00"
   }
  ],
- "updated": "2027-01-02T14:41:52.165808+00:00"
+ "updated": "2027-01-02T15:14:00.621658+00:00"
 }
