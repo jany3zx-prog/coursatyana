@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "7350689",
+   "title": "APTD Exam Prep: 115-Question Mock, 9 Trainers, 180+ Tools",
+   "description": "Every option sounds right? APTD capabilities on video, nine exam trainers by area and a timed 115-question mock exam",
+   "coupon": "PAPAHR_DEC_353497",
+   "link": "https://www.udemy.com/course/aptd-exam-prep-practice-tests-trainers-mock-exam/?couponCode=PAPAHR_DEC_353497",
+   "rating": null,
+   "students": 381,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T16:15:14.051847+00:00"
+  },
+  {
    "id": "5085252",
    "title": "PyCharm for Beginners: A Comprehensive Guide",
    "description": "Install PyCharm, set up interpreters, customise the editor and use code completion to write Python faster",
@@ -3587,19 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-28T10:29:41.018907+00:00"
-  },
-  {
-   "id": "6522469",
-   "title": "TDD, CI/CD, Pair Programming & Other XP Practices for Devs",
-   "description": "Master Extreme Programming techniques to write cleaner, faster, and more reliable code in Agile teams",
-   "coupon": "NOVEMBERFREE22026",
-   "link": "https://www.udemy.com/course/xp-techniques-learnit/?couponCode=NOVEMBERFREE22026",
-   "rating": 4.3085637,
-   "students": 13991,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T10:29:37.544834+00:00"
   }
  ],
- "updated": "2027-01-02T15:43:34.407564+00:00"
+ "updated": "2027-01-02T16:15:17.907020+00:00"
 }
