@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "6150957",
+   "title": "Python, Java and PHP Essentials: Complete Coding Bootcamp",
+   "description": "Master the Essentials of Python, Java and PHP: Learn to Code, Build Projects, and Enhance Your Programming Skills.",
+   "coupon": "EF8F266D29E8204568C5",
+   "link": "https://www.udemy.com/course/python-java-and-php-essentials-complete-coding-bootcamp/?couponCode=EF8F266D29E8204568C5",
+   "rating": 4.183671,
+   "students": 19832,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T06:58:24.807116+00:00"
+  },
+  {
+   "id": "5636404",
+   "title": "HTML -  The Complete Guide to HTML for Beginners",
+   "description": "A Complete HTML Programming Course for Beginners to Advanced. Create Colorful, Interactive and Accessible HTML Websites!",
+   "coupon": "B1993E1E45DED57FF24D",
+   "link": "https://www.udemy.com/course/html-the-complete-guide-to-html-zero-to-hero/?couponCode=B1993E1E45DED57FF24D",
+   "rating": 4.432296,
+   "students": 35722,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T06:58:19.964518+00:00"
+  },
+  {
+   "id": "5908172",
+   "title": "Ultimate SEO Course 2026: Beginner to Advanced SEO with AI",
+   "description": "Master Keyword Research, On-Page, Off-Page Optimization, Link Building, Technical SEO With AI To Drive Traffic!",
+   "coupon": "D4D64CCBED625FE25B07",
+   "link": "https://www.udemy.com/course/the-ultimate-seo-course-2024-beginner-to-advanced-seo/?couponCode=D4D64CCBED625FE25B07",
+   "rating": 4.537352,
+   "students": 24013,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T06:58:16.125068+00:00"
+  },
+  {
+   "id": "6478831",
+   "title": "Secure Coding: Security Best Practices in Web Applications",
+   "description": "Learn key security techniques to protect web applications from threats, vulnerabilities, and attacks with examples",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/secure-coding-web-apps-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.634238,
+   "students": 12856,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T06:58:10.608029+00:00"
+  },
+  {
    "id": "7047953",
    "title": "Salesforce for Beginners: The Complete Introduction to CRM",
    "description": "Learn Salesforce from zero with everyday examples and real org tours: data, sales, service, security, reports and AI",
@@ -3551,55 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-27T12:00:43.247499+00:00"
-  },
-  {
-   "id": "7523913",
-   "title": "CCSP Cloud Security Professional: Exam Skills Explained",
-   "description": "Understand the six CCSP exam domains in plain words on one veterinary-group example, with short scenario exercises",
-   "coupon": "STEPPE100",
-   "link": "https://www.udemy.com/course/ccsp-cloud-security-professional-exam-skills-explained/?couponCode=STEPPE100",
-   "rating": null,
-   "students": 0,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T12:00:39.612750+00:00"
-  },
-  {
-   "id": "5778316",
-   "title": "Agile Overview",
-   "description": "Unlock the Path to Agile Excellence",
-   "coupon": "DECFREE",
-   "link": "https://www.udemy.com/course/overview-agile-framework/?couponCode=DECFREE",
-   "rating": 4.5589237,
-   "students": 23737,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T10:17:08.020787+00:00"
-  },
-  {
-   "id": "5754968",
-   "title": "Professional Diploma in Agile and Scrum",
-   "description": "Unlock the Path to Agile and Scrum Excellence",
-   "coupon": "DECFREE",
-   "link": "https://www.udemy.com/course/professional-diploma-in-agile-and-scrum/?couponCode=DECFREE",
-   "rating": 4.3369184,
-   "students": 28400,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T10:17:03.268459+00:00"
-  },
-  {
-   "id": "1035788",
-   "title": "Mind Power - Change Your Thought Process To Change Your Life",
-   "description": "Change Your Thoughts, Change Everything — A Practical System to Upgrade the Way You Think, Feel, and Live",
-   "coupon": "DEC2026FREE01",
-   "link": "https://www.udemy.com/course/master-the-power-of-your-mind-to-be-more-successful/?couponCode=DEC2026FREE01",
-   "rating": 4.2007465,
-   "students": 107907,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T02:42:54.368658+00:00"
   }
  ],
- "updated": "2027-01-02T04:35:25.100398+00:00"
+ "updated": "2027-01-02T06:58:32.129601+00:00"
 }
