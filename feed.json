@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "id": "4209504",
+   "title": "Java Multithreading - Concurrency, Parallelism & Performance",
+   "description": "Learn Multithreading, Parallel Computing, Concurrency, Parallel Programming with Java code examples",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/multithreading-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.5439,
+   "students": 68868,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T03:11:32.045517+00:00"
+  },
+  {
+   "id": "3535182",
+   "title": "Git from Basics to Advanced: Practical Guide for Developers",
+   "description": "Learn Git from basics to advanced level. During the course we will create our own project that we will manage with Git",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/git-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.4261646,
+   "students": 171593,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T03:11:27.724566+00:00"
+  },
+  {
+   "id": "7126153",
+   "title": "Customer Success Director: Cut Churn, Grow NRR, 50+ Tools",
+   "description": "Head of Customer Success or Customer Success Manager: cut Churn, grow Retention and NRR in B2B with 50+ practical tools",
+   "coupon": "PAPAHR_DEC_581053",
+   "link": "https://www.udemy.com/course/hr-strategy-plyabook-ru/?couponCode=PAPAHR_DEC_581053",
+   "rating": null,
+   "students": 527,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T03:11:22.857960+00:00"
+  },
+  {
+   "id": "4484316",
+   "title": "JDBC, DAO & SQL: Practical Crash Course - Build Database App",
+   "description": "Learn JDBC and get practical experience by engineering relational database (MySQL) and creating Java App to work with DB",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/jdbc-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.639751,
+   "students": 14558,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T03:11:19.235052+00:00"
+  },
+  {
+   "id": "3957390",
+   "title": "Software Architecture and Clean Code Design in OOP",
+   "description": "Learn design patterns and principles for Object-oriented programming to make your software scalable and easy to maintain",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/software-architecture-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.6724606,
+   "students": 112751,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T03:11:14.064992+00:00"
+  },
+  {
+   "id": "3520172",
+   "title": "Object Oriented Programming - Basics to Advance (Java OOP)",
+   "description": "Learn OOP, SOLID principles with Java examples. Implement backend part for online store by the end of the course",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/oop-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.2571726,
+   "students": 209832,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T03:11:10.350404+00:00"
+  },
+  {
+   "id": "3273578",
+   "title": "JUnit 5, Mockito, PowerMock, TDD, BDD & ATTD",
+   "description": "Learn JUnit 5 (JUpiter) + libraries for unit and integration testing from scratch together with test-driven development",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/testing-for-developers/?couponCode=DECEMBERFREE2026",
+   "rating": 4.2994685,
+   "students": 90173,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T03:11:06.107845+00:00"
+  },
+  {
+   "id": "7279875",
+   "title": "Project Crisis Management: Real-World Simulations",
+   "description": "Learn to lead through release pressure, scope changes, client escalations, team conflict, budget risk, and incidents",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/project-management-simulations-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.861786,
+   "students": 1147,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T03:11:01.720344+00:00"
+  },
+  {
    "id": "4880998",
    "title": "JPA & Hibernate: Complete Course with Online Shop Example",
    "description": "Crash course with practical examples to learn Jakarta (Java) Persistence API and ORM Hibernate with Java examples",
@@ -3503,103 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-26T14:28:45.068897+00:00"
-  },
-  {
-   "id": "6821521",
-   "title": "Bacteriophage Therapy Unleashed: From Theory to Lab Practice",
-   "description": "Microbiology,Phage,Virology,Antibiotic resistance,Superbug,Lab techniques,Quality control,molecular biology,Medical",
-   "coupon": "C76F21D054C0B5736CB9",
-   "link": "https://www.udemy.com/course/phage-therapy-unleashed-from-theory-to-lab-practice/?couponCode=C76F21D054C0B5736CB9",
-   "rating": 3.361499,
-   "students": 114,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T10:58:33.468141+00:00"
-  },
-  {
-   "id": "7052803",
-   "title": "Graphics Design and Video Editing: All in One Course",
-   "description": "All-in-One Creative Course for Designers, Content Creators & Freelancers",
-   "coupon": "0569885911A35D1B30D7",
-   "link": "https://www.udemy.com/course/graphics-design-and-video-editing-all-in-one-course/?couponCode=0569885911A35D1B30D7",
-   "rating": 4.078132,
-   "students": 2085,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T09:59:28.770891+00:00"
-  },
-  {
-   "id": "5636472",
-   "title": "PHP Master Class - The Complete PHP Developer Course",
-   "description": "Learn Everything You Need to Become a Professional PHP Developer . A true PHP for Beginners Course",
-   "coupon": "36751BBDBD28A48E7AD0",
-   "link": "https://www.udemy.com/course/php-master-class-the-complete-php-developer-course/?couponCode=36751BBDBD28A48E7AD0",
-   "rating": 4.16979,
-   "students": 37072,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T09:59:24.375857+00:00"
-  },
-  {
-   "id": "6731263",
-   "title": "PHP CodeIgniter 4: Build Coffee Shop Management System 2026",
-   "description": "Learn to Build a Complete Coffee Shop Management System Using PHP CodeIgniter 4, MySQL, Bootstrap and PayPal",
-   "coupon": "CICOFFEESHOP66",
-   "link": "https://www.udemy.com/course/php-codeigniter-4-build-coffee-shop-management-system-2025/?couponCode=CICOFFEESHOP66",
-   "rating": 4.727259,
-   "students": 3632,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T09:15:50.592266+00:00"
-  },
-  {
-   "id": "6660247",
-   "title": "AI for Enterprise Transformation: A Roadmap for Leaders",
-   "description": "Design a scalable AI roadmap for enterprise transformation. Align strategy, governance, and automation to drive ROI.",
-   "coupon": "FREE_COURSES",
-   "link": "https://www.udemy.com/course/ai-at-scale-roadmap-for-enterprise-transformation/?couponCode=FREE_COURSES",
-   "rating": 4.561677,
-   "students": 2183,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-26T03:09:53.085762+00:00"
-  },
-  {
-   "id": "7241667",
-   "title": "Machine Learning with Python: Hands-On Real-World Projects",
-   "description": "Learn Machine Learning with Python, NumPy, Pandas, Scikit-Learn, TensorFlow, Deep Learning, and real-world projects.",
-   "coupon": "4BFB184277DCB48CE5BE",
-   "link": "https://www.udemy.com/course/machine-learning-with-python-hands-on-real-world-projects/?couponCode=4BFB184277DCB48CE5BE",
-   "rating": null,
-   "students": 2,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-26T03:09:45.197263+00:00"
-  },
-  {
-   "id": "6188591",
-   "title": "Financial Services - Overview of Central Banks",
-   "description": "Get an understanding of How Central Banks work, services they provide, products they offer and ample examples",
-   "coupon": "08THDEC",
-   "link": "https://www.udemy.com/course/financial-services-overview-of-central-banks/?couponCode=08THDEC",
-   "rating": 4.4468455,
-   "students": 21998,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T02:23:02.241970+00:00"
-  },
-  {
-   "id": "5878864",
-   "title": "Introduction to Financial Products & Services",
-   "description": "Learn about various Financial Services segments, products, services, definition, examples, risks and benefits",
-   "coupon": "13THDEC",
-   "link": "https://www.udemy.com/course/introduction-to-financial-products-services-i/?couponCode=13THDEC",
-   "rating": 4.457317,
-   "students": 29839,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T02:22:58.533968+00:00"
   }
  ],
- "updated": "2027-01-02T02:26:41.469797+00:00"
+ "updated": "2027-01-02T03:11:35.071683+00:00"
 }
