@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "id": "4890210",
+   "title": "Spring Framework for Java Developers: Practical Guide",
+   "description": "Create online shop with Spring Boot, Spring Core, IoC, DI, Spring MVC, Spring Security, Spring Data, Spring JPA",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/spring-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.702291,
+   "students": 25547,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T03:52:55.929644+00:00"
+  },
+  {
+   "id": "5470468",
+   "title": "Project Management with ChatGPT: Complete Guide",
+   "description": "Achieve project management excellence with ChatGPT. Learn OpenAI API, and how to boost your productivity with ChatGPT",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/project-management-with-chatgpt-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.1939545,
+   "students": 27146,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T03:52:51.962573+00:00"
+  },
+  {
+   "id": "6040972",
+   "title": "Customer Experience with Generative AI: Advanced CX with AI",
+   "description": "Achieve Excellence in Customer Experience with Generative AI: Strategies to Drive Engagement and Business Impact",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/customer-experience-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.51626,
+   "students": 11266,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T03:52:47.882911+00:00"
+  },
+  {
+   "id": "7006025",
+   "title": "Mastering GRASP Principles in Object-Oriented Design",
+   "description": "A practical, example-driven guide to GRASP principles, trade-offs, and real-world architectural decisions",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/grasp-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.807876,
+   "students": 4248,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T03:52:36.788939+00:00"
+  },
+  {
+   "id": "6757203",
+   "title": "Threat Modeling for Agentic AI: Attacks, Risks, Controls",
+   "description": "Learn how agent architectures fail in practice and how to model, detect, and stop cascading risks",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/threat-modeling-for-agentic-ai-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.465671,
+   "students": 6316,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T03:52:32.873919+00:00"
+  },
+  {
+   "id": "6092083",
+   "title": "OWASP API Security Top 10 2023: Comprehensive Security Guide",
+   "description": "Explore key API security concepts through real examples during the development of web applications, with Java examples",
+   "coupon": "DECEMBERFREE2026",
+   "link": "https://www.udemy.com/course/owasp-security-learnit/?couponCode=DECEMBERFREE2026",
+   "rating": 4.238377,
+   "students": 6585,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T03:52:29.006105+00:00"
+  },
+  {
+   "id": "5865880",
+   "title": "Python Complete Course And Flask Framework, HTML Essentials",
+   "description": "Python Complete Course For Python Beginners.Learn Python and Flask Framework and HTML From Beginner To Advanced Level",
+   "coupon": "7FBEBA72446213BF6B2F",
+   "link": "https://www.udemy.com/course/python-complete-course-and-flask-framework-html-2024-edition/?couponCode=7FBEBA72446213BF6B2F",
+   "rating": 4.534869,
+   "students": 60144,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T03:52:22.972260+00:00"
+  },
+  {
    "id": "4209504",
    "title": "Java Multithreading - Concurrency, Parallelism & Performance",
    "description": "Learn Multithreading, Parallel Computing, Concurrency, Parallel Programming with Java code examples",
@@ -3515,91 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-26T19:11:08.011189+00:00"
-  },
-  {
-   "id": "1712214",
-   "title": "The HTML5 Course: From Basic to Advanced",
-   "description": "Learn HTML5: Interactive way, step by step and easy to follow. Great for Absolute Beginners!!",
-   "coupon": "HTML5DEC26",
-   "link": "https://www.udemy.com/course/interactive-html-course/?couponCode=HTML5DEC26",
-   "rating": 4.243177,
-   "students": 217206,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T17:55:17.997052+00:00"
-  },
-  {
-   "id": "4822268",
-   "title": "Investing in Africa - Key factors for Investors to consider",
-   "description": "Your essential guide to investing in Africa",
-   "coupon": "08THDEC",
-   "link": "https://www.udemy.com/course/investing-in-africa-key-factors-for-investors-to-consider/?couponCode=08THDEC",
-   "rating": 4.5830393,
-   "students": 23382,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T14:59:37.961888+00:00"
-  },
-  {
-   "id": "4762718",
-   "title": "Self Discipline will Change Your life for GOOD",
-   "description": "Find freedom, Equip Yourself, Develop Habits with downloadable materials for your use - It is a packed course",
-   "coupon": "22NDDEC26",
-   "link": "https://www.udemy.com/course/self-discipline-will-change-your-life-for-good/?couponCode=22NDDEC26",
-   "rating": 4.3137293,
-   "students": 54582,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T14:59:34.112338+00:00"
-  },
-  {
-   "id": "5039256",
-   "title": "Fundamentals of Financial Services",
-   "description": "Understanding key elements and basic workings of the Financial Services Industry (useful for exams as well)",
-   "coupon": "22NDDEC26",
-   "link": "https://www.udemy.com/course/fundamentals-of-financial-services/?couponCode=22NDDEC26",
-   "rating": 4.419013,
-   "students": 55908,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T14:59:30.150113+00:00"
-  },
-  {
-   "id": "7354037",
-   "title": "Construction Commercial Risk Management: Practical Framework",
-   "description": "Control Commercial Risk Across Contracts, Cost, Time, Cash, Entitlement, Evidence and Recovery",
-   "coupon": "PMCEDGE-RISK-T100",
-   "link": "https://www.udemy.com/course/construction-commercial-risk-management-practical-framework/?couponCode=PMCEDGE-RISK-T100",
-   "rating": null,
-   "students": 311,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T14:28:55.723290+00:00"
-  },
-  {
-   "id": "5618180",
-   "title": "AI for Career Development: Resume, CV & Interview Skills",
-   "description": "Build your career plan, improve your resume and prepare for job interviews with AI. Practical examples using Gemini.",
-   "coupon": "PMCEDGE-AICAR-FREE26",
-   "link": "https://www.udemy.com/course/mastering-your-career-with-google-bard-your-ai-career-coach/?couponCode=PMCEDGE-AICAR-FREE26",
-   "rating": 4.5695744,
-   "students": 3958,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T14:28:48.890634+00:00"
-  },
-  {
-   "id": "5510932",
-   "title": "Construction Commercial Management: Practical Foundations",
-   "description": "What a commercial manager does on a construction project: budgets, cost reports, contracts, risk and quality",
-   "coupon": "PMCEDGE-CMF-FREE26",
-   "link": "https://www.udemy.com/course/introduction-to-commercial-management-in-construction-field/?couponCode=PMCEDGE-CMF-FREE26",
-   "rating": 4.1148696,
-   "students": 3749,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T14:28:45.068897+00:00"
   }
  ],
- "updated": "2027-01-02T03:11:35.071683+00:00"
+ "updated": "2027-01-02T03:52:59.370377+00:00"
 }
