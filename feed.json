@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "7047953",
+   "title": "Salesforce for Beginners: The Complete Introduction to CRM",
+   "description": "Learn Salesforce from zero with everyday examples and real org tours: data, sales, service, security, reports and AI",
+   "coupon": "CD6D7DEEB181FC137DD8",
+   "link": "https://www.udemy.com/course/salesforce-for-beginners/?couponCode=CD6D7DEEB181FC137DD8",
+   "rating": 4.426489,
+   "students": 1610,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T04:35:22.078975+00:00"
+  },
+  {
+   "id": "7485695",
+   "title": "System Design Interview, Visually Explained: 8 Case Studies",
+   "description": "System design for beginners: animated lessons on caching, sharding and queues, from a URL shortener to ride sharing",
+   "coupon": "2697C4D240D40FF4A8A0",
+   "link": "https://www.udemy.com/course/system-design-interview-visually-explained-8-case-studies/?couponCode=2697C4D240D40FF4A8A0",
+   "rating": 4.695211,
+   "students": 111,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T04:35:17.781637+00:00"
+  },
+  {
+   "id": "5032410",
+   "title": "CSS, Bootstrap ,JavaScript, PHP Full Stack Crash Course",
+   "description": "Learn Full Stack Course CSS, Bootstrap ,JavaScript, PHP All  in one Crash Course For Beginners",
+   "coupon": "F5DB3BCFB0BD00073CD4",
+   "link": "https://www.udemy.com/course/css-bootstrap-javascript-php-full-stack-crash-course/?couponCode=F5DB3BCFB0BD00073CD4",
+   "rating": 4.4752793,
+   "students": 91236,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T04:35:13.137576+00:00"
+  },
+  {
    "id": "4890210",
    "title": "Spring Framework for Java Developers: Practical Guide",
    "description": "Create online shop with Spring Boot, Spring Core, IoC, DI, Spring MVC, Spring Security, Spring Data, Spring JPA",
@@ -3563,43 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-27T02:42:54.368658+00:00"
-  },
-  {
-   "id": "6584537",
-   "title": "[AR] دورة ماجستير في هندسة الذكاء الاصطناعي (AI)",
-   "description": "إتْقِن هندسة الذكاء الاصطناعي: ابني، درّب، وانشر حلول ذكاء اصطناعي قابلة للتوسيع من خلال مشروعات واقعية وتعلُّم عملي.",
-   "coupon": "DECFREE02",
-   "link": "https://www.udemy.com/course/artificial-intelligence-bootcamp-arabic/?couponCode=DECFREE02",
-   "rating": 4.1947656,
-   "students": 17358,
-   "hours": null,
-   "category": "ai",
-   "added": "2026-12-26T23:09:15.115128+00:00"
-  },
-  {
-   "id": "7510897",
-   "title": "OpenSpec: Spec-Driven Development for AI Coding Assistants",
-   "description": "Plan, review and ship AI-written code with OpenSpec 2.3.0: specs, deltas and real Claude Code and local-model labs",
-   "coupon": "C4CFAB25146C76610B94",
-   "link": "https://www.udemy.com/course/openspec-spec-driven-development-for-ai-coding-assistants/?couponCode=C4CFAB25146C76610B94",
-   "rating": null,
-   "students": 0,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T19:42:04.582794+00:00"
-  },
-  {
-   "id": "1837892",
-   "title": "American English Vowels for Chinese Professionals",
-   "description": "American Vowels for Advanced Students with a Chinese Language Background",
-   "coupon": "REALDISCDEC26",
-   "link": "https://www.udemy.com/course/vowels-for-advanced-chinese-learners-of-american-english/?couponCode=REALDISCDEC26",
-   "rating": 4.701499,
-   "students": 10907,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-26T19:11:08.011189+00:00"
   }
  ],
- "updated": "2027-01-02T03:52:59.370377+00:00"
+ "updated": "2027-01-02T04:35:25.100398+00:00"
 }
