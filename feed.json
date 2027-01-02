@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "5219650",
+   "title": "PHP with MySQL: Build Complete Forum with Admin Panel",
+   "description": "Build Complete Forum with Admin Panel in PHP MySQL Bootstrap and PDO",
+   "coupon": "PHPFORUM71",
+   "link": "https://www.udemy.com/course/php-with-mysql-2023-build-complete-forum-with-admin-panel/?couponCode=PHPFORUM71",
+   "rating": 4.5304203,
+   "students": 36722,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T09:43:55.392894+00:00"
+  },
+  {
    "id": "5377010",
    "title": "Build a Robust RESTful API with PHP 8, from Scratch!",
    "description": "Build from scratch a clean PHP 8 backend API based on scalable and powerful N-Tier architecture",
@@ -3587,19 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-27T19:46:25.056934+00:00"
-  },
-  {
-   "id": "6802417",
-   "title": "Certificate Course in Diversity, Equity, and Inclusion (DEI)",
-   "description": "Foster Diversity, Equity and Inclusion (DEI) by Mitigating Unconscious Bias and setting Strategies and Frameworks",
-   "coupon": "BE5C193B3446AF02FE5B",
-   "link": "https://www.udemy.com/course/dei-concepts-strategies-for-the-modern-workplace-aakaro-training/?couponCode=BE5C193B3446AF02FE5B",
-   "rating": 4.34222,
-   "students": 1104,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T17:28:07.263983+00:00"
   }
  ],
- "updated": "2027-01-02T09:09:24.301437+00:00"
+ "updated": "2027-01-02T09:43:58.714881+00:00"
 }
