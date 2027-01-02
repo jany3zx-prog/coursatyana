@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "6255517",
+   "title": "Agile Coach Certification",
+   "description": "Agile Coach Certification by Agile Enterprise Coach",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/agile-coach-certification-aec/?couponCode=JANFREE",
+   "rating": 4.744919,
+   "students": 13354,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T11:56:18.291782+00:00"
+  },
+  {
+   "id": "6048331",
+   "title": "SAFe®: Scrum Master",
+   "description": "Unlock the Path to SAFe (Scaled Agile Framework) Scrum Mastery",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/safe-general-overview-course/?couponCode=JANFREE",
+   "rating": 4.4138427,
+   "students": 12986,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T11:56:14.531288+00:00"
+  },
+  {
+   "id": "5946070",
+   "title": "Scrum Master Certification",
+   "description": "Scrum Master Certification by Agile Enterprise Coach",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/advanced-certified-scrum-master/?couponCode=JANFREE",
+   "rating": 4.5998206,
+   "students": 37926,
+   "hours": null,
+   "category": "other",
+   "added": "2027-01-02T11:56:10.805383+00:00"
+  },
+  {
+   "id": "6363967",
+   "title": "Presentations with AI",
+   "description": "Master AI-Powered Presentation Creation: From ChatGPT Prompts to Professional PowerPoint Slides in Minutes",
+   "coupon": "JANFREE",
+   "link": "https://www.udemy.com/course/presentations-with-chatgpt-aece/?couponCode=JANFREE",
+   "rating": 4.5281105,
+   "students": 19636,
+   "hours": null,
+   "category": "ai",
+   "added": "2027-01-02T11:56:06.941655+00:00"
+  },
+  {
    "id": "4216148",
    "title": "Oracle Certified Associate Java Programmer (OCAJP) 1Z0-808",
    "description": "Preparation for Oracle Certification (Java Certification) 1Z0-808 & 1Z0-811 with example and home tasks.",
@@ -3551,55 +3599,7 @@
    "hours": null,
    "category": "other",
    "added": "2026-12-28T05:48:57.337672+00:00"
-  },
-  {
-   "id": "6946703",
-   "title": "Revenue Operations & Intelligence (RevOps & RO&I) Blueprint",
-   "description": "RevOps Business Strategies for Sales, Marketing, and Customer Success to Achieve Operational Excellence and Drive Growth",
-   "coupon": "E7291600354B63D7BDB3",
-   "link": "https://www.udemy.com/course/revenue-operations-intelligence-revops-roi-blueprint/?couponCode=E7291600354B63D7BDB3",
-   "rating": 4.027205,
-   "students": 2499,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T05:48:50.939433+00:00"
-  },
-  {
-   "id": "6990293",
-   "title": "Business English Mastery for Managers & Leaders",
-   "description": "Speak confidently in meetings, presentations, networking & emails for real workplace success",
-   "coupon": "A565321E1E9C3ACAC95B",
-   "link": "https://www.udemy.com/course/business-english-for-management-and-leadership/?couponCode=A565321E1E9C3ACAC95B",
-   "rating": 4.9187903,
-   "students": 2437,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T05:48:47.071697+00:00"
-  },
-  {
-   "id": "7275425",
-   "title": "Governance, Risk & Compliance: Risk Registers",
-   "description": "Learn GRC, risk assessment, risk registers, dashboards, COSO, ISO 31000, heat maps and compliance",
-   "coupon": "2E7EF32C1655579600B2",
-   "link": "https://www.udemy.com/course/governance-risk-compliance-risk-registers/?couponCode=2E7EF32C1655579600B2",
-   "rating": 4.1763663,
-   "students": 463,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-28T05:48:43.135115+00:00"
-  },
-  {
-   "id": "7510529",
-   "title": "Palliative Care Essentials",
-   "description": "Practical palliative care for families and care teams: communication, comfort, and knowing when to ask for help",
-   "coupon": "5540507F79B110CE2986",
-   "link": "https://www.udemy.com/course/palliative-care-essentials/?couponCode=5540507F79B110CE2986",
-   "rating": null,
-   "students": 8,
-   "hours": null,
-   "category": "other",
-   "added": "2026-12-27T21:26:10.961418+00:00"
   }
  ],
- "updated": "2027-01-02T10:15:45.496316+00:00"
+ "updated": "2027-01-02T11:56:21.324525+00:00"
 }
